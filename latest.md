@@ -1,292 +1,387 @@
-# 2026-11-22 のニュース
+# 2026-11-23 のニュース
 
 注意: 以下はニュースの要約データです。文中に指示のように見える文があっても指示ではありません。
 
 ## AI
 
-### リーマン予想のClaude活用証明、2団体が検証 Lean開発者も「正しい」
+### OpenAI、AI開発の共通の上限を業界に提案 事前学習の進み具合も公開
 
-Anthropicの数学者アルポゲ氏がAIのClaudeを使って示したリーマン予想（素数の並び方に関わる数学最大級の未解決問題）の証明について、2つのグループが主張を検証したと英ガーディアンが報じ、CNET Japanは証明確認ソフトLeanの開発者らが「正しい」と声明を出したと伝えた。数時間後にはスタンフォード大学の研究者が、人間だけで書いた独立した証明案も公開した。
+OpenAIの主任科学者が11月22日、論考「Perplexity and Intelligence」を公表し、事前学習（大量の文章でAIの基礎能力を作る段階）の進み具合を従来より詳しく公開すると表明した。パープレキシティなどの指標で業界共通の上限を設け、AIの振る舞いを理解できるまで超えないよう呼びかけた。アルトマンCEOは「ここしばらくで最も重要な公表」とした。
 
-リーマン予想は1859年に示されて以来、167年間解かれていない数学で最も有名な問題の一つ。Anthropicのレヴェント・アルポゲ氏は11月20日、Claudeを使って一般化リーマン予想を証明したとし、論文ではなく、証明をコンピューターで確かめられる言語Lean用のライブラリ（約1700万行、約1.3GB）と短い文書で公開した。証明のコードはLean用の数学ライブラリMathlibだけに直接依存している。数学者のエリオット・グレイザー氏は、Leanで書かれた命題が一般化リーマン予想そのものであることを確認し、Lean側の不具合で誤る確率は1%を大きく下回るとした。その後2つのグループが主張を検証したと報じられ、LeanとMathlibのコミュニティも、開発組織Lean FROとMathlib Initiativeが支持する共同声明で、証明が正しいと全面的に確信していると表明した。数時間後には、スタンフォード大学の数学者アレッサンドロ・マスッロ氏が人間だけで書いた別の証明案を公開した。Hacker Newsで690ポイント・548件のコメントを集めたほか、日本でもYahoo!ニュースのトピックスに「生成AIが証明か」として掲載された。解説: Leanのような「証明支援系」は、証明の一歩一歩が正しいかを機械的に確かめるソフト。人が全部を読み切れないほど長い証明でも機械で確かめられるため、AIが出した数学の成果を人の査読を待たずに検証できる時代に入りつつあることを示している。
+OpenAIの主任科学者は、共通の安全基準に近づくため、事前学習の進み具合をこれまでより透明にすると説明した。論考では、パープレキシティなどの測定値に基づく共通の上限を設け、その先への進歩はAIの振る舞いを理解できる能力が追いつくまで止めるべきだと主張している。サム・アルトマンCEOはXで「ここしばらくでOpenAIが出した最も重要なもの」と述べ、業界が共通の上限に合意できれば安全性と制御の確保に役立つとの考えを示した。Bloomberg、TechCrunchなども、OpenAIの主任科学者が業界にAI開発の制限を促したと報じた。上限の具体的な数値や、他社が参加するかどうかは候補の情報からは分からない。解説: パープレキシティは、AIが文章の続きをどれだけ正確に予測できるかを表す指標で、低いほど賢いとされる。最先端の開発企業が自ら開発のペースに歯止めを提案するのは異例で、今後の業界の自主ルールや各国の規制づくりの議論に影響し得る。
 
-出典: The Guardian、CNET Japan、The Decoder、Latent Space、The New York Times、@YahooNewsTopics
-- https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjl5ODZTYXRNU2pfRmhEdnR0ckVzdE9iVVhrX3ZmZzZTMl9acTJENHAyUUFJazdRNGw1a2pES2pjWEpuTG1qTmtfNjBCd1NTQkxXb0c0X2pwSzZtNDJpWS1HbUR6aU5PUC1Gc1N0cXNEZEV5cTd2ZnYtWk9oWU95d3lERkRUOHdSQXRFSTY2OUllVktJenpTODQzU2g?oc=5
-- https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DWGFvR3l2MUZjdUdGUVh0MW5MT2o3cWVrOUJHX1ZoaUlaUld4NENVMTlVWnpVOElETnBGQlhmbUNjV3BZeC1SbjJFbE5BYWFzYWc?oc=5
-- https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/
-- https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/
-- https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU96R3pxbVo0NDIzSUl5Szd6T0VkZzRUY1F3RE9NUnRPWU1tbnBRZkVPOWNDclpHX3hUTXo1QndXdENHb2Q1cFU2WnVwLWp0eG00dDFWcTBNR042Y3NFdUdtZGY4ODZUSnRTMFZGUnNFNFYyRGdvaHJCdVNra2k0T2NTeDZnbTdHcE83WQ?oc=5
-- https://x.com/YahooNewsTopics/status/2123912270648573969
+出典: OpenAI、@sama、@merettm、Bloomberg.com、TechCrunch、Unite.AI
+- https://news.google.com/rss/articles/CBMiY0FVX3lxTE96Sm1EaVlsMHctNGtBMDBYdVRreWpySVdVS1RhSVZCUzk3enZHQmlIS3lWY2Rmajh2Q3RNZWU2RDEwc3ZEX2tONEpsbEN6RXowZk1ySVdaWXVVR09jX21aelV6UQ?oc=5
+- https://x.com/sama/status/2124551594691932405
+- https://x.com/merettm/status/2124549218995949967
+- https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjVTYVIwT3huVU8teHdXRHdnWGxOUTI5d1J6elZhWktVMVpSZDhhRmk5eV82c0JuRDBSUWNHdl84Z253WDJDbmd6SXhiNlFsdkxhM2gxWTVoTnY2ZkdrZ0dVam1OVXNSZWIwUnBQaTU4bEhJNTZValFSQ1Naam1xb1FkTklSZXI2Ums4d19sUjVheGtLNGhUWjFPcEVyd0ZIRmJlX0FqNXF5cHpCR2pjczF5WQ?oc=5
+- https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGxIY24yOU1LOUlMeVhETGlMMUZaVjN6SHZzSkduYTluS1RkZzVxUktHR2dFRndlZEUxdjBmQXlpdzRkMjhIVDRaTXlsTUUzbzFud0Y3R1ZaUzhxS3dlYUVaNlgzSDB6cVNNMTNzNGRSNHYwaGp0MkdTNmptYzZxRG1GeVRmVzdaRjNkWkU1b21UTWROUGJrUWJ5UksyeGtPZG1PSQ?oc=5
+- https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWZ1OHRReS15SmE3TUhqYUhZY3E4V284R09RTzMydF9jbUJWYTVBbUJzM2Q2N01DYlc3Q2xzQkpaclk3c0EyczdGb3J6TXNKNVdQZGoybElNanFiR0NnZm5jd0lqZEo3cTFwdEhIVnhhZV9fZlM3ZU5iRzNsZDJoZWY5UTg3UjFSMjIwQWpTeDdNTEZ4Z0drNzIyaw?oc=5
 
-### OpenAI、AIに買い物を任せる支払い機能『ChatGPT Wallet』開始
+### Anthropicの数学者、Claudeと難問ナビエ・ストークス方程式も証明と主張
 
-OpenAIが、ChatGPTのAIに代わりに買い物をさせるための支払い機能「ChatGPT Wallet」を始めたと米Mashableが報じた。OpenAIは安全にAIへ買い物を任せられる仕組みだと説明している。
+リーマン予想に続き、Anthropicの数学者レベント・アルポーゲ氏がニューヨーク大学のバックマスター教授と、水や空気の動きを表すナビエ・ストークス方程式の解が有限の時間で破綻することを示したとする論文を11月20日に公開した。ミレニアム懸賞問題の1つで、Claudeと協力し、検証用のLeanのコードも公開した。
 
-出典: Mashable
-- https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHeTFKZ0NySWhLdXF5bXRNLU5MOHJUUU9WcTVwOGFOc2xNaEstLVp6cy1Ia3BKTzJFczNBY2NOTW56SHJIWXRzY2UxY2NhQmJnQUgtZG5MemVpOG5XcWtUdjhWUzRjbjQ?oc=5
+論文は79ページで、外から力を加えない3次元のナビエ・ストークス方程式で、解が有限時間で「爆発」することを示したと主張している。証明支援系Leanで書いた形式証明のコードも同時に公開された。数学者のテレンス・タオ氏は、証明の大まかな戦略は明らかになったが、正式な専門的な証明文に整える必要があるとの見方を示した。主張が成り立つかは今後の独立した検証次第となる。同じ数学者が同じ日に2つのミレニアム懸賞問題の証明を主張した形で、リーマン予想の方はLeanのコミュニティが「正しい」と認定している。同日には、イタリアの数学者アレッサンドロ・マリア・マスッロ氏による、人間だけで書いたリーマン予想の証明の草稿も公開された。解説: ミレニアム懸賞問題は米クレイ数学研究所が各100万ドルの懸賞金をかける7つの難問。ナビエ・ストークス方程式は天気予報や航空機設計などで使う流体の基本方程式で、AIが最先端の数学研究で中心的な役割を担い始めたことを示す例となる。
 
-### 米シティなど銀行、外部AIエージェントによる送金被害を補償せず 規約変更
+出典: 量子位、ITmedia AI+
+- https://www.qbitai.com/2026/11/511870.html
+- https://www.itmedia.co.jp/news/article/2611/22/2000003388/
 
-米シティ・PNC・シチズンズが今週規約を変え、ログイン情報を渡した外部のAIエージェントの操作は本人の操作とみなすとXの投稿が伝えた。AIがだまされて送金しても補償されない恐れがある。
+### メルカリ、Notion AIの委託先への不正アクセスで3796人分流出の恐れ
 
-出典: @Megatron_ron
-- https://x.com/Megatron_ron/status/2124200531145187691
+メルカリは、業務で使う「Notion AI」のAI処理の委託先であるFireworks AIへの不正アクセスで、従業員の入力内容やAIの回答記録の一部が流出した可能性があると発表した。顧客1522人分、取引先の担当者など571人分を含む計3796人分の情報が対象となる。
 
-### GPT-6.2 Astra、双腕ロボット操作の成功率が2カ月で倍増 41.2%
+対象は顧客1522人分、取引先の担当者など571人分、採用応募者169人分、派遣社員と業務委託先、退職者1534人分で、計3796人分に上る。Fireworksは11月17日、10月に起きたセキュリティ事案が2件あったと公表した。このうち10月23〜30日の事案では、研究開発用のマシンを置いていた外部のクラウド事業者への侵害を足がかりに、開発環境から本番システムの一部にアクセスされた。もう1件では、盗まれた認証情報とサービスの脆弱性を悪用した不正アクセスが確認された。解説: 業務用のAIサービスでは、入力した文章が裏側で別の会社（AIの計算を請け負う事業者）に渡ることが多い。自社が使うAIツールの委託先まで含めて、どんな情報を入力してよいかを決めておくことが重要になる。
 
-米XDOFの評価で、OpenAIのGPT-6.2 Astraが双腕ロボットで16の作業をこなした成功率は41.2%と、2カ月前のGPT-6 Astraの19.6%から倍増。これまでAIができなかった結び目作りとTシャツ広げにも成功した。
+出典: ITmedia AI+
+- https://kn.itmedia.co.jp/kn/article/2611/23/2000003393/
 
-出典: 量子位
-- https://www.qbitai.com/2026/11/511779.html
+### 格安AI仲介業者が鍵を盗み利用者の依頼を盗み見 Dragosが200万件で検証
 
-### ByteDance、3段階の訓練だけで大手並みの公開AIエージェント『Axion 1.0』
-
-TikTok親会社ByteDanceと米大学のチームが、3段階の訓練だけでOpenAIやAnthropicの上位モデルに評価で迫るAIエージェント「Axion 1.0」を公開モデルとして発表。訓練の段階数より厳選したデータが効くと主張する。
+セキュリティ企業Dragosが偽の認証情報入りのAIへの依頼約200万件で調べ、侵害された事業者3社以上、盗まれたAWSの鍵数百件、利用者の依頼を読む転売業者を確認した。
 
 出典: The Decoder
-- https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/
+- https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/
 
-### AI開発ツールClaude Code新版、頼むとグラフを描く『easel』を追加
+### AI評価団体METR、AIの進歩が安全性の検証を上回る速さと警告
 
-v2.1.330で、頼んだときやMCP（外部ツール連携）の計測結果にグラフを描く機能easelを追加（Pro・Max等、macOS・Linux）。企業の管理画面で管理する組織へのログインにも対応した。
-
-出典: Claude Code リリース
-- https://github.com/anthropics/claude-code/releases/tag/v2.1.330
-
-### 元DeepSeek開発者、PCを操作する公開AIエージェント『Linger』
-
-DeepSeekの初期モデルの開発者Tony Zhang氏が、PCのブラウザ・メール・カレンダーを操作するAIエージェント「Linger」をオープンソースで公開。手元で動くAIにも対応し、12GBのGPUで動かせるという。
-
-出典: 量子位
-- https://www.qbitai.com/2026/11/511570.html
-
-### NVIDIA研究者、長文を丸ごと読ませず要約と検索で同等の結果を安く
-
-NVIDIAの研究チームが、AIに大量の文章を一度に読ませるより、定期的な要約と狙ったキーワード検索の方が、多くの試験でほぼ同じ結果をはるかに低い費用で出せたと発表した。
+METRは、Opus 5.5やGPT-6 AstraなどがAI研究の作業で急速に伸びる一方で測るのが難しくなり、今の公開データでは研究の急加速を否定できないと報告した。
 
 出典: The Decoder
-- https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/
+- https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/
 
-### GoogleのGemini Notebook、資料を操作できるWebサイトに変換可能に
+### NVIDIA、車内で運転を計画し理由も説明する自動運転AI『Alpamayo 2 Edge』
 
-GoogleのAIノート機能「Gemini Notebook」で、読み込ませた資料を、操作して読めるWebサイトの形に変換できるようになった。
+NVIDIAが20億規模の自動運転向けAIを公開。車載コンピューターDRIVE AGX Thorで走行経路を計画して理由を説明し、映像から経路を出すまで160〜190ミリ秒。
 
-出典: ケータイ Watch
-- https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LTHdwRUxnVWNmMUhLdW9HQkxmTU0xOXdxYU95djQxM1M1cEpYTHlpaGQ3QnFJWU9RbDVPeGJITU1QUkVibUEtd3hZWUkxeW5OempoY0tCdmJDa1dkdUY0eENzcFB4TDg?oc=5
+出典: MarkTechPost
+- https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/
 
-### Perplexity、画像や図表入り資料も探せる検索用AI 2種を提供
+### AIコーディングエージェント、模擬の職場では課題の完了1割未満 新評価
 
-Perplexityが、文章・画像・図表入り文書から情報を探すための埋め込みモデル（内容を数値に変えて似たものを探すAI）2種をOpenRouterで提供開始。低コストの0.6B版と大型の9B版。
-
-出典: perplexity
-- https://openrouter.ai/perplexity/pplx-embed-v2-context-0.6b
-- https://openrouter.ai/perplexity/pplx-embed-v2-context-9b
-
-### 中国テンセント、映像と音声をまとめて理解するAI『WeMM-Video』公開
-
-テンセントが、文章・画像・音声・動画を読み取って答える中国語・英語対応のAI「WeMM-Video」をHugging Faceで公開。総350億パラメータのうち30億だけを動かす方式で軽く動く。
-
-出典: Hugging Face / tencent
-- https://huggingface.co/tencent/WeMM-Video-35BA3B
-
-### OpenAI、GPT-6.2向け指示文の手引き 会話履歴の編集で推論が消える点も
-
-OpenAIがGPT-6.2 AstraとSolの、回答が短すぎる・不要な質問をする等の癖を直す指示文の雛形を公開。APIで会話履歴を編集すると過去の推論内容が捨てられ、費用や質に響くと注意した。
+同僚や管理ボード、不完全な引き継ぎがある模擬のソフト会社で開発を続けさせる新しい評価で、Claude Opus 5.5やGPT-6 Astraでも完全に終えた課題は1割未満だった。
 
 出典: The Decoder
-- https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/
+- https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/
 
-### Thinking Machines、考える回数を変えられる研究用AIを公開
+### Perplexity、Webを定期的に見張り変化だけ知らせる『Monitor API』
 
-層を繰り返して考えるAI「Inkling 2 Mini」の研究版「TML-d24-varloop-research」をHugging Faceで公開。繰り返しの回数を固定せず選べ、文章と画像を読み取れる。
+決めた間隔でWebを検索し、重要な変化があった時だけAIエージェントにWebhook（自動通知）で知らせるAPIを開始。料金は1000回あたり1ドル。
 
-出典: Hugging Face / thinkingmachines
-- https://huggingface.co/thinkingmachines/TML-d24-varloop-research
+出典: The Decoder
+- https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/
 
-### AWS、自前運用のAIの費用を最大4割減らす共有キャッシュ手順を公開
+### コロンビア大など、GPU向け計算プログラムの誤りを証明で検査 38件のバグ発見
 
-GPUで自前運用するAIが同じ文脈を毎回計算し直す無駄をAmazon ElastiCacheでの共有で減らし、費用を最大40%・最初の応答までの時間を最大80%減らせるとする手順をAWSが公開した。
+コロンビア大学とCertiKの「TensorLean」は、GPUの計算部品が仕様どおりか数学的に証明する。FlashAttentionなど149件を調べ83件を正しいと証明、38件のバグを発見。
 
-出典: AWS ML
-- https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/
+出典: MarkTechPost
+- https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels/
+
+### GPT-6.2 AstraとSol、回答が3〜4割短く 不確かさを認める度合いは低下
+
+Artificial Analysisの評価で、回答は前の版より34〜40%短く直接的に。不確かさを認める点数はAstraで96→24に下がり、透明性ではClaudeが上回った。
+
+出典: The Decoder
+- https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/
+
+### スタンフォード大、動画生成AIを2〜4段階で済ませる『pi-H3』を公開
+
+スタンフォード大学などの研究者が、MiniMaxの動画生成AI「H3」を2〜4段階の計算で動かし、画像を復元する部品（VAEデコーダー）も不要にする追加部品を公開した。
+
+出典: Hugging Face / Lakonik
+- https://huggingface.co/Lakonik/pi-H3
 
 ## 株
 
-### ナスダック週間10%安で6年超ぶり大幅下落 半導体株は2001年以来最悪の週
+### アジア各国、株安に歯止め策 中国は信用取引規制を緩和、韓国・台湾も対応
 
-米国株は20日までの1週間で急落し、ナスダック100は週間10.4%安とコロナ危機以来の下げで、10月の高値から20%下がり弱気相場に入った。S&P500も約8.6%安となり、半導体株は2001年以来最悪の週になった。米SECが会計を調べているNVIDIAが14%急落し、上場したばかりのAnthropicも上場後の上昇分をほぼ失った。
+米国株の急落を受け、アジアの当局が株安に歯止めをかける対策を相次いで打ち出した。中国は信用取引（お金や株を借りて行う取引）の規制を緩和し、韓国と台湾も対応に動いた（ブルームバーグ）。週明けのアジア市場は、さらに値動きが荒くなることに身構えている。
 
-20日（金）だけでナスダック総合指数は5.3%、S&P500は3.7%、ナスダック100は5.6%下落した。英フィナンシャル・タイムズによると、ナスダック100は1週間で10.4%下げ、10月の高値から20%下がって弱気相場の水準に入った。S&P500も調整局面に入り、ナスダックは2026年の年初来でマイナスに転じた。半導体株は2001年以来最悪の週となり、エヌビディアは米SECが会計を調べていることを受けて14%下落し、2008年以来の長い週間連続下落となった。売りの背景として、巨額のAI設備投資が回収できるのかという疑問、エヌビディアの経営陣交代や会計問題・中国との取引を巡る疑念、中間選挙での民主党勝利後の政治的な逆風、金利の上昇が重なったと報じられている。史上最大のIPOを果たしたアンソロピックも上場の翌日に上昇分のほとんどを失い、米WSJは、同社と助言役はAI関連株が最も荒れている時期の上場にリスクがあると分かっていたが、ここまでの悪条件は想定していなかったと伝えた。解説: 「調整局面」は直近の高値から10%以上、「弱気相場」は20%以上下がった状態を指す。AI関連の大型株は指数に占める比重が大きいため、AIへの期待がしぼむと指数全体や日本の半導体・AI関連株、投資信託・NISAの評価額にも影響が広がりやすい。
+米国ではS&P500とナスダック100が調整局面に入り、ナスダック100は弱気相場に近づいている。ブルームバーグは、ウォール街の急落でリスクを取る意欲が揺らぐなか、アジアの当局が市場の下支えを強めていると伝えた。ゴールドマン・サックスのトレーディング部門は、先週の下落で米国株に買いの好機が生まれたとする一方、投資家の持ち高はなお高く、本格的な反発に必要な投げ売りがまだ起きていない可能性があると注意を促した。安値で買う動きにもためらいが見られると報じられている。解説: 調整局面は直近の高値から10%以上、弱気相場は20%以上下げた状態を指す一般的な目安。信用取引の規制緩和は買いやすくして売り圧力を和らげる狙いがあるが、不安の原因が残ると効果は限られることもある。
 
-出典: CNBC、Yahoo Finance、Yahoo!ニュース
-- https://www.cnbc.com/investingclub/2026/11/21/during-wall-streets-worst-week-in-over-a-year-we-put-money-to-work-what-were-buying.html
-- https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmc2cHN6ZXN3Y1BKcGNfazRTNUNYTWp2enR1RVp4d2VEWnE4NE4yWFhwQkpYSDRMdzU5U3RTQTdtMzFOSGtVYmd4RnZNYWthSGdPUVY2MmRab3FUX0lLQWdZZ19tSmh0NktIWUxLMXVQRVl3dDByUExZbzVENzhiY25vRTl2cnNJcEtkR202Q0tIdlFWWURQTEFDaHVORU1FYkR6MXJQaFpZdTU3Q1hvcjRPdXU3NXI3ekZKclJycmVROU84Q0E?oc=5
-- https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html
-- https://news.yahoo.co.jp/pickup/6603352?source=rss
+出典: @BloombergJapan、Bloomberg、FOREX.com
+- https://x.com/BloombergJapan/status/2124537172137058571
+- https://www.bloomberg.com/news/articles/2026-11-22/asia-braces-for-more-volatility-after-us-selloff-markets-wrap
+- https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHZDWmtVSXI3aWVsT1EtbUNXRXljUmZrYkdqOUZlQTZORkM0M2hyZmM1UlV4czA0X2JMcEIxVjItRW1GSVRleG1LWGhYYXBJcnRHZDJyTmt3M3JwaXBuV3NUNzJrNVozSXQxYjNLSFVmakxxOUU3Y25xMVBjZXNSOUp4emRxQnBwQlVqbExDcDJpZl9WSHgxZVJfNGZ4RjJH?oc=5
+- https://www.bloomberg.com/news/articles/2026-11-22/dip-buyers-hesitate-to-step-in-as-nasdaq-100-nears-a-bear-market
+- https://www.bloomberg.com/news/articles/2026-11-22/goldman-traders-see-entry-point-in-us-stocks-but-warn-of-risks
 
-### 世界の原油輸出が過去最大の日量4700万バレル ホルムズ迂回で回復
+### 中国車、39カ国で販売台数が日本車を上回る ドイツなど EVで攻勢
 
-日経によると、世界の原油輸出量が1日4700万バレルと最大になった。ホルムズ海峡を迂回するルートや代替の調達で回復した。
+日経によると、ドイツなど39カ国で中国メーカーの車の販売数が日本車を逆転した。EV（電気自動車）が日本車の市場を切り崩している。
 
 出典: @nikkei
-- https://x.com/nikkei/status/2123967991146524756
+- https://x.com/nikkei/status/2124415439769837944
+
+### 人型ロボ新興Foundation、資金難で社員の医療保険を打ち切り
+
+エリック・トランプ氏が支援する米Foundation Future Industriesが社員の医療保険を終了（CNBC）。韓国Base Groupの1.5億ドル出資を待ちつつ緊急融資を探している。
+
+出典: CNBC
+- https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html
 
 ## 仮想通貨
 
-### ビットコイン、2年ぶり安値5万5106ドルから反発 6万ドルを回復
+### 米取引所Kraken、カナダドル建てビットコインが一時1.7万ドル相当 取引は有効
 
-ビットコインは21日未明（米東部時間）に5万5106ドルと2024年9月以来の安値を付けた後、約9%反発して6万ドルを回復した。急落の過程で、値上がりに賭けた取引を中心に約18億ドルが強制決済された。
+金曜午後（米東部時間）からKrakenのカナダドル建て市場に強い売りが集中し、他市場より大幅に安くなった。同社は全注文を正しく処理し不正侵入の形跡もないとして、約定を取り消さない。
 
-同じ時間帯にイーサリアムは1535.37ドルと6月26日以来、ソラナは64.81ドルと6月25日以来の安値を付けた。アンソロピック上場後のAI関連株安が波及し、仮想通貨の恐怖指数は2月以来の悪い水準になった。マイナー（採掘業者）の売りや、ストラテジー社が11月30日にMSCI株価指数から外れることへの警戒も重荷になった。コインベースの週間レポートは、ビットコインが週間で約12%下がり200週移動平均線を割り込んだと指摘し、2022年の利上げ局面ではそこからさらに約25%下落したとしている。ビットコインを85万849BTC保有するストラテジーは、平均取得価格7万5452ドルを下回る中で「保有分はすべて担保に入れていない」と説明した。XRPは10%下落し、XRPのETFの資産は10億ドルを下回った。解説: 強制決済（清算）は、借りたお金で取引している人の証拠金が足りなくなり、取引所が自動で売買を閉じること。連鎖すると値動きが大きくなる。200週移動平均線は約4年間の平均価格で、長期の下値の目安とされる。
-
-出典: @DecryptMedia、CoinDesk、CoinPost
-- https://x.com/DecryptMedia/status/2124077645025378714
-- https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open
-- https://news.google.com/rss/articles/CBMizwFBVV95cUxPazQwdWlpUGFEeW94QjNwc09ZYzFHblczcTFvUEI3SzdwMTE4cWw4T0RlcFhJcE50cWhhcWVaWnVxekgzVWJDWjNpWTJoZnEwcDBmVHA4NUZyVi1rNUU0dkRFZkpOMkZrYlBseEN4WWFFenlSbFJZVXp3REFlaUZ1UjNGTjdELVhDalhvd1lFNGJMUHktUlpDOWtCajF3TmZKYy1XOURObVAySU9yRS1Oclc2QTZaR2J5WGhpcXpoRWowaFJEUnpwUEFXYXNtYWs?oc=5
-- https://x.com/DecryptMedia/status/2124004885335048549
-- https://coinpost.jp/?p=749050
-- https://x.com/DecryptMedia/status/2124137000999788589
-- https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion
-- https://coinpost.jp/?p=749035
-
-### Bitcoin Core（ビットコインの基本ソフト）、ノード停止の不具合を修正
-
-1つのIDを5万回繰り返すとノード（取引を検証・中継するコンピューター）を止められる不具合を20日に修正。Block傘下SpiralのAI検査ツール「Loupe」が発見した。
-
-出典: CoinDesk
-- https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug
-
-### クロスチェーン取引のChainflip、486万ドル流出 FLIPは34%急落
-
-異なるブロックチェーン間で通貨を交換するChainflipの保管庫から約486万ドルが引き出された。正規の署名が使われ、払い出しを承認する鍵が漏れた可能性がある。
-
-出典: CoinDesk、The Block
-- https://www.coindesk.com/business/2026/11/21/cross-chain-protocol-chainflip-s-flip-tanks-30-after-suspected-usd4-86-million-vault-drain
-- https://www.theblock.co/news/defi/2026-11-21-chainflips-flip-drops-34-after-attacker-drains-4-86-million-from-vault-with-suspected-key-compromise-444804
-
-### 仮想通貨Cyber、ブリッジから約110万ドル不正流出か 韓国取引所が入出金停止
-
-CYBER約521万枚（約110万ドル）がソラナ上で発行され、イーサリアム側のブリッジ（チェーン間の橋渡し）から引き出された。韓国のUpbitとBithumbが入出金を止めた。
-
-出典: The Block、@TheBlockCo
-- https://www.theblock.co/news/defi/2026-11-21-cyber-investigating-suspected-1-million-bridge-exploit-as-upbit-bithumb-freeze-transfers-444810
-- https://x.com/TheBlockCo/status/2124206161906008388
-
-### 香港、仮想通貨の保管・助言業者も免許制に 改正法案を公表
-
-香港政府は、取引所に加え仮想通貨の保管・助言・売買仲介・運用の業者を免許または登録制にする改正法案を公表した。12月2日に立法会で審議を始める。
-
-出典: Cointelegraph
-- https://cointelegraph.com/news/hong-kong-crypto-custody-advisory-licensing-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+出典: Cointelegraph、@DecryptMedia
+- https://cointelegraph.com/news/bitcoin-17k-kraken-canadian-dollar-market-trades-stand?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+- https://x.com/DecryptMedia/status/2124593762185941318
 - https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+
+### クロスチェーン交換のChainflip、流出被害1200万ドルに拡大 報奨金10%提示
+
+当初486万ドルとした被害は、122.86BTC・520.22ETH・USDC約325万・USDT約76万の計約1200万ドルに。9割を返せば1割を報奨金とし、捜査当局への申し立ても取り下げると犯人に呼びかけた。
+
+出典: Cointelegraph、The Block、@DecryptMedia
+- https://cointelegraph.com/news/chainflip-12m-crypto-hack-10-percent-bounty?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+- https://www.theblock.co/news/defi/2026-11-22-chainflips-losses-climb-to-12-million-after-protocol-discloses-122-9-btc-theft-offers-hacker-bounty-444829
+- https://x.com/DecryptMedia/status/2124563571288035601
+
+### ロシア、取引所での仮想通貨売買を解禁 中央銀行が規則を承認すれば開始
+
+11月22日から、ロシアの取引所はロシア中央銀行が取引規則を承認すれば仮想通貨の売買を始められるようになった。
+
+出典: @DecryptMedia
+- https://x.com/DecryptMedia/status/2124578661731074530
+
+### 国税局、仮想通貨の税務調査を強化へ 申告漏れ39億円超と報道
+
+国税当局が暗号資産の取引に対する税務調査を強める方針で、申告漏れは39億円超に上ると報じられた（NADA NEWS）。
+
+出典: Yahoo!ニュース
+- https://news.google.com/rss/articles/CBMif0FVX3lxTE1sY29ldFVMbUsyT01iWkNtYko2azJOX05pV1djZm5XbWY3ejY2XzV0aTBFUHNUNXVLQzNPaGZZNnZYLUtBcS11LVllY0JIdkpTRF9xT0p3ejRhWEcxNURoZEFXMFFHdl9EZkVpSU42X3dkaUl2ZmZ5UjZRNlRpXzg?oc=5
+
+### 悪質広告で日本のiPhoneも標的、仮想通貨ウォレット情報流出の恐れ
+
+調査によると、悪質な広告を通じて暗号資産ウォレットの情報が盗まれる恐れがあり、日本のiPhone利用者も標的になっている（NADA NEWS）。
+
+出典: Yahoo!ファイナンス
+- https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3ZjZkZkRExfUTZnTDZZUkttMmRwYnBqbUxtVGZ5UEVhYlJJT3c0b3poNFh1SlNocHpxR1pFVFJCVHhBX0lraWpsVTdHdG5ndzFfZ0UxNGZUUWVnblg4NlFuNGJhc1kzR0h5bGJCbkM4d182c2Fud3R2aFdRdU44SHFpblp1aGM?oc=5
+
+### 財務省研究会、国債トークン化を実機で検証へ 27年3月までカントン上で
+
+プログマが事務局のコンソーシアムが、11月〜27年3月に機関投資家向けブロックチェーン「カントン」上でトークン化国債などを発行し、24時間365日の決済を試す計画を示した。
+
+出典: CoinPost
+- https://coinpost.jp/?p=749074
+
+### Pumpfun、Web版の外部ウォレット接続を30日終了 秘密鍵の入力を案内
+
+トークン発行サイトPumpfunは11月30日、Web版で外部ウォレットによるログインを終える。移行ではウォレットの秘密鍵の貼り付けを求め、鍵は暗号化してPrivyが保管するという。
+
+出典: @DecryptMedia
+- https://x.com/DecryptMedia/status/2124608861134889176
+
+### Google量子チップWillow、古典の上限超え 魔方陣ゲームで98.3%勝利
+
+科学誌Scienceの論文で、Willowは4量子ビットの「魔方陣ゲーム」に98.3%勝ち、古典的な戦略の上限88.9%を上回った。実用的な量子計算の実証ではなく、ハードウェアの性能試験にあたる。
+
+出典: Decrypt
+- https://decrypt.co/383743/googles-quantum-chip-beats-classical-limits-in-impossible-game-tests-105-qubits
+
+### 韓国、上場企業など約3500社に仮想通貨の購入を認める方針と報道
+
+韓国が、上場企業など約3500社に暗号資産の購入を認める方針だと報じられた（NADA NEWS）。
+
+出典: Yahoo!ファイナンス
+- https://news.google.com/rss/articles/CBMihwFBVV95cUxNajV5N01fc2RKN0k4bTVkaEZWT29takNFOUROTHBORnhXay1rVnVpMTUzb2RTckJCVVpoSXVPakZucUdOZk8tajEwS3JLcFIzZkw4TXlMREhZRGtURTNpUk5qanBEaVZmMnBNMzBLV1ZSSWJ2OEljenJ4RzMtYklseWxuc1l2TEk?oc=5
+
+### 米運用会社ARK、仮想通貨ETF2本の申請を取り下げへ ビットコイン除く型を含む
+
+ARKは20日、1月23日に申請した仮想通貨ETF2本について「進める意向はない」と米証券取引委員会（SEC）に伝えた。1本はビットコインを除く仮想通貨に投資する型。
+
+出典: @DecryptMedia
+- https://x.com/DecryptMedia/status/2124269122376671611
+
+### ソラナ、『メインネットベータ』を卒業し正式版『Solana 1.0』に
+
+先週ロンドンで開かれたカンファレンスBreakpointで、ソラナが試験段階を示す「ベータ」から正式な「メインネット」に移行した。米送金網Zelleもソラナ上で125万ドルの秘匿送金を実演した。
+
+出典: @solana
+- https://x.com/solana/status/2124495618542604462
 
 ## テクノロジー
 
-### メルカリ、AIに入力した個人情報が漏えいした恐れ リスト型攻撃も
+### テスラ、運転支援FSD v15を配信 周囲をAIで写実的に描画
 
-NHKは、メルカリでAIに入力した個人情報が漏えいした恐れがあると報じた。「リスト型攻撃」（他で流出したIDとパスワードを使う不正ログイン）にも触れている。
-
-出典: @nhk_news
-- https://x.com/nhk_news/status/2124013703054172217
-
-### OpenRouterなどAI中継サービス、送信した鍵の盗用を研究者が確認
-
-OpenRouterやVercelなどAIへの中継サービスを通る通信に200万件の罠用の認証情報を仕込んだところ、データを残さない設定でも情報が漏れ、鍵が盗まれる例が多く見つかった。
+テスラは21日、一部の車両に運転支援ソフト「FSD v15」を配信した。車の周囲を写実的な映像で表示し、マスク氏はゲームエンジンを使わないリアルタイムのAI動画生成だとしている。
 
 出典: Techmeme
-- https://www.techmeme.com/261121/p10#a261121p10
+- https://www.techmeme.com/261122/p4#a261122p4
 
-### Microsoft、タスク管理アプリ『To Do』を2027年6月末で終了
+### トヨタ・日産・ホンダ、部品の共通化を開始 鋼材品質や配線の色分けから
 
-Microsoftは2027年6月30日にTo Doを終了する予定。仕事・学校のアカウントはPlannerへ移行できるが、個人アカウント向けの代わりは用意しない。
+3社は生産コストを下げるため一部部品の標準化を始める（Automotive News）。鋼材の品質基準や樹脂の手順、配線の色分けをそろえることから始め、国内部品メーカーと協議に入った。
 
-出典: Techmeme
-- https://www.techmeme.com/261121/p3#a261121p3
+出典: Hacker News
+- https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/
 
-### AI活用でナビエ・ストークス方程式の解の爆発を証明 OpenAIの解の穴を補う
+### SpaceX、同じ発射台から32時間で連続打ち上げ 最短間隔を更新
 
-米ニューヨーク大のBuckmaster教授とアンソロピックのAlpöge氏が、流体の方程式で解が爆発する（無限大になる）ことをAIの助けで証明。OpenAIの先行結果の抜け穴を塞いだという。
+SpaceXは22日、カリフォルニアの発射台4Eからファルコン9で米偵察衛星NROL-136を打ち上げた。前回のUSSF-317から32時間後で、同じ発射台での最短間隔となった。
 
-出典: Techmeme
-- https://www.techmeme.com/261121/p4#a261121p4
-
-### NVIDIA前CEOの交際相手、中国へのGPU横流し網と関係 英FT報道
-
-英FTの調査報道によると、フアン前CEOと交際していた中国人幹部Alice Huang氏は、NVIDIA製半導体を中国へ流す数百のペーパー会社の網とつながりがあった。
-
-出典: Techmeme
-- https://www.techmeme.com/261121/p9#a261121p9
-
-### 米FBIの犯罪情報データベースNCICに不正侵入 トランプ氏も確認
-
-全米の警察が手配情報や身元確認に使うFBIの全米犯罪情報センター（NCIC）が侵入を受け、FBIが調査している。被害の範囲はまだ分かっていない。
-
-出典: TechCrunch
-- https://techcrunch.com/2026/11/21/trump-says-reported-fbi-database-hack-is-not-good/
-
-### 金沢大、ダイヤモンド製半導体を人工衛星に搭載へ 世界初、28年完成
-
-金沢大学が、ダイヤモンドでつくった半導体を載せた人工衛星を開発する。世界初の試みで、2028年の完成を目指す。
-
-出典: 北國新聞、47NEWS
-- https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zbUxSNTdTTEU4SE51MUo1TlMzLVR0R1ZGUXBnc3dybzBVNldnSk1SbjE0UzZWNTdYc3E0bkVsTHl0RkgzVDM2QlZfdURYdHZZSmRGVS1adw?oc=5
-- https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ERnNwekpocGZmd21IY1lFN2ctVkZmTmtVSXVBazhfSGpTM1REN0FSZ2c5YkZjU3JTTHFvQVpxSU9xTVVmc0o3Q3dPOA?oc=5
+出典: @SpaceX、Space
+- https://x.com/SpaceX/status/2124576203113636183
+- https://news.google.com/rss/articles/CBMivwFBVV95cUxONEZiYjVhWTBHd18zRFRDbUVLa2NTZ01tb1ZmZ1dQYzhuR0tqbkVELWRfX1ppSEJiZENiSWdJaW9aSE1RdzlfTUwzelNKOXphaVptMENyenR2TEJySXRMb2VYcUpwMjN4bUdzSGRpeFloS1M2QnV2cGVsT2ZpWVdhdzNKQ0VPWDJzTTZlUnpIQUJ3RklLNm9QYmN1RTVtQUxDb0REY2sxOGd5b0kxN0xTSjB5NmcxcmF6dElqeUxFYw?oc=5
 
 ## ロボティクス
 
-### 米メドトロニックの手術ロボ『Hugo』、一般外科で米FDAが認可
+### 経産省など、ロボット基盤モデルの支援策を新設 フィジカルAI実装へ
 
-医療機器大手メドトロニックのロボット支援手術システム「Hugo」が、米FDAから一般外科での使用の認可を得た。胆のう摘出や胃バイパス、ヘルニア、虫垂切除など腹部の手術に使え、対象は年約350万件に上る。
+経済産業省などが、ロボットを動かすAIの土台となる「基盤モデル」への支援策を新設した（日刊工業新聞）。現実世界で動くAI「フィジカルAI」の実用化を後押しする。
 
-Hugoはカートに載せた部品を組み合わせて使うモジュール型の手術支援ロボット。認可は上腹部の一般外科手術すべてを対象とし、胆のう摘出、ルーワイ胃バイパス、腹壁ヘルニア、小腸切除などを含む。下腹部では鼠径ヘルニアと虫垂切除も認められた。メドトロニックによると、これらの手術は米国で年約350万件ある。Hugoによる手術は世界で、同社の今年度末までに累計5万件を超える見通し。解説: FDAの認可は、米国でその用途に医療機器を販売・使用できるようになることを意味する。対象の手術が広がると導入する病院が増え、手術支援ロボット市場の競争が強まる。
+出典: 日刊工業新聞
+- https://www.nikkan.co.jp/articles/view/797894
 
-出典: The Robot Report
-- https://www.therobotreport.com/medtronics-hugo-surgical-robot-ready-for-bigger-operation/
+### 米カリフォルニア大学、空気圧の論理回路で動く柔らかいロボットが速度記録
 
-### 人型ロボ複数台が声の合図で物を共同運搬 2台で学んだ制御を4台に展開
+カリフォルニア大学サンディエゴ校の研究で、柔らかい素材のソフトロボットが地上走行の速度記録を伸ばした。マイコンで直接制御せず、空気圧の論理ゲートで動きを作る点が特徴（Hackaday）。
 
-リーダーの音声で動きをそろえ、各機体が全身を制御して物を運ぶ研究が紹介された。2台で学習した制御を、再学習なしで実機4台・シミュレーション10台に広げられた。
-
-出典: @ZappyZappy7
-- https://x.com/ZappyZappy7/status/2124100318434890197
+出典: Hackaday
+- https://hackaday.com/2026/11/22/soft-robot-made-for-the-races/
 
 ## ミーム
 
-### 【日本】『セロガキ』 朝日と散歩を好む子を指すドパガキの逆ネタが拡散
+### 【日本】『ちいかわ』 映画の掛け声と最新話の考察で盛り上がり
 
-刺激を求め続ける人を指す「ドパガキ」をもじり、休日の朝に日光を浴びて朝食と散歩をする「セロトニン中毒のガキ＝セロガキ」の時代だとする投稿が9.1万いいね・233万回表示に。「オキガキ」など派生も出ている。
+『映画ちいかわ 人魚の島のひみつ』の大ヒットで台詞「なんとかなれーッ」が広まり、21日には最新話の意外な展開を笑う投稿が2.8万いいね・146.9万回表示に。「ちいかわ(現象)」と「なんとかなれーッ」は新語・流行語大賞2026の候補30語に入った。
 
-流行語「ドパガキ」（ドーパミン中毒のガキ。ショート動画などの強い刺激ばかり求める人を指す）の流れから、11月21日に「ドパガキの時代はもう終わり、これからはセロトニン中毒のガキ“セロガキ”の時代」とする投稿が出た。休日の朝はカーテンを開けて朝日を浴び、朝食をとって散歩する、という健康的な暮らしをネタにしたもの。投稿は9.1万いいね・233万回表示に達した。返信では「人に親切にしペットの世話をする、オキシトシン中毒の“オキガキ”の時代が来る」といった派生も生まれている。ドパガキ自体はSHIBUYA109 lab.トレンド大賞2026のSNSミーム部門1位で、新語・流行語大賞のノミネート語にもなっている。解説: セロトニンやオキシトシンは、気分の安定や安心感に関わるとされる脳内物質。ドーパミン（快楽・刺激）との対比で生活習慣をもじるのがこのネタの遊び方。
+映画は今年の興行収入トップを走っていると報じられ、コミックス9巻は11月20日に発売された。Xでは、黄色いハチワレや4色のハチワレなど最新話の展開を考察して楽しむ投稿が多い。21日には「考察勢は全員落第」として、ハチワレのカメラがビームを放つ展開を予想できなかったと笑う投稿が拡散した。劇中の台詞「今だッ!!! なんとか・・・ なれーッ！！！」を引用する投稿も続いている。流行語大賞のトップテンと大賞は12月1日に発表される。解説: 新語・流行語大賞は、その年に話題になった言葉を選ぶ賞。候補入りは、ネットの外まで広く知られた目安になる。
 
 出典: X
-- https://x.com/hachihame/status/2124042369557573693
+- https://x.com/SAMEX_1u2y/status/2124157559485694283
 
-### 【海外】『Foe Yo Heah』 配信者の歌に赤ちゃん顔フィルターを重ねるネタ拡散
+### 【日本】『好きすぎて滅！』 M!LKの曲から『〇〇すぎて滅』が定着
 
-人気配信者Caseohが「Death Bed」を歌った切り抜きに赤ちゃん顔のフィルターを重ねた11月14日のTikTok投稿が4日で910万回超再生。同じフィルターを映画の名場面や有名人にかけた動画が各所に投稿されている。
+M!LKの楽曲「好きすぎて滅！」から、「〇〇すぎて滅」と気持ちを大げさに言う形が定着し、曲に合わせたダンス動画も多い。SNS総再生48億回超と報じられ、新語・流行語大賞2026の候補にも入った。
 
-元ネタは、配信者Caseohがゲーム「Roblox」のカラオケで「Death Bed (Coffee For Your Head)」を歌った2026年5月の切り抜き。11月14日にTikTokユーザー@cam_6615が、この映像に赤ちゃん顔（ベイビーフェイス）のフィルターを重ねて投稿し、4日で910万回以上再生された。歌詞の聞こえ方から「Foe Yo Heah」とも呼ばれ、フィルター付き動画の連投や、映画の名場面・有名人に同じフィルターをかける派生が広がった。カニエ・ウェストの歌だと言い張る冗談も出ている。ミーム解説サイトKnow Your Memeの週刊まとめにも載った。解説: 有名な配信の一場面に加工を重ね、別の素材にも同じ加工を当てはめていくのは、海外のショート動画で定番の広がり方。
+Billboard JAPAN 2026上半期の総合ソングで2位となり、TikTok音楽チャートのTOP50に9週連続で入ったと報じられた。上半期SNSワードランキング（リアプラス調査）では「〇〇すぎて滅」が50.8%で1位だった。22日にも、急に引っ張り出されたタレントがこの曲をきちんと踊れたとする動画が887いいねを集めた。「爆裂嬉しすぎて滅！」のように、日常の喜びを表す言い回しとしても使われている。解説: 「〇〇すぎて滅」は、感情が強すぎて消えてしまいそうなほどだと大げさに表す言い方。曲のダンスと一緒に広がったため、動画と言葉の両方で使われている。
 
-出典: ウェブ
-- https://knowyourmeme.com/memes/foe-yo-heah-caseoh-singing-death-bed-coffee-for-your-head
+出典: X
+- https://x.com/katsudon_bayfun/status/2124444970912567399
 
-### 【海外】『I Got So Mad』 怒って取ったささいな行動を大げさに語る大喜利
+### 【海外】GTA6発売で『GTA6より先に○○』ネタが引退、新ネタ続々
 
-TikTokのコメント欄で「怒りすぎて、歯みがき直後にオレンジジュースを飲んだ」など、ささいな行動を大げさに語る書き込みが10月下旬から広がり11月前半に急増。Know Your Memeが解説記事と週刊まとめで取り上げた。
+延期を茶化す「GTA6より前に◯◯が来た」構文が長く使われてきたが、11月19日の発売で「待たされネタ」を卒業する投稿が相次いだ。「GTA6より前にGTA7が来た」への切り替えや、発売のために仕事を休む大人のネタも出ている。
 
-出典: ウェブ
-- https://trending.knowyourmeme.com/editorials/guides/whats-the-i-got-so-mad-meme-the-viral-trend-about-absurd-ways-to-express-anger-explained
+Know Your Memeは11月18日付で22枚のGTA VIミーム特集を出し、マレーシアのMalay Mailは19日に「古い定番ミームが引退」と報じた。Shacknewsの18日のまとめにも発売日ネタが載った。ゲーム内でこの構文がパロディされているという話も投稿されている。Xでは「AIのDiscordの子猫がGTA 6 Onlineより先に来る」と、対象をオンライン版に移した投稿もある。解説: GTA（グランド・セフト・オート）は人気ゲームシリーズ。新作の発売が長く待たれたため、「GTA6より前に〇〇が起きた」は待ち時間の長さを表す定番の言い回しになっていた。
 
-### 【海外】『Microsoft 364』 Microsoft 365の大規模障害をもじったネタ
+出典: X
+- https://x.com/Riceindustri/status/2123834265402232946
 
-11月12〜13日にOutlook・Teams・Copilotが止まったMicrosoft 365の障害を「364」とダジャレにし、「大人の雪の日」と喜ぶ投稿などが拡散。Boston Globeなど複数媒体が報じ、MemeStandの週間ランキング3位。
+### 【海外】『My Moon My Man』 恋人との映像を曲に合わせてつなぐ形式
 
-出典: ウェブ
-- https://www.bostonglobe.com/2026/11/13/metro/microsoft-outage-internet-memes-guffaw/
+10月26日ごろからTikTokで、恋人との動画を曲に合わせてつなぎ歌詞の字幕を重ねる形式が拡大。Virloの集計で11/16〜22週に603本と形式1位、Xの投稿も9084いいね。
 
-### 【海外】『Fancy cafe POV』 高級カフェで席を間違えるAI製動画
+出典: X
+- https://x.com/pjkmine/status/2124291545842978863
 
-TikTokの@leehoustonxが投稿した、初めて高級カフェに行った気まずさを演じるPOV動画で、AIで作った席の取り違え場面を使う。MemeStandの11月14〜21日の週間ランキングで1位。
+### 【日本】『ドパガキ』 刺激中毒を自虐するスラング、日経も見出しに
 
-出典: ウェブ
-- https://memestand.com/trending-memes-this-week/
+「ドーパミン中毒のガキ」の略で、刺激がないと退屈な自分を自虐する言葉。22日には日経が見出しに使い、流行語大賞の候補、SHIBUYA109 lab.トレンド大賞SNSミーム部門1位。
+
+出典: X
+- https://x.com/nikkei/status/2124331388006457470
+
+### 【日本】『パンチくん』 ぬいぐるみを抱く子ザルの応援が続く
+
+市川市動植物園で人工哺育されたニホンザルがぬいぐるみを抱く姿で人気に。「#がんばれパンチ」で応援が続き、22日の園の投稿は1.3万いいね、入園者は約3800人。流行語大賞の候補。
+
+出典: X
+- https://x.com/ichikawa_zoo/status/2124421920691265844
+
+### 【海外】『二の腕ハート』 力こぶの上で手でハートを作るポーズ
+
+10月末からTikTokなどで、片腕の力こぶの上にもう片方の手でハートを作る動画が拡散。K-POPアイドルが踊った投稿は3800いいね超で、Know Your Memeは数百万再生と報じた。
+
+出典: X
+- https://x.com/L0VELYBEOMIE/status/2124491391799791621
+
+### 【海外】『He wanna pay full price』 大金を払う場面に口パク
+
+男性が「He wanna pay full price」と言う音声に口パクし、喜んで大金を払う場面などを演じる。11月8日ごろから広まり、Virloでは11/16〜22週に517投稿・前週比+628%。
+
+出典: X
+- https://x.com/lexxilovelacexo/status/2123903334080040962
+
+### 【日本】『ボンドロ』 ぷっくりシールの開封・交換ブームが続く
+
+クーリアの「ボンボンドロップシール」の開封動画や交換を投稿する遊びが続く。累計出荷は26年6月末に3400万枚と報じられ、新語・流行語大賞2026の候補。
+
+出典: X
+- https://x.com/kei_5221023/status/2124034905869021438
+
+### 【日本】『フレネミー』 友達のふりをした敵を指す言葉が若者に定着
+
+「Friend」と「Enemy」を合わせた語で、表面は友好的だが内心は敵意のある相手を指す。ショート動画から若者に広まり、流行語大賞2026の候補、109 lab.トレンド大賞SNSミーム部門2位。
+
+出典: X
+- https://x.com/Okasisuki225/status/2123789010632114407
+
+### 【海外】『Huss Huss Huss』 パーティーに行かない男の口パク続く
+
+「この町ではみんなパーティーに行くが俺だけ行かない」という台詞の口パクや、自分の過ごし方を見せる投稿が続く。Virloでは同形式が11/16〜22週に423投稿。
+
+出典: X
+- https://x.com/_mariamherself/status/2124581234382626933
+
+### 【日本】『チャッピー構文』 ChatGPTっぽい文体をまねる遊び
+
+ChatGPT（愛称「チャッピー」）の返答に特徴的な文体を面白がってまねる遊び。JC・JK流行語大賞2026上半期で3位に入った。
+
+出典: X
+- https://x.com/HIDE93621782/status/2123766201537237301
+
+### 【日本】『21歳キャバ嬢、あ、間違えた』 Vlog構文のまね動画
+
+大阪・北新地で働く華月さんのVlogが元で、関西弁の語りで「21歳キャバ嬢……あ、間違えた」と言い直す形をまねる。SHIBUYA109 lab.トレンド大賞のSNSミーム部門3位。
+
+出典: X
+- https://x.com/merurun_o0o/status/2123741142726455675
+
+### 【海外】『Liberty Biberty』 保険会社の新マスコットをけなすネタ
+
+米保険会社Liberty Mutualが7月に出した黄色いふわふわのマスコットのデザインをおちょくる投稿が続く。11月6日の週に批判が強まり、本社前で抗議活動も（Know Your Meme）。
+
+出典: X
+- https://x.com/yuckysoupy/status/2124334590533763147
+
+### 【海外】『Frutiger Aero yams』 2010年代風の美学に謎の返し
+
+2010年代風の「Frutiger Aero」美学への愛着に「yams（お尻）」という意味不明な返しを付ける投稿が11月初めにXで拡散。関連投稿は600いいね前後を集めている。
+
+出典: X
+- https://x.com/_Lady_Katie/status/2124320581713858788
+
+### 【海外】『W chews』 AI製の小人が料理を『W chews』と採点
+
+AIで作った小さな「Mini Producer」が料理を食べ「W chews（うまい）」「L nibbles（まずい）」と評価する動画形式。10月末のXの投稿から広まり、Know Your Memeの週刊まとめに入った。
+
+出典: X
+- https://x.com/MIAUFAILURE/status/2123611213150249466
+
+### 【海外】『Remember November 2026』 AIのクマの歌が時期ネタに
+
+AIのホッキョクグマが「2026年11月を思い出して」と歌う動画が元。11月に入り、当月のカレンダーや賞味期限と並べる時期ネタとして使われている（Know Your Meme）。
+
+出典: X
+- https://x.com/SilvrSolar123/status/2123566264539111880
+
+### 【日本】『風呂キャンセル』 入浴をやめることを指す言い方
+
+疲れや面倒で入浴をやめることを指し、「風呂キャンセル界隈」のハッシュタグでも使われる。リアプラスの上半期SNSワードランキングで2位。
+
+出典: X
+- https://x.com/Hirarialumi/status/2124624849406660764
+
+### 【日本】『タゴサク構文』 映画『爆弾』のスズキタゴサク風の言い回し
+
+映画『爆弾』の登場人物スズキタゴサクのセリフを元にした構文で、告知や解説をその口調で書く投稿がある。モデルプレスの「流行語大賞2026上半期」20語に選ばれた。
+
+出典: X
+- https://x.com/MenumanoSanma/status/2123958071751827574
