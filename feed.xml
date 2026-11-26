@@ -5,7 +5,60 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 26 Nov 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-11-27 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-27.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-27.md</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:04 +0900</pubDate>
+      <description>[AI] Anthropicの自律AIエージェント『Claude Duet』、日本で提供開始
+[AI] NVIDIA、東南アジア4カ国へのサーバー出荷を停止 米輸出規制強化で
+[AI] OpenAI、GPT-6.2の使用量の計算誤りを修正 上限到達が最大40%早く
+[AI] 中国Sand AI、動画生成AI『MAGI-2』公開 画像から動画で評価首位
+[AI] Microsoft、国家系ハッカーがAIで攻撃を自動化する『ARTEX』を分析
+[AI] アリババの音声AI『Qwen-Audio-3.1』、59言語の文字起こしに対応
+[AI] Thinking MachinesのAI『Inkling 2 Mini』、OllamaでWindows対応
+[AI] ByteDance、音声合成AI『Seed-TTS 3.0』をOpenRouterで提供
+[AI] メモアプリObsidian、AIエージェント向け公式スキル集を公開
+[AI] 中国VAST、3D生成AI『Tripo H3.5 Preview』 複雑な形の再現が向上
+[AI] ロシアの対話AI『GigaChat 4』、7080億パラメータ版を公開
+[AI] Sakana AI、戦略リサーチAI『Marlin』を更新 スライド出力を刷新
+[AI] 仏Kyutai、ロボット向けAI『REKI』の学習コードとデータ整備手順を公開
+[AI] 中国IDEA研究院、AIエージェント向けプログラミング言語『MoonBit』1.0
+[AI] 韓国Upstage、データ提供に同意で安く使える『Solar Pro 4』の新枠
+[AI] Black Forest Labsのロボット用AI『FLUX 3 Action』、実機評価で首位
+[AI] アント・グループ、画像生成AI『Ming-Image-0.2-Design』公開
+[AI] Kandinsky、画像を2倍・4倍に高精細化するAI『ImageSR 2.0』公開
+[株] 日経平均終値487円高で反発 AI・半導体株に買い
+[株] フーシ派がサウジ製油所を攻撃、原油が再び上昇
+[株] キオクシア、NVIDIAとAI向けメモリーの実証開始 HBM不足の代替狙う
+[株] 米農機ディア、27年度の利益見通しが予想下回る 農機回復鈍く
+[株] 次期ECB総裁にスペインのデコス氏 ユーロ圏首脳が支持
+[仮想通貨] バイナンス、出金停止を全面解除 1兆円流出から約4週間
+[仮想通貨] 仮想通貨ウォレットMetaMask、日本でステーブルコイン決済カード
+[仮想通貨] Bitcoin Core（ビットコインの標準ソフト）、少額送金でIP特定の恐れ
+[仮想通貨] 英スタンダードチャータード系Zodia Custody、顧客情報が流出
+[仮想通貨] ビットフライヤー、海外取引所MEXCとの送付・受取を停止へ
+[仮想通貨] スペイン、資金洗浄対策機関が裁判所なしで仮想通貨口座を凍結可能に
+[仮想通貨] 香港の仮想通貨マーケットメーカーAuros、事業停止へ CoinDesk報道
+[仮想通貨] Telegram、ギフト売買をブロックチェーン上に移行 手数料2%に
+[テクノロジー] ドラッグストア『サツドラ』顧客情報22万件流出 委託先が誤公開
+[テクノロジー] 都の育児支援『QUOカードPay』が使えない被害 委託先に不正アクセスか
+[テクノロジー] X、10代向けペアレンタルコントロールを導入 13〜17歳は保護モード
+[テクノロジー] ミロク情報サービス子会社に不正アクセス M&amp;A資料など最大数千社分
+[テクノロジー] 豪州で新法成立、ネット被害を防げないIT企業に売上高5%の制裁金
+[テクノロジー] さくらインターネット、月額固定のAI『シンプルAI』と新ストレージ発表
+[テクノロジー] 脆弱性の発見数が1年で2倍超 Microsoftの修正は11月に1000件超
+[テクノロジー] アディーレ法律事務所、問い合わせ者の個人情報約1828件漏えい
+[テクノロジー] Nextcloud、欧州発オフィスソフトのデスクトップ版を公開
+[ロボティクス] April Robotics、1回の手本でロボットに作業を教える手袋を発表
+[ロボティクス] 人は100%、最先端AIは0% ロボット実作業ベンチマーク『SET』公開
+[ミーム] 【海外】『マルフォイド』 女性版ドラコ・マルフォイのファンアートが拡散
+[ミーム] 【日本】『VIVANT』続編の『別班』考察と『悪役会議室』ネタが盛り上がり
+[ミーム] 【海外】『拍手する黒猫』 拍手する猫のAI動画を喝采の反応に使うネタ
+[ミーム] 【日本】『儚いだろ』 『どう見ても儚いだろ』と叫ぶ形のまね投稿
+[ミーム] 【日本】『#もう一度撮れと言われても撮れない写真』 偶然の一枚を投稿</description>
+    </item>
     <item>
       <title>2026-11-26 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-26.md</link>
@@ -737,50 +790,6 @@
 [論文] 同じデータを繰り返し学ばせるAIで、計算を最大48%節約する方法
 [論文] AIエージェントが、中身を説明できる脳活動の予測モデルをコードで手作り
 [論文] 行動が下手なAIでも先生役は務まる 後から採点させてエージェントを強化</description>
-    </item>
-    <item>
-      <title>2026-11-13 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-13.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-13.md</guid>
-      <pubDate>Fri, 13 Nov 2026 08:00:01 +0900</pubDate>
-      <description>[AI] Google、新AIモデル「Gemini 4 Hydrogen」公開 検索の全利用者に導入
-[AI] Anthropic、Claudeがビデオ会議に参加する「Claude Meetings」
-[AI] OpenAI、上位AIの「思考の過程」が見えにくくなる原因を分析
-[AI] AI開発ツールClaude Code新版、ツールをコードで呼ぶ「Code Mode」
-[AI] MetaのAIエージェント「Muse」、専用メールアドレスで送受信可能に
-[AI] Perplexity、選択肢を判定する「Decider V1.3」をOpenRouterで提供
-[AI] Thinking Machines、AI「Inkling 2 Small」の重みを公開
-[AI] Fish Audio、説明文だけで電話対応AIを作れる「Fish Agent」
-[AI] 動画AIのRunway、文章や画像から3Dモデルを作る機能に対応
-[AI] Liquid AI、CPUで実時間の361倍速く動く音声変換部品を発表
-[AI] CopilotKit、自社で運用できるAI同僚「OpenBot 1.0」を無償公開
-[AI] 動画AIのLuma、撮影済み映像の人物や物を差し替える機能
-[株] 円が一時160円台、2カ月半ぶり安値 ドルは米利上げ観測で19カ月ぶり高値
-[株] AI半導体のCerebras、売上が予想超え 時間外で18%高
-[株] 米シスコ、8-10月期は売上・利益とも予想超え AI向け売上は倍増見通し
-[株] 米中古住宅販売、375万件で予想387万件を下回る
-[株] FRB、2027年のFOMC日程を修正 10月会合は金利を決めず戦略を議論
-[仮想通貨] ビットコイン7万1200ドルに下落、12週ぶり安値 エヌビディア混乱とMSCI除外
-[仮想通貨] 米司法省、北朝鮮がバイナンスから盗んだ12億ドル超を差し押さえ
-[仮想通貨] 韓国金融委、ハッキングの兆候段階で取引所の入出金停止を容認
-[仮想通貨] 米証券決済のDTCC、株や米国債のトークン化をソラナでも 27年後半
-[仮想通貨] NY州金融当局、仮想通貨企業の広告に指針 誇張や手数料の誤解を禁止
-[仮想通貨] トークン化証券のtZERO、米CFTCからデリバティブ取引所の認可
-[テクノロジー] NVIDIAのフアンCEOが即日辞任 クレスCFOが暫定CEO、株価は一時14%超安
-[テクノロジー] Anthropic、上場へ投資家向け情報を公開 需要は募集の約6倍
-[テクノロジー] Microsoft 365で世界的な大規模障害 Outlookのメールに接続できず
-[テクノロジー] AI開発環境Google Antigravity、クラウドでAIが作業を続ける機能を追加
-[テクノロジー] 宝くじ公式サイトで不正ログイン、当落履歴や住所が閲覧された可能性
-[話題] 千葉県と茨城県で地震活動が活発化、地震調査委員会が注意呼びかけ
-[話題] AIで文脈を補正する無料の日本語入力ソフト『Mozkey』公開 端末内で動作
-[話題] 新設のプロ野球『長嶋茂雄賞』、初の受賞者に阪神・佐藤輝明選手
-[話題] NHK紅白歌合戦、EBiDANらの初出場決定と報道 13日に出場歌手発表
-[監視アカウント] Claude Managed Agents、自社環境で動かせる版を限定ベータ公開
-[論文] 機械学習のさまざまな手法を「エネルギー」という1つの見方で整理
-[論文] ラベルなし動画からロボットの「動き」だけを取り出し、別の場面に移す
-[論文] 昆虫の目やハエの動き検知は物理的な限界まで最適化されているかを検証
-[論文] AIエージェントの「過去の教訓」に元の記録をつなげ、思い込みの失敗を減らす
-[論文] ロボットの信号を動画生成AIになじむ形に詰め、動作予測を速く正確に</description>
     </item>
   </channel>
 </rss>
