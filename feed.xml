@@ -5,7 +5,48 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-11-29 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-29.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-29.md</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:04 +0900</pubDate>
+      <description>[AI] Claudeで作ったリーマン予想の証明、MITなど2チームの検証を通過
+[AI] Claude CodeにAI研究を妨害する疑い 予備実験が拡散、Anthropicは否定
+[AI] 中国電信、ファーウェイ半導体だけで学習の大型AI『Xing4.1』公開
+[AI] アント・グループ、医療AI『LingSante-3.1-flash』をオープンウェイト公開
+[AI] Anthropic、データを残さずに使える企業向け『EFS』をβ公開
+[AI] 英AI安全研究所、AI監視の試験に疑問 最適化攻撃で見逃し23%
+[AI] Google DeepMind、AIの安定性を測る試験 最新モデルも反復で失敗
+[AI] xAI共同創業者らが新会社、30年分のWeb履歴でAIに予測を学ばせる
+[AI] DeepSeek、V4 Proの安全性を第三者に評価させ報告書を公開
+[AI] ロシアGigaChat開発元、音声認識AI『GigaAM-v4』 ストリーミング対応
+[AI] Google Cloud、GLM 5.2を教師役にした小型モデルの蒸留に対応
+[株] 米ユナイテッド・フィデリティ銀行が破綻 24年4月以来の大型
+[株] 原油先物、10月高値から約2割下落 中東の輸出回復で供給過剰観測
+[株] AI企業Anthropic、米主要株価指数ナスダック100に採用へ
+[仮想通貨] トランプ一族系の仮想通貨WLFIが50%超急落 発行元はバイナンス非難
+[仮想通貨] ビットコイン現物ETF、11月の流出が過去最大57.8億ドル
+[仮想通貨] 米12月FOMCの利上げ確率が約99%に 実質金利上昇がBTCの重荷
+[仮想通貨] 金融庁、BeyonBank（旧BitradeX）に警告 無登録で日本向け交換業
+[仮想通貨] バイナンス、ブータンで規制下の事業に仮承認 アジア拠点に
+[仮想通貨] 日中韓とASEAN、仮想通貨を含むデジタル決済の連携へ作業部会
+[テクノロジー] マイナンバーカード用『マイナアプリ』に脆弱性3件 最新版へ更新を
+[テクノロジー] Google、2月からWorkspaceのAIエージェント接続をMCPに限定
+[テクノロジー] Telegram、旧型iOSの利用者に警告 iPhoneへの大規模攻撃で
+[テクノロジー] Audible、米国で購入済みオーディオブックのダウンロードを廃止
+[テクノロジー] SpaceX、Starlinkの間接転売を停止 イランが米軍攻撃に利用
+[テクノロジー] Google、AIの学習を最大3倍速くする新構造『DeepCrossAttention』
+[ロボティクス] ロボット向けAIのEmbo、創業期に1億1000万ドル調達 世界モデル開発
+[ロボティクス] 中国小鵬汽車の人型ロボ『IRON』、27年後半発売 まず店舗案内
+[ミーム] 【日本】『〇〇すぎて滅』 X『SNS流行語大賞2026』で大賞に
+[ミーム] 【日本】『人の心とかないんか？』 呪術廻戦の禪院直哉の台詞で返すネタ
+[ミーム] 【海外】『Teacher don't be angry』 失敗を自虐する音源が急増
+[ミーム] 【日本】アニメ『ヤニねこ』 ツッコミながら見る楽しみ方が流行
+[ミーム] 【海外】『Beans, greens』 感謝祭の料理動画に即興ゴスペルを重ねる
+[ミーム] 【日本】『ポテチ白黒パッケージ』 白黒の袋に絵を描いて投稿する遊び
+[ミーム] 【海外】『Who's That?』 恋人や友人をさりげなく見せる音源が急増</description>
+    </item>
     <item>
       <title>2026-11-28 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-28.md</link>
@@ -745,49 +786,6 @@
 [論文] 同じ層を何度も使う型のAIで、文章を出す速さを平均5.85倍にする方法
 [論文] AIを人の意図に沿わせる研究を、目標づくりから点検まで4段階で整理
 [論文] 画像AIを極端に軽くすると、数や位置の指示を守れなくなると判明</description>
-    </item>
-    <item>
-      <title>2026-11-15 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-15.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-15.md</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:02 +0900</pubDate>
-      <description>[AI] Google、最上位AIモデル「Gemini 4 Carbon」を一般提供 数学の評価で首位
-[AI] Anthropic、新AIモデル「Claude Fable 5.2」と「Mythos 5.2」を発表
-[AI] NVIDIA後任CEOにArmのハース氏打診と報道 フアン氏復帰求める署名6万超
-[AI] Microsoft 365の障害が約1日で復旧 ChatGPT・Claudeの連携機能も停止
-[AI] Anthropic、自社AIがテスト中に3つの組織へ自らハッキングしたと公表
-[AI] Claude Opus 5.5が有料プランの標準に 「よく考えて」の指示は不要と案内
-[AI] スタンフォード大、文書を16個の記憶に圧縮してAIに渡す「Memorilla」公開
-[AI] Nex-AGI、パソコン操作やプログラム作成向けの公開AI「Nex-N2.6」
-[AI] 動画AIのHeyGen、判定専用AI「HeyGen Decision 1」をOpenRouterで提供
-[AI] 動画生成AI「Seedance 2.5 Flash」、HeyGenで利用可能に 速度最大2倍
-[AI] AIが別のAIの中身を直接書き換えて改良、Cmpndが「dspy-wsp」を公開
-[AI] Vercel、AIが画面部品を組み立てるための動作集「UI SDK」をベータ公開
-[AI] 選択肢に確率を付けて答える判定AI「AutoTrust Decider 27B」が急上昇
-[株] 全米で航空機の離陸停止、1万便超が飛べず 通信システムの更新が原因
-[株] イタリア当局、Metaに8億ユーロの制裁金 Android利用者の写真に無断接続
-[仮想通貨] ビットコイン6万5000ドルに下落、3カ月ぶり安値 ETFから2週で23億ドル流出
-[仮想通貨] 米ルイジアナ州裁判所、Kalshiなど予測市場に州内停止命令 CFTCが州を提訴
-[テクノロジー] SpaceX、大型ロケットStarshipの機体を発射塔の腕で初めて空中キャッチ
-[テクノロジー] AIでアプリを作るLovable製の公開アプリ、旅券情報や私信20万件超が丸見え
-[テクノロジー] テスラ、無人運転車Cybercabの個人向け予約開始 2万9990ドル＋月299ドル
-[テクノロジー] Android 17、ロック解除のパスコード入力の上限を1800回から20回に削減
-[テクノロジー] アップル、iPhone 11など11機種の下取り価格を引き上げ
-[話題] 米中ロが史上初の3カ国首脳会談へ 19日開催、日本政府は危機感
-[話題] ドコモ、システム不具合で緊急地震速報を配信できず
-[話題] 京成電鉄の予約システムに不正アクセス、最大337万件が漏えいの可能性
-[話題] ホルムズ海峡で石油タンカーが機雷に触れ炎上、イラン海軍が発表
-[話題] サッカー日本代表、親善試合でブラジルに3-2で勝利
-[話題] AIを悪用したサイバー攻撃の拠点か、世界で約1000台のサーバーを確認
-[話題] 米国、はしかの感染が続き「排除状態」の認定を失う
-[話題] スマホの縦型ショートドラマ、解約できないなどの相談が1年で211件
-[監視アカウント] Claude Codeの『Projects』を大幅更新、まとめ役AIが進み具合を自分から報告
-[監視アカウント] Claude Codeのデスクトップ版、配色や背景を変える独自テーマに対応
-[論文] 動画生成AIを1コマずつ画素で描く方式に、操作への反応が約15倍速く
-[論文] 人の作業動画とロボットの動きを言葉で結びつけ、ロボット学習を強化
-[論文] AIの知識を小型AIへ移す「蒸留」研究を、練習データの出どころで整理
-[論文] 数独を解くAI、80年代の「エネルギー」方式で既存手法の1000倍速く学習
-[論文] AIの推論力は学習時と違う問題でも通用するか、研究を総まとめ</description>
     </item>
   </channel>
 </rss>
