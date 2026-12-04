@@ -5,7 +5,64 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-05 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-05.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-05.md</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:04 +0900</pubDate>
+      <description>[AI] OpenAI、売上が社内目標を約2割下回ると報道 AI関連株が急落
+[AI] アリババ、オープンAI『Qwen4-35B-A3B』公開 GPU1枚で動作
+[AI] 富士通、ゼロから学習した国産AI『Kozuchi PHOTON 35B』を発表
+[AI] OpenAIのサイバー向けAI、AWSでも同日提供へ 導入支援も共同で
+[AI] Instagram、表示のないリアルなAI画像・動画をおすすめから除外
+[AI] Chrome、2027年3月からP-256鍵の証明書を不信任 サイトに警告
+[AI] 豪AirTrunk、日本にデータセンター約3兆円投資 首都圏・大阪・地方
+[AI] GitHub Copilot Fusion、AI開発評価で首位 費用は3分の1
+[AI] 画像AIのBlack Forest Labs、初の言語AI『FLUNG 8B』公開
+[AI] Claudeのウェブ版、新デザインをβ提供 ピン留めや作品一覧
+[AI] Claude Code、gitのアドレス入力でプラグインを即導入可能に
+[AI] Hugging Face、モデルの隣にDockerイメージを置ける機能
+[AI] Salesforce、音声を直接理解するオープンAI『SOV-Omni-1-Mini』
+[AI] ByteDance、AI同僚『豆包工作AI同事』を飛書の全企業に開放
+[AI] テンセント、ロボット向けAI『Apexio-1.0』 長時間作業の成功率95%
+[AI] EUと欧州8社、半導体・産業AIの8計画を始動 ASMLやMistral
+[AI] Recursive、コード修正向けオープンAI『Flint 1.1』を公開
+[AI] higurashi-ai、聞きながら話せる音声対話AI『Haru-122B』
+[株] エヌビディア、決算書類の提出を延期 株価7.8%安でナスダック2.4%下落
+[株] 米雇用統計、雇用者数0.6万人減で予想下回る 失業率は4.0%
+[株] 日経平均1665円安で6万円割れ OpenAIの売上苦戦報道で半導体株に売り
+[株] 米ナスダックとNYSE Arca、1日23時間の取引を開始へ
+[株] 米ミシガン大消費者信頼感指数55.7、予想52.8を上回る
+[仮想通貨] ビットコイン5万ドル割れ、一時4万7856ドル 時価総額1兆ドル下回る
+[仮想通貨] ブラックロックなど支援のビットコイン団体、NSAに警告根拠の共有要求
+[仮想通貨] 古いAndroid版Chromeに脆弱性、保存パスワード流出の恐れ
+[仮想通貨] 米CFTC、予測市場の賭けの可否を判断する最終規則を承認
+[仮想通貨] 日本円ステーブルコインJPYC、償還上限を1回100万円に変更
+[仮想通貨] メタプラネット、保有ビットコインの一部売却を示唆
+[テクノロジー] TSMC、米アリゾナ投資を1000億ドル積み増し 総額2650億ドルに
+[テクノロジー] 楽天証券、情報漏えいの原因公表 検証環境の防御設定漏れを突かれる
+[テクノロジー] Windows 11、古いCD/DVD書き込みソフトのドライバで起動不能に
+[テクノロジー] ZOZO、取引先1506社の振込口座情報も漏えい 追加調査で判明
+[テクノロジー] YouTube、AIで作った音楽へのサブスク収益の分配を停止
+[テクノロジー] 109シネマズ、不正アクセスで7日に全国の劇場を原則休館
+[テクノロジー] NTTデータの不正アクセス、8金融機関でローン申し込みが停止
+[テクノロジー] AWS、業務AI『AWS Quick』にオフィスソフト機能 AIと共同編集
+[テクノロジー] 富士通、量子コンピューターに5年で3000億円規模の投資を想定
+[テクノロジー] MSI、NVIDIA RTX Spark搭載ミニPCを11日発売 ローカルAI向け
+[ロボティクス] Amazon、ロボット向け基盤AI『FAR-1』を発表 620億パラメータ
+[ロボティクス] 中国軍、人型ロボット兵士の試作機を公開 四足ロボと連携
+[ロボティクス] 中国当局、人と人型ロボットの『過剰な感情的交流』を規制へ
+[ロボティクス] Inbolt、AI画像認識を協働ロボUniversal Robotsの制御装置で直接実行
+[ロボティクス] Claude CodeなどがROS 2のロボを直接操作 OpenRUAを公開
+[ミーム] 【日本】『ショートスリーパー』 30分睡眠の配信がYouTube流行語大賞に
+[ミーム] 【日本】『めっちゃカメレオン』 体に絵を描き擬態するかくれんぼゲーム
+[ミーム] 【日本】『上等界隈』 ギャル発のほめ言葉、egg流行語大賞1位
+[ミーム] 【海外】『Rhode Cake Pop』 わざとらしい試食レビューをいじるネタ
+[監視アカウント] Anthropic、インフラをコードで管理するTerraform向け公式ツールを公開ベータ
+[監視アカウント] Claude Code（AI開発ツール）デスクトップ版、CLAUDE.md自動作成など多数改良
+[監視アカウント] Claude日本ハッカソン、225件から物流支援ツールなど受賞作決定</description>
+    </item>
     <item>
       <title>2026-12-04 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-04.md</link>
@@ -758,62 +815,6 @@
 [ミーム] 【海外】『I Got So Mad』 怒って取ったささいな行動を大げさに語る大喜利
 [ミーム] 【海外】『Microsoft 364』 Microsoft 365の大規模障害をもじったネタ
 [ミーム] 【海外】『Fancy cafe POV』 高級カフェで席を間違えるAI製動画</description>
-    </item>
-    <item>
-      <title>2026-11-21 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-21.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-21.md</guid>
-      <pubDate>Sat, 21 Nov 2026 08:00:04 +0900</pubDate>
-      <description>[AI] Anthropicの数学者、Claudeとリーマン予想を証明と主張 検証待ち
-[AI] Thinking Machines、ノートPCで動くオープンウェイトAI『Inkling 2 Mini』
-[AI] ChatGPTの常時稼働AI『dots』、月3000円のPlusの一部に開放
-[AI] OpenAI、GPT-6.2の思考過程の抜き取り対策 成功率54%→0.2%
-[AI] Signal、AIエージェントによる画面読み取りを防ぐためスクショを制限
-[AI] Google Antigravity、他社AIツール経由の利用で停止の恐れ 個人プラン
-[AI] 中国テンセント、画像も読める言語AI『Hy4』『Hy4-flash』を公開
-[AI] 中国ファーウェイ、ロボット向け世界モデルを30日に公開へ 2評価で首位
-[AI] Microsoft、AIによるサイバー攻撃にAIで対抗する新サービス開始
-[AI] MetaのAI『Muse』専用メールアドレス、無料利用者も作成可能に
-[AI] 仏Kyutai、音声AIに口の動きが合う顔を付ける『AURA』を公開
-[AI] NVIDIA、文章を拡散方式で作る公開AI『Sigma』 最大4.2倍速
-[AI] RadixArk、強化学習だけで鍛えたコーディングAIを公開 GPU1枚で動作
-[AI] OpenAI、創薬化学でAIの推論力を測る評価『MedChemBench』を公開
-[AI] Apple、写真と動画から実際の距離を測るAI『Depth Pro 2』
-[AI] Google検索のAIモード、過去の質問を開き直せるサイドバーを全世界で
-[AI] アリババQwen、日本語など10言語の音声合成AIをOpenRouterで提供
-[AI] Baseten、状況を見て判断を返すAI『Groundhog 1』『Bison 1』
-[AI] Googleの音声合成AI『Gemini 2.5 Pro/Flash TTS』、OpenRouterで提供
-[AI] Zoomの即時文字起こしAI、第三者評価で精度首位 誤り率2.4%
-[AI] 動画AIのRunway、会話するだけで動画を作れる『Runway Agent』
-[AI] AWS、AIエージェントがMarketplaceの有料APIを自動購入可能に
-[AI] オープンソースのAI『Hermes Agent』、Microsoft Teamsで利用可能へ
-[AI] 京都大学、AIへの悩み相談の注意点とAI依存チェックリストを公開
-[株] 米国株急落、S&amp;P500とダウが調整局面入り ナスダックは年初来マイナス
-[株] 日経平均3007円安、7カ月ぶり5万6000円台 AI・半導体株に売り
-[株] エヌビディア株14%安、米SECが会計処理を調査と報道 7週連続下落
-[株] 米セキュリティ大手CrowdStrike、Zscaler買収を協議と報道 Zscaler株18%高
-[株] 全国消費者物価、10月は2.2%上昇 2カ月連続で2%超
-[仮想通貨] ビットコイン一時5万8000ドル割れ、AI株安が波及 清算20億ドル
-[仮想通貨] ビットバンク、海外取引所MEXCへの送金を24日から制限 入金は12月10日から
-[仮想通貨] 米上院、戦争や死亡を対象にした予測市場の取引禁止法案を可決 下院へ
-[仮想通貨] ラップド版モネロ『XMR1』、約1350万ドルの不正流出で99%急落
-[仮想通貨] イーサリアム大型更新『Glamsterdam』、早くて1月下旬に延期
-[仮想通貨] 政府、マネロン対策の基本方針を改訂 暗号資産業者を高リスクと評価
-[テクノロジー] デジタル庁、政府機関のファイル共有で漏えいの恐れ 7月から外部アクセス
-[テクノロジー] Webアプリ開発言語PHPに「緊急」の脆弱性、修正版を公開
-[テクノロジー] Microsoft、USBケーブルで複数のWindows PCをAI処理用に連結する機能
-[テクノロジー] 言語モデルが推論で自分の重みを書き換え性能向上 追加学習なしの新手法
-[テクノロジー] 手作り品通販Etsy、作品をAI学習に使える規約に 出品者の離脱相次ぐ
-[テクノロジー] H3ロケットの打ち上げ、JAXAから三菱重工へ移管 1月の11号機から
-[テクノロジー] AIエージェント『Hermes』に企業版、Teamsから仕事を依頼可能に
-[テクノロジー] 米Architect Labs、AIが設計・検証した新CPU構造『Frostbite』
-[テクノロジー] 韓国の大学入試でAI眼鏡など電子機器の不正111件を摘発
-[テクノロジー] ASUS、720Hz表示の有機ELゲーミングモニターを27日発売
-[ロボティクス] NVIDIA、ロボット学習用に人の作業映像100万時間 10万時間を無償公開
-[ロボティクス] ロボット開発基盤ROS 2がApple製Macでそのまま動く配布版が公開
-[ロボティクス] 岡山大など、四足ロボットでレモン自動収穫の実証実験 浅口市の畑で
-[ロボティクス] 変形ドローン、接触時に幅31cmから14cmに折りたたみ狭い隙間を通過
-[ロボティクス] スマホからROS 2ロボットを操作するAndroidアプリがオープンソース化</description>
     </item>
   </channel>
 </rss>
