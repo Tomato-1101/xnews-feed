@@ -5,7 +5,38 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-06 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-06.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-06.md</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:04 +0900</pubDate>
+      <description>[AI] OpenAIとAnthropic、未公開AIで暗号の弱点発見 耐量子暗号への移行を前倒し
+[AI] OpenAI、4次元の滑らかなポアンカレ予想をAIで反証と発表 Lean証明付き
+[AI] Anthropic、歴代Claudeの事前学習の成績曲線を初公開 未公開モデルも
+[AI] Microsoftら、AIに判断を任せる実行基盤Freehand 費用半分で上回る
+[AI] DeepSeek V4.1-Flashを循環型に改造する研究 記憶領域を1/36.8に
+[AI] DoorDash、AIツールを使ったハッカーに4カ国の顧客情報を窃取される
+[AI] 中国のAI開発者、Gemini 4の模倣学習を狙う Googleは不審アカウント遮断
+[AI] テンセントら、生成・編集・合成を1つで行う画像AI『WeGen2』公開 61B
+[AI] Sakana AI、既存のグラフ型AIを包含する新理論HilbNets発表
+[株] NVIDIA、内部統制に『重大な欠陥』と開示 CEO巡る調査続く
+[株] 米マイクロン、350億ドル（約5.6兆円）の自社株買い開始へ
+[仮想通貨] ビットコイン一時4.1万ドル割れ 1カ月で半値、古いウォレットも移動
+[仮想通貨] バイナンス、量子対策でコールドウォレットを未使用アドレスへ移管
+[仮想通貨] エスプレッソ、仕様変更なしでBTCを量子攻撃から守る手法発表
+[仮想通貨] トランプ・メディア、BTC急落で追加担保2500万ドル拠出
+[仮想通貨] リップル、XRP Ledgerの量子対策を27年の最優先課題に前倒し
+[仮想通貨] Kraken親会社Payward、米通貨監督庁から信託銀行の条件付き認可
+[仮想通貨] 米フィデリティ、NEARとハイパーリキッドの現物ETFを申請
+[テクノロジー] OpenSSH、新しく作る鍵の標準をECDSA NISTP384に変更
+[テクノロジー] Android 18 Beta 1、Pixel 7以降に配信 裏で動くアプリのメモリを制限
+[ロボティクス] Odyssey、アームや人型・車を1つのAIで動かす世界モデル発表
+[ロボティクス] 大成建設、建設現場のロボット向け専用マップを自動生成
+[ミーム] 【海外】『My Moon My Meow』 猫動画にニャー声カバーを付ける派生が拡散
+[ミーム] 【日本】『超かぐや姫!』 Netflix発アニメ映画のキャラ小ネタ投稿が人気
+[ミーム] 【海外】『12月3日はみんなセーター』 独り身を嘆くIn this town派生</description>
+    </item>
     <item>
       <title>2026-12-05 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-05.md</link>
@@ -774,47 +805,6 @@
 [ミーム] 【海外】『Remember November 2026』 AIのクマの歌が時期ネタに
 [ミーム] 【日本】『風呂キャンセル』 入浴をやめることを指す言い方
 [ミーム] 【日本】『タゴサク構文』 映画『爆弾』のスズキタゴサク風の言い回し</description>
-    </item>
-    <item>
-      <title>2026-11-22 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-22.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-22.md</guid>
-      <pubDate>Sun, 22 Nov 2026 08:00:04 +0900</pubDate>
-      <description>[AI] リーマン予想のClaude活用証明、2団体が検証 Lean開発者も「正しい」
-[AI] OpenAI、AIに買い物を任せる支払い機能『ChatGPT Wallet』開始
-[AI] 米シティなど銀行、外部AIエージェントによる送金被害を補償せず 規約変更
-[AI] GPT-6.2 Astra、双腕ロボット操作の成功率が2カ月で倍増 41.2%
-[AI] ByteDance、3段階の訓練だけで大手並みの公開AIエージェント『Axion 1.0』
-[AI] AI開発ツールClaude Code新版、頼むとグラフを描く『easel』を追加
-[AI] 元DeepSeek開発者、PCを操作する公開AIエージェント『Linger』
-[AI] NVIDIA研究者、長文を丸ごと読ませず要約と検索で同等の結果を安く
-[AI] GoogleのGemini Notebook、資料を操作できるWebサイトに変換可能に
-[AI] Perplexity、画像や図表入り資料も探せる検索用AI 2種を提供
-[AI] 中国テンセント、映像と音声をまとめて理解するAI『WeMM-Video』公開
-[AI] OpenAI、GPT-6.2向け指示文の手引き 会話履歴の編集で推論が消える点も
-[AI] Thinking Machines、考える回数を変えられる研究用AIを公開
-[AI] AWS、自前運用のAIの費用を最大4割減らす共有キャッシュ手順を公開
-[株] ナスダック週間10%安で6年超ぶり大幅下落 半導体株は2001年以来最悪の週
-[株] 世界の原油輸出が過去最大の日量4700万バレル ホルムズ迂回で回復
-[仮想通貨] ビットコイン、2年ぶり安値5万5106ドルから反発 6万ドルを回復
-[仮想通貨] Bitcoin Core（ビットコインの基本ソフト）、ノード停止の不具合を修正
-[仮想通貨] クロスチェーン取引のChainflip、486万ドル流出 FLIPは34%急落
-[仮想通貨] 仮想通貨Cyber、ブリッジから約110万ドル不正流出か 韓国取引所が入出金停止
-[仮想通貨] 香港、仮想通貨の保管・助言業者も免許制に 改正法案を公表
-[テクノロジー] メルカリ、AIに入力した個人情報が漏えいした恐れ リスト型攻撃も
-[テクノロジー] OpenRouterなどAI中継サービス、送信した鍵の盗用を研究者が確認
-[テクノロジー] Microsoft、タスク管理アプリ『To Do』を2027年6月末で終了
-[テクノロジー] AI活用でナビエ・ストークス方程式の解の爆発を証明 OpenAIの解の穴を補う
-[テクノロジー] NVIDIA前CEOの交際相手、中国へのGPU横流し網と関係 英FT報道
-[テクノロジー] 米FBIの犯罪情報データベースNCICに不正侵入 トランプ氏も確認
-[テクノロジー] 金沢大、ダイヤモンド製半導体を人工衛星に搭載へ 世界初、28年完成
-[ロボティクス] 米メドトロニックの手術ロボ『Hugo』、一般外科で米FDAが認可
-[ロボティクス] 人型ロボ複数台が声の合図で物を共同運搬 2台で学んだ制御を4台に展開
-[ミーム] 【日本】『セロガキ』 朝日と散歩を好む子を指すドパガキの逆ネタが拡散
-[ミーム] 【海外】『Foe Yo Heah』 配信者の歌に赤ちゃん顔フィルターを重ねるネタ拡散
-[ミーム] 【海外】『I Got So Mad』 怒って取ったささいな行動を大げさに語る大喜利
-[ミーム] 【海外】『Microsoft 364』 Microsoft 365の大規模障害をもじったネタ
-[ミーム] 【海外】『Fancy cafe POV』 高級カフェで席を間違えるAI製動画</description>
     </item>
   </channel>
 </rss>
