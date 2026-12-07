@@ -5,7 +5,65 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-08 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-08.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-08.md</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:04 +0900</pubDate>
+      <description>[AI] NVIDIA・OpenAI・Microsoft、AIエージェント相互連携の団体を結成へ
+[AI] Cohere、文字起こしAI『Transcribe 2』公開 オープン勢で精度首位
+[AI] OpenAIの開発AI『Codex』、動作を録画しデモ動画を作る機能
+[AI] ChatGPT Pro、月額100ドル→20ドルに値下げ
+[AI] Google、GeminiのコーディングAIのAPI料金を2倍に 割引終了で
+[AI] 動画AIのVidu、リアルタイム対話・編集の『Vidu S3』をオープン化
+[AI] アリババ、文字起こしと音声合成のAI『Qwen-Audio-3.1』を提供
+[AI] Anthropic、質問に合うClaudeモデルを自動で選ぶ『Auto』を試験提供
+[AI] InfiX、約100万ドルで事前学習したオープンAI『InfiX-V1』公開
+[AI] 中国電信、2850億パラメーターのAI『Xing4.1-Preview』を正式発表
+[AI] オープンAIの安全性比較、業務を装う有害依頼に最も弱い Arena調査
+[AI] 米企業の11月の人員削減、AIを理由とした計画が約2.1万人に急増
+[AI] Metaの個人向けAIエージェント『Muse』、EUで利用可能に
+[AI] アリババの動画生成AI『HappyWan』、Runwayで提供 高速版も
+[AI] Mistral、文章で画像を探せる検索AI『Clipstral』を公開
+[AI] Ai2、天気予報を100m単位まで細かくするオープンAI『Vernier』
+[AI] ChatGPTの『GPTs』終了へ 企業のGPTsが12/11で提供停止
+[AI] Claude Code、Bedrock等でHaiku 5.5に対応 別アカウント時は警告
+[AI] Microsoft、Azureの音声認識AIを103言語に拡大 従来の2倍超
+[AI] 豪RMIT大、人には読めてAIには読めないフォント『Sans AI』
+[AI] Anthropic出身者のAI新興Mirendil、先行招待を開始
+[AI] AssemblyAI、25言語の音声合成AI『TTS 1.1』 抑揚が自然に
+[AI] 南京大学ら、画像から3Dモデルを作るAI『Direct3D-V3』を公開
+[AI] GoogleとKaggle、AIエージェント評価の無料講座を1月に開講
+[株] NYダウ340ドル安で3日続落 AI・半導体株に売り、テスラ急落
+[株] エヌビディア株5.7%安 法務責任者の議会証言でCEO説明と食い違い
+[株] テスラとスペースX、合併交渉を打ち切り テスラ株10%安
+[株] トランプ氏、FRBに大幅利下げを要求 市場は今週の利上げを織り込む
+[株] ホルムズ海峡オマーン沖でLNG運搬船に飛翔体が直撃、火災
+[仮想通貨] ブラックロックなど9社、ビットコインの量子対策を資金・試験で支援
+[仮想通貨] ビットコイン反発、一時4万8730ドル ETFからの資金流出は続く
+[仮想通貨] XRP Ledger、ネットワークを止めずに署名鍵の切り替えに成功
+[仮想通貨] NYSE親会社ICE、先物の担保にステーブルコインUSDCを採用
+[仮想通貨] 英ロイズ銀行、公開ブロックチェーン上で企業向けデジタル資産ウォレット
+[仮想通貨] コインベースのBase、2027年上期に基盤全体の耐量子化を目指す
+[仮想通貨] DTCCとBroadridge、トークン化株式に議決権 27年前半に開始
+[仮想通貨] Zcash向けに量子耐性の署名『Bonsai』発表 数週間内に公開
+[テクノロジー] 中国MiniMax、AIモデルM4の一部機能を制限 暗号解読の懸念で
+[テクノロジー] 富士通、長文処理を約10倍速くするAI技術と国産LLMを発表
+[テクノロジー] SaaS管理サービスapplogに不正アクセス 連携先のIDやパスワード漏えい
+[テクノロジー] カゴヤの電源障害、一部顧客のデータが消失 復旧は困難
+[テクノロジー] 音楽生成AIのSuno、人が関わった曲を示す新ラベルを導入へ
+[テクノロジー] Alphabet傘下WingとDoorDash、ドローン配達を米10都市圏に拡大へ
+[テクノロジー] スペースX、大型ロケットStarshipの運用をフロリダでも開始へ
+[ロボティクス] 中国Spirit AI、ロボット向け基盤AI『Spirit v1.8』をオープンソース公開
+[ロボティクス] AMD、ロボットのシミュレーションソフトを開発するRobotec.aiを買収
+[ロボティクス] 米Tensor、自動運転レベル4の個人向け車両の量産を開始
+[ロボティクス] 米Tuesday Labs、4つの家事をこなすロボット執事を2万ドルで発表
+[ロボティクス] 声と表情で会話する卓上AIロボット『NIA』、クラファン開始
+[ロボティクス] トヨタ、脚と車輪を持つ人型ロボCUE7の自律スラローム走行を発表
+[ミーム] 【日本】『ほんまやで☆なんでやねん☆しらんけど』 モナキのダンスが流行
+[ミーム] 【海外】『ウマ娘×デンバー・ブロンコス』 NFL映像にウマ娘の曲を付ける編集</description>
+    </item>
     <item>
       <title>2026-12-07 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-07.md</link>
@@ -746,60 +804,6 @@
 [監視アカウント] Claude、外部連携の仕組みMCPで『スキル』配布と長時間処理に対応
 [監視アカウント] Claude API、データを残さない設定と不正利用の自動検知をβ提供
 [監視アカウント] Claude Codeデスクトップ版、ファイル等の画面をタブ表示に刷新</description>
-    </item>
-    <item>
-      <title>2026-11-24 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-24.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-24.md</guid>
-      <pubDate>Tue, 24 Nov 2026 12:45:33 +0900</pubDate>
-      <description>[AI] Anthropic、コード変更のレビューから承認までAIが担う『Claude Ship』
-[AI] ChatGPTの通常チャット、GPT-6.2 Solに切り替え 画像理解が向上
-[AI] 中国Z.ai、ループ構造の主力AI『GLM-5.4』 動画やCADもコードで
-[AI] Google Antigravity、有料ProでGemini 4 Carbon利用可能に 上限もリセット
-[AI] 中国の自变量机器人、追加学習なしで動くロボットAI『WALL-OSS-1.0』
-[AI] 百度、MoE型AI『ERNIE 5.5 Flash Preview』公開 100万トークン対応
-[AI] アント・グループ、医療特化AI『LingSante』2種をオープンウェイト公開
-[AI] Google DeepMind、AIエージェント群で量子計算の手順を効率化
-[AI] 中国の無界方舟、ノートPCで動く1450億パラメータAI『Edge0-145B』
-[AI] xAI、Anthropicに計算資源を月約31億ドルで貸し出し 自社開発は縮小
-[AI] Google検索のAIモード、Google Walletと連携し個人に合わせた回答
-[AI] 動画AIのKling、1回の指示で統一感ある画像を最大10枚作る新版
-[AI] MetaのAI『Muse Ember』、作業1件0.02ドルで上位並みの評価
-[AI] Allen AI、ロボットが掴んだ物を見失わず追う技術『RoboTrack』
-[AI] 評価サイトArena、実作業320万件でAIを比べる新指標 Anthropic首位
-[AI] 独Aleph Alpha、独英語に強い推論AI『Kolibri 1.1』 長文を安く
-[AI] 音声対話AI『Phonic 1.1』、音声で答える性能の第三者評価で首位
-[AI] AI開発ツールClaude Code新版、AWS等経由でも『Code Mode』に対応
-[AI] 印Sarvam、インドの言語に強い105B AIを更新 ツール利用を改善
-[株] エヌビディア株31.6%高、フアン氏CEO復帰で ナスダック6.5%高
-[株] 日経平均が急反発、前引け2239円高の5万8675円 半導体株に買い
-[株] 米商務省、Megaspeedなど東南アジア7社を禁輸リストに GPU流用懸念
-[株] 米PMI速報、総合54.6で予想55.2を下回る サービス業も下振れ
-[仮想通貨] 米司法省、バイナンス流出の1750億円相当USDCの没収を申し立て
-[仮想通貨] イーサリアム財団、暗号を量子・AI対策でハッシュ方式へ 2028年完了目標
-[仮想通貨] 米CFTC、デリバティブ取引所の資金要件にBTC・ETHの算入を容認
-[仮想通貨] ビットバンク、12月下旬から出金などでパスキー認証を必須化
-[仮想通貨] OKXとICEの合弁、米国向けにトークン化株の24時間取引を開始
-[仮想通貨] ビットコイン、株高に追随できず 米国勢の売りで上値重く
-[仮想通貨] バイナンス、Anthropic株のオプション取引を提供開始 米市場時間に
-[仮想通貨] ロビンフッド、アクティブ運用ETFに連動するトークンを米国外で提供
-[仮想通貨] ポリゴン、『Purley』アップグレードを実施 ブリッジ処理を確認後に
-[テクノロジー] CrowdStrike、Zscalerを約439億ドルで買収合意 AIエージェント保護
-[テクノロジー] データベースPostgreSQL 19正式版公開 自動整理処理が並列で高速に
-[テクノロジー] 独自エンジンの新ブラウザLadybird、アルファ版を公開 Mac・Linux向け
-[テクノロジー] 検索のKagi、独自メール『Kagi Mail』の公開ベータ版を開始
-[テクノロジー] Fortinet製ルーターの欠陥突き、タンカー最大50隻にサイバー攻撃
-[テクノロジー] DHH氏のLinux OS『Omarchy 4.5』公開 Appleシリコンに対応
-[ロボティクス] ファミリーマート、飲料補充ロボを27年1月から本格導入 作業7割減
-[ロボティクス] トヨタ、中長期方針でロボット市場への参入を表明
-[ロボティクス] ROS 2のLiDAR地図作成を無料で行うWebサービス『MOLA cloud』
-[ロボティクス] 農機大手John Deere、果樹の生育をAIカメラで分析するOrchard AIを買収
-[ロボティクス] 東芝、産業用ロボットのモーター制御向け絶縁アンプを量産出荷
-[ロボティクス] Festo、洗浄に耐えるステンレス製電動シリンダーとサーボモーター
-[ミーム] 【海外】『Smoove Off』 AIのテオ・ヴォンが炭鉱で歌う動画が拡散
-[ミーム] 【海外】『Boom Clap』 曲の拍に合わせ紙吹雪を放つ口パク動画が流行
-[ミーム] 【海外】『Jupiter Incident 2011』 配信者が木星で遭難した架空の事件ネタ
-[ミーム] 【海外】映画『ハンガー・ゲーム』新作公開で主演2人の再共演ネタ</description>
     </item>
   </channel>
 </rss>
