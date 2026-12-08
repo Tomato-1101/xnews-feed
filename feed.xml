@@ -5,7 +5,33 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-09 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-09.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-09.md</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] NYダウ318ドル高で4日ぶり反発 FOMC利上げ控えハイテク買い
+[マーケット] ルルレモン、靴事業から撤退し通期売上見通しを下げる
+[マーケット] 米政府閉鎖の恐れ 11日に予算期限、上下院の案が割れる
+[マーケット] 防衛費巡り財務省50兆円台提示 三菱重工など防衛株が乱高下
+[マーケット] 米採掘会社アイオニック、BTC2991枚を全売却 AI向けデータセンターへ転換
+[マーケット] 日銀預金、トークン化で即時決済に対応へ 海外出遅れに危機感
+[実用AI] Anthropic、Claudeでの暗号解読を規約で禁止 耐量子暗号も対象
+[実用AI] Google、画像AI『Nano Banana 3』公開 レイヤー分けや透過背景に対応
+[実用AI] ChatGPTのAIエージェント『dot』に専用メール Pro等で提供開始（X情報）
+[実用AI] Claude Code、ネイティブ化でメモリ40%減 起動20%高速（X情報）
+[実用AI] 政府、成長戦略原案 国産半導体売上15兆円・データセンター1000万kW追加
+[実用AI] Meta、小型AI『Muse Ember 1.1』公開 料金3割下げ15日まで無料
+[実用AI] Microsoft、最先端AIの公開前に政府審査を義務化するよう提言
+[実用AI] Claudeで会計ソフトQuickBooksを操作可能に 米国の全プラン
+[テック・ロボ] Amazon、階段も上る配達ロボを米オースティンで試験運用
+[テック・ロボ] 全国初の自動運転レベル4バスが運休 住民タクシーで移動を維持
+[テック・ロボ] 韓国LGエナジー、サイバー攻撃で世界15拠点停止 2日で13拠点再開
+[テック・ロボ] ダイヘン、半導体の先端パッケージ向け搬送システムを9日受注開始
+[監視アカウント] Claude Managed Agents、エージェント専用の認証WAGにベータ対応
+[監視アカウント] Anthropic、Claudeの性能を落とす設計の誤りと修正スキルを公開</description>
+    </item>
     <item>
       <title>2026-12-08 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-08.md</link>
@@ -742,68 +768,6 @@
 [ミーム] 【海外】『Max Stirner』 19世紀の哲学者がTikTokやXで急に話題
 [ミーム] 【日本】『音割れモモンガ』 ちいかわのモモンガの叫びを音割れさせるネタ
 [ミーム] 【海外】『STORM』のAI模倣 MVの群舞をAIで別人に差し替える動画</description>
-    </item>
-    <item>
-      <title>2026-11-25 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-25.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-25.md</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:03 +0900</pubDate>
-      <description>[AI] Anthropic株、上場5日でIPO価格83ドル割れ 最高値から3割安
-[AI] NVIDIA、辞任表明から11日でフアン氏がCEOに復帰 取締役会が全会一致
-[AI] OpenAI、セキュリティ向けAI『GPT-6 Cyber』でLinuxの重大バグ948件確認
-[AI] OpenAIとAnthropicの社員ら、未公開AIは安全に管理できないと懸念
-[AI] OpenAIのGPT-6、専用ツールなしでたんぱく質を設計 実験で結合を確認
-[AI] Anthropic、AIが隔離環境の外に手を出すかを測る評価『Siren』
-[AI] OpenAIとCisco、AIが攻撃を一時的に防ぐLinux用ソフトを公開
-[AI] DeNA、『AI社員』を外販 AIの使い過ぎを残業上限で管理
-[AI] Gemini API、ExcelやPDFの必要な部分だけ読み込み可能に 費用減
-[AI] 中国テンセント、102言語の翻訳AI『Hy-MT3』をオープンウェイト公開
-[AI] ChatGPTの常駐AIエージェント『Dots』、EUでも提供開始
-[AI] LlamaIndex、文書画像を表や図ごと文章化するAI『OCRia-1』
-[AI] 評価機関Artificial Analysis、AIの成績は開発ツールとの組み合わせ次第
-[AI] Google、AIが日常の簡単な質問に毎回正しく答えるかを測る試験
-[AI] ChatGPT Business、12月末まで高速モードを追加料金なしで提供
-[AI] 評価サイトArena、3D制作のAI順位表を新設 Claude Fable 5.2が首位
-[AI] Sakana AI、金融・経済に研究を応用する新組織を東京に設立
-[AI] 韓国KRAFTON、韓国語に強いAI『Raon-1 mini』をオープン公開
-[AI] Amazon Bedrock、Claude利用時にデータを管理できる企業向け機能を試験提供
-[AI] アント・グループ、軽量な言語AI『Ling-3.2-air』を公開
-[AI] MemTensor、記憶を持ち続けるAI『MemT-1.0-Pro』をNVIDIAと公開
-[AI] TheStage、ネット不要で会議を文字起こしするiPhone・Mac用無料アプリ
-[株] 米、中国・EUなど16カ国・地域の関税引き上げへ 日経先物1610円安
-[株] ナスダック1.5%安で反落 エヌビディア約6%安、Anthropic株は公開価格割れ
-[株] デル、第3四半期は売上2倍超で予想超え AIサーバー好調で時間外上昇
-[株] 米消費者信頼感指数、予想92.0を大きく上回る103.3 約2年ぶり高水準
-[株] 仏サノフィ、米インスメッドを410億ドルで買収 製薬で3年ぶり最大
-[株] 原油先物2ドル超高 ホルムズ海峡で新たな船舶攻撃、供給途絶を警戒
-[仮想通貨] ビットコイン6万ドル割れ エヌビディア高の上げ分消す、ETF流出は月間最大
-[仮想通貨] Coldcard（ビットコイン保管端末）、5年超の欠陥で鍵が推測可能に 盗難も
-[仮想通貨] 韓国、2017年からのICO禁止を解除する法案 銀行主導のステーブルコインも
-[仮想通貨] スイス国立銀行やUBSなど8機関、トークン化決済の共通台帳を検証へ
-[仮想通貨] ビットコインの採掘能力が前年比8%減 中国禁止の21年以来初、価格低迷で
-[仮想通貨] クラーケン系Krak、BTCで最大4%還元のクレカを米国で27年初め発行へ
-[テクノロジー] 京王グループ、ランサムウエア攻撃で1000万人余りの個人情報漏えいの恐れ
-[テクノロジー] 楽天証券、情報漏えいの追加情報を公開 入金先の口座情報も漏えい
-[テクノロジー] ドコモ緊急地震速報が広域で届かず、原因は受信データ形式の違い
-[テクノロジー] AWS、DynamoDB互換のデータベースを手元のPCで動かす『ExtendDB 1.0』
-[テクノロジー] jQuery 4.1正式版公開、内部処理の統一で高速化 3.x系は3.8で最後
-[テクノロジー] 東京の区が中小企業のサイバー対策を支援 荒川区は費用を最大200万円補助
-[ロボティクス] ソフトバンク、ボストン・ダイナミクス創業者のロボット研究所を買収完了
-[ロボティクス] ロボットAI新興Genesis AI、5億ドルを調達 米WSJ報道
-[ロボティクス] Einsia、ロボット学習用の検証可能な環境1万種を公開 実動画から生成
-[ロボティクス] ASRock Industrial、人の動きを学ばせる双腕ロボ開発キット『RBK-100』
-[ロボティクス] NVIDIA、PyTorchで作ったロボット制御AIをJetsonで高速実行する手順公開
-[ミーム] 【日本】『毒うさぎ』 Suica新キャラの紫のうさぎをいじるネタが拡散
-[ミーム] 【海外】『mogging』 見た目や存在感で相手を圧倒するスラングが定着
-[ミーム] 【日本】『スピキ』 スマホゲームのキャラの声で歌わせる動画が拡散
-[ミーム] 【海外】『Jump Rope Toy Soldiers』 兵隊姿の縄跳び芸がリールで拡散
-[ミーム] 【海外】『Tiger Loaf』 パンのように座る虎の画像、AI製疑惑で話題
-[ミーム] 【海外】『I wish for straight teeth』 願いが皮肉にかなう口パク形式
-[監視アカウント] Claude、コードの変更提案(PR)の審査・修正を担う『Claude Ship』β版
-[監視アカウント] Claudeで作ったアプリ(アーティファクト)をMac・Windowsにインストール可能に
-[監視アカウント] Claude、外部連携の仕組みMCPで『スキル』配布と長時間処理に対応
-[監視アカウント] Claude API、データを残さない設定と不正利用の自動検知をβ提供
-[監視アカウント] Claude Codeデスクトップ版、ファイル等の画面をタブ表示に刷新</description>
     </item>
   </channel>
 </rss>
