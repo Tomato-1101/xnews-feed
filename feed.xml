@@ -5,7 +5,32 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-10 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-10.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-10.md</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:04 +0900</pubDate>
+      <description>[マーケット] 米FRB、0.25%利上げで4.25%に 27年も2回の追加利上げ示唆
+[マーケット] ブロードコム決算、売上・EPSとも予想超え AI半導体245%増
+[マーケット] カカクコムTOB価格3750円に引き上げ EQTが10回目、KDDI賛同
+[マーケット] エヌビディア、期限内に決算報告書を提出 SECなど複数当局が調査
+[マーケット] エニーカラー、今期経常益を230億円に上方修正 PTSで10%高
+[マーケット] 東証、取引時間の延長を検討 米国株の23時間取引に対抗
+[マーケット] マイクロン株が大幅高 自社株買いの制限緩和で需給改善の思惑
+[実用AI] Google、業務AIエージェントを世界の企業に提供 Claudeも選択可
+[実用AI] Claude、共有アーティファクトを探せる『Explore』をベータ公開
+[実用AI] ChatGPT、暴力の危険がある会話に警告・強制終了・一時停止を導入
+[実用AI] Claudeのスマホアプリ刷新版、全プランで大半の利用者に提供（X情報）
+[テック・ロボ] サッカー協会、不正アクセスで個人情報250万件漏えいの恐れ
+[テック・ロボ] ANAとJALで空港システム障害 国内線31便遅延・2便欠航
+[テック・ロボ] Rivian、市街地と高速道路でハンズフリー運転機能を配信へ
+[テック・ロボ] ラピダス、仮想工場で先端半導体を試作 NVIDIA技術も活用
+[テック・ロボ] 英国、16歳未満のSNS利用を27年5月から禁止 違反は最大37億円
+[テック・ロボ] Microsoft、旧Outlookの2027年自動移行を撤回 継続利用可能に
+[監視アカウント] Claude API、ツール完了を待たず作業を続ける非同期ツール公開
+[監視アカウント] セルフホスト版Claude Managed Agents、危険操作を自動検知</description>
+    </item>
     <item>
       <title>2026-12-09 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-09.md</link>
@@ -702,72 +727,6 @@
 [ミーム] 【海外】『拍手する黒猫』 拍手する猫のAI動画を喝采の反応に使うネタ
 [ミーム] 【日本】『儚いだろ』 『どう見ても儚いだろ』と叫ぶ形のまね投稿
 [ミーム] 【日本】『#もう一度撮れと言われても撮れない写真』 偶然の一枚を投稿</description>
-    </item>
-    <item>
-      <title>2026-11-26 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-26.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-26.md</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:04 +0900</pubDate>
-      <description>[AI] Claudeで作ったアプリ、Mac・Windowsに導入可能に 全プランでβ
-[AI] OpenAI、自社も中身を見られない『Private Inference』を試験提供
-[AI] 音楽配信TIDAL、AIだけで作った曲を削除へ 12月9日から受付も停止
-[AI] OpenAI、行列の掛け算の計算量の指数が9/4ちょうどと主張する論文
-[AI] Sakana AI、30BのAIモデル『Namazu Small』 4倍規模を上回る
-[AI] Anthropic調査、職場のAI導入の約2割は成果なし 壁は社内体制
-[AI] AI開発ツールGoogle Antigravity、同じ利用枠でこなせる作業28%増
-[AI] 米国の規制で中国AI開発に遅れと報道 DeepSeekは最大9カ月差
-[AI] OpenAI、ChatGPTで作ったサイトの公開を2027年から有料化
-[AI] 中国SenseTime、画像の理解と生成を1つでこなす『SenseNova U1.6』公開
-[AI] 米CIAなどに不正侵入、AI防御ツール悪用の疑い 金融当局でも被害
-[AI] ByteDanceなど、AIの強化学習を待ち時間なく進める『Laminar』公開
-[AI] AI開発ツールClaude Code新版、MCPサーバーのスキルを使用可能に
-[AI] 韓国Upstage、軽量AI『Solar Mini 4.5』公開 52万トークン対応
-[AI] 中国の秘塔AI、物語を渡すと15分の短編動画を作る『全民開機』
-[AI] Google DeepMind、次期Geminiの実験の一部をAIエージェントが自律実行
-[AI] Microsoft AIのコード用AI『MAI-Code-2.1』、Web開発の評価で13位
-[AI] LlamaIndex、CPUで動く文書読み取りAI『OCRia-nano-1』を公開
-[AI] Runwayのロボット向けAI『Praxis-1』、NVIDIA GPUで最大1.7倍速く
-[AI] 評価機関Artificial Analysis、AIが人型ロボットを操る試験 GPT-6.2首位
-[AI] 物理研究のAI評価『FrontierPhysics』、Claude Fable 5.2が首位
-[AI] Abstract、ロボットのAIをクラウドで動かすサービス GPU搭載不要に
-[株] NYダウ、一時1100ドル安から反発し164ドル高 ナスダックは続落
-[株] 米コアPCE（FRB重視の物価指標）3.3%、予想3.2%を上回る
-[株] 日経平均終値1633円安 フジクラなどAI関連に売り
-[株] 米実質GDP改定値4.3%、予想3.4%を大きく上回る
-[株] 米地区連銀報告、景気は緩やかに拡大 インフレは高止まり
-[株] 米耐久財受注0.2%増、予想0.5%を下回る 輸送除くは予想通り
-[株] 米新築住宅販売70.1万件、予想64.7万件を上回る
-[株] 政府、半導体など先端部品の安定調達計画を企業に義務付け検討
-[仮想通貨] ビットコイン採掘1000カ所超で計算力乗っ取り 暗号化されない通信を悪用
-[仮想通貨] ウクライナ議会、仮想通貨を合法化し課税する法案可決 27年7月から
-[仮想通貨] SBI・三井住友FG・ソラナ財団の合弁『SBI Solana Global』始動
-[仮想通貨] スイス、57カ国・地域と仮想通貨の税務情報を28年から自動交換へ
-[仮想通貨] Threads、仮想通貨や米国株の価格を表示するキャッシュタグ導入
-[仮想通貨] 決済大手Payoneer、ステーブルコイン銀行の条件付き認可を米当局から取得
-[仮想通貨] 米NY州司法長官、仮想通貨ポンジ詐欺NovaTech創業者に13億ドルの判決
-[テクノロジー] SpaceX、衛星100万基の宇宙データセンター計画で米FCCの承認取得
-[テクノロジー] パスワード管理1Password、社員のGitHub経由で侵入され顧客名など流出
-[テクノロジー] AI接続規格MCPに新機能、AIエージェントが使い方の知識も取得可能に
-[テクノロジー] Google、GmailなどをAIエージェントが操作するMCPサーバーを正式公開
-[テクノロジー] ChatGPT、ChatとWorkを統合し利用枠を一本化 ヘビー利用者は早く上限に
-[テクノロジー] タスク管理Todoist、不正侵入でメールやパスワードのハッシュ流出
-[テクノロジー] 米ニューヨーク州、AIチャットボット搭載玩具を5年間禁止 2月から
-[テクノロジー] WhatsApp、メッセージの予約送信に対応 最大14日先まで
-[テクノロジー] 学習塾ベスト個別の運営元に不正アクセス 成績や口座番号最大5万件
-[テクノロジー] 六花亭の通販でカード情報約8000件流出の恐れ 再発行を案内
-[テクノロジー] タイムズカー免許画像漏えい、見舞金3000円を12月1日から案内
-[ロボティクス] NVIDIAなど、物体の重さや柔らかさを触って推定するロボット手法
-[ロボティクス] 日立とファナック、AIで動くロボットアームを開発 自律型工場へ
-[ロボティクス] NVIDIA、ロボット開発基盤Isaac ROS 5.1でAIコーディング支援用スキル
-[ロボティクス] Noetix Robotics、プログラミング学習向け小型人型ロボ『Boomy』
-[ロボティクス] 米Caltechと韓国UNISTのナノロボ、血液脳関門を越え脳腫瘍治療に成功
-[ミーム] 【海外】『ジェンスン・フアンAIミーム』 NVIDIA CEO騒動をAIでネタに
-[ミーム] 【海外】『海賊ショップトークン』 フォートナイトの超レア景品を巡るネタ
-[ミーム] 【海外】『She Wears High Heels, I Wear Ugg Boots』 テイラーのUGGネタ
-[ミーム] 【海外】『Talk To Me Doja』 アニメ『山田くんと7人の魔女』の踊りを再現
-[ミーム] 【海外】『Max Stirner』 19世紀の哲学者がTikTokやXで急に話題
-[ミーム] 【日本】『音割れモモンガ』 ちいかわのモモンガの叫びを音割れさせるネタ
-[ミーム] 【海外】『STORM』のAI模倣 MVの群舞をAIで別人に差し替える動画</description>
     </item>
   </channel>
 </rss>
