@@ -5,7 +5,33 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:00:05 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-12 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-12.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-12.md</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:05 +0900</pubDate>
+      <description>[マーケット] 日経平均が急反落、一時2000円超安 AI・半導体株に売り
+[マーケット] JTと米たばこ大手、英インペリアルに5兆円超の買収提案
+[マーケット] NYダウ154ドル安で3日続落 ナスダックは1%高と反発
+[マーケット] カカクコム、EQT系TOBに応募推奨 LINEヤフー案は打ち切り
+[マーケット] 防衛費は5年66.3兆円と首相表明 財源に法人税増税を検討
+[マーケット] 原油が一時85ドル割れ 中東の供給堅調で8月以来の安値
+[マーケット] SBI、XRP関連企業への出資で含み損178億円 約57%目減り
+[マーケット] 日銀支店調査、27年度も今年度並みの賃上げ続ける声多く
+[実用AI] OpenAI、新旗艦GPT-6.3 Astra公開 有料プランの利用枠3倍
+[実用AI] Anthropic、内部モデルが警戒水準超え 次期主力の事前学習を1月へ延期
+[実用AI] Midjourney、新画像モデルV9に全員移行 長文や文字も描画
+[実用AI] 日立とSakana AIが提携 国産AIでサイバー防御を高度化
+[実用AI] Claude Duet、週500ドル分の専用クレジット無料 1/9まで（X情報）
+[実用AI] MetaのAI『Muse』、PhotoshopなどAdobe機能を呼び出し可能に
+[テック・ロボ] 楽天証券、漏えい271万件に2000円 本番データの管理不備認める
+[テック・ロボ] 全銀協に不正アクセス 最大12.4万人の個人情報漏えいの恐れ
+[テック・ロボ] 中国Unitree、ロボの技能開発基盤を全面オープンソース化
+[テック・ロボ] 米商務省、量子コンピューターの機器・ソフトを輸出規制
+[テック・ロボ] 米陸軍、自律走行の物流車両開発でCarnegie Roboticsに約6億ドル
+[監視アカウント] Claude稼働状況ページ、成功リクエスト率表示に刷新</description>
+    </item>
     <item>
       <title>2026-12-11 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-11.md</link>
@@ -645,62 +671,6 @@
 [ミーム] 【海外】『Beans, greens』 感謝祭の料理動画に即興ゴスペルを重ねる
 [ミーム] 【日本】『ポテチ白黒パッケージ』 白黒の袋に絵を描いて投稿する遊び
 [ミーム] 【海外】『Who's That?』 恋人や友人をさりげなく見せる音源が急増</description>
-    </item>
-    <item>
-      <title>2026-11-28 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-28.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-28.md</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:04 +0900</pubDate>
-      <description>[AI] Liquid AI、判断用AI『d1.3-ultra』公開 音声や画像から数値も抽出
-[AI] 輸出禁止のNVIDIA製AI半導体、上海のデータセンターで確認と報道
-[AI] 独SAP、AI中心の再編で1万人以上の削減を準備と報道 全体の9%
-[AI] 中国Moonshot AI、科学研究向けにKimi APIの無料枠を提供
-[AI] Preferred Networks、3次元の脳画像から脳動脈瘤の有無と部位を答えるAIを開発
-[AI] InternLM、話しながら聞ける音声・映像対話AI『Sage-Interaction』
-[AI] テンセント、AIの応答を速める技術『DFly2』公開 処理量最大81%増
-[AI] アント・グループ、医療画像も読むAI『LingSante 3.1 Air VL』
-[AI] NVIDIA、社内データの意味をAIエージェントに教える『Auto Ontology』公開
-[AI] ルカン氏のAMI LabsとMeta、JEPA世界モデルの研究3本を発表
-[AI] ロシアGigaChat開発元、21言語の音声認識AI『GigaAM Multilingual v2』
-[AI] アント系Ant Digital、コード判定用AI『LingDT Decision Fast 1.0』
-[AI] Retro Diffusion、64×64のドット絵を直接描く画像AI『RD Flow 64』
-[AI] tokyotech-llm、新方式の言語モデル『SwaFlow』を比較用モデルと公開
-[株] NYダウ591ドル高で続伸 AI株に買い戻し 2022年来の好週間
-[株] 日経平均1211円高 AI・半導体株に買い戻し 東エレクなど上昇
-[株] Anthropic株、公開価格83ドルを上回る 上場後初の週を上昇で終える
-[株] SpaceX株4.8%高 マスク氏、米国の子どもへ毎年株を贈与と表明
-[株] ECB、12月利上げの公算 ブイチッチ副総裁「市場予想通り」
-[株] 米10月モノの貿易赤字1495億ドルに拡大 AI投資で輸入急増
-[仮想通貨] ビットコイン、株高の中で再び6万ドル割れ 一時5万8700ドル
-[仮想通貨] コインチェック、海外取引所MEXCへの送金を停止 受取も制限
-[仮想通貨] イーサリアム次期更新『グラムスターダム』、試験網で12月16日稼働
-[仮想通貨] 中国、ブロックチェーン型デジタルIDの規定公表 27年3月施行
-[仮想通貨] CertiKとコロンビア大、AI計算の検証技術でFlashAttentionに23件のバグ
-[仮想通貨] Solana、ブラウザで開発できる『Playground』 AIがコード編集を補助
-[仮想通貨] フランクリン・テンプルトン、暗号資産指数ETFにHYPEを追加
-[仮想通貨] スイス初のビットコイン現物ETF『BBIT』が取引所SIXに上場
-[仮想通貨] Sui上のBluefin、無期限先物取引を12月4日で終了 現物に集中
-[仮想通貨] DeFiのFluid、安全性点検を受けスワップを一時停止 資金は無事と説明
-[仮想通貨] Ethena、利回り型ドル連動トークンsUSDeの引き出し待機をゼロに
-[テクノロジー] 三井ショッピングパーク、約312万会員の情報漏えい アプリに不正アクセス
-[テクノロジー] KARTE不正アクセス、契約終了企業のデータも流出 Peachなど発表
-[テクノロジー] 独SAP、社員の認証情報が盗まれGitHubのコード複製・改ざんの恐れ
-[テクノロジー] 文部科学省の入札システムに不正アクセス 最大16万件漏えいか
-[テクノロジー] 米空軍のクラウド基盤『Cloud One』にサイバー攻撃 情報流出は不明
-[テクノロジー] 広告タップでiPhone乗っ取り 暗号資産やパスワード窃取の恐れ、日本も標的
-[テクノロジー] サムソナイトなど5社の通販サイトにカード情報盗むコード 削除済み
-[テクノロジー] JAXA、5年ぶりに宇宙飛行士を募集へ 月面探査を担う人材を育成
-[ロボティクス] 中国ROBOTERA、人型ロボ45台を中国郵政の荷物仕分けで本格運用
-[ロボティクス] Unitree、人の全身の動きをロボットに遠隔で同期させる新機能 遅延80ms
-[ロボティクス] 中国EVメーカーの人型ロボ、触覚点1500超 来年1月にも量産へ
-[ロボティクス] 日本精工、人型ロボ向けアクチュエータに新方式QDDを開発 品ぞろえ拡充
-[ロボティクス] Prensilia、産業用人型・協働ロボ向けロボットハンド『NH1 Era』発表
-[ロボティクス] Universal Robots、第7世代機でAIの3D視覚誘導ソフトが直接動作
-[ロボティクス] 中国Zoomlion、AIで動く掘削ロボットを発表 積み込み作業を自動化
-[ロボティクス] ROS 2ロボをスマホで操作するアプリ『Tinca』公開 部品30種で画面を自作
-[ミーム] 【日本】『ピクチャログ』 松本人志の『写真で一言』大喜利に回答投稿
-[ミーム] 【日本】『りくりゅう』 五輪金のペアの愛称が流行語候補、絵本も発売
-[ミーム] 【日本】『ドバイチョコもち』 ピスタチオ入りのもちスイーツが流行</description>
     </item>
   </channel>
 </rss>
