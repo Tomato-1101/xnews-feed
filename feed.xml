@@ -5,7 +5,21 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-14 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-14.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-14.md</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] イラン、ホルムズ海峡でタンカー5隻触雷と主張 米軍は否定
+[マーケット] ビットコイン4.8万ドル台 ETF買い戻しも大口が20億ドル売却
+[実用AI] Anthropic、Claude利用者49万人に調査 4割超がAI依存に言及
+[テック・ロボ] ANA、不正アクセスの試みでマイレージ会員サービス停止
+[テック・ロボ] 西松屋にサイバー攻撃 最大214万件の個人情報漏えい
+[テック・ロボ] 米中AI協議がG20で停滞 米は半導体規制で譲らず
+[テック・ロボ] テスラの無人運転車Cybercab、マイアミで衝突事故
+[テック・ロボ] SpaceX、巨大ロケットStarshipの1段目をフロリダに搬入</description>
+    </item>
     <item>
       <title>2026-12-13 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-13.md</link>
@@ -588,64 +602,6 @@
 [ミーム] 【海外】『One Day Little Viking』 AI製のバイキング親子の歌が拡散
 [ミーム] 【日本】『だけ弁当』 おかず1種類だけの弁当をネタに投稿
 [監視アカウント] Claude Code、セキュリティ点検プラグインをGitHub Actionで実行可能に</description>
-    </item>
-    <item>
-      <title>2026-11-30 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-11-30.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-11-30.md</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:05 +0900</pubDate>
-      <description>[AI] 生成AI企業Sakana AI、早ければ来年の上場を目指す
-[AI] Claudeの作業妨害疑惑、295回の独立検証で証拠なし
-[AI] Mistral AI、AIエージェントの運用基盤『Managed Agents』を公開プレビュー
-[AI] LlamaIndex、CPUで動く超小型の文字読み取りAI『OCRia-nano-1』公開
-[AI] AnthropicとOpenAIの言語AI、タンパク質の設計も可能とNature報告
-[AI] AIコーディング4種、ルールファイルでテスト通過率低下 論文で検証
-[AI] Gemini API、動画・音声・文書の受け渡しに対応 Claude Code連携CLIも進化
-[AI] Mac版ChatGPT、メモリ使用量が約40%減り動作が軽く
-[株] 米ナスダック、来週から株の23時間取引開始 日本の昼も売買可能に
-[株] OPECプラス、27年の生産方針決まらず 1〜3月は現行枠を維持
-[株] 韓国株のAI相場が失速 外国勢の資金流出は過去最大の25兆円近く
-[株] 米半導体マイクロチップ、データセンター事業を分離・上場へ
-[株] 京成、今期最終益を34%増に上方修正 配当8円増でPTS5.6%高
-[仮想通貨] 暗号学者21人が検証組織を設立 AIによる暗号解読のうわさ受け
-[仮想通貨] XRP Ledger、独自の貸し出し機能が12月11日にも稼働へ
-[仮想通貨] BNB Chain上のPots Money、トークン不正発行で571万ドル流出
-[仮想通貨] イーサリアム、量子・AIに備え暗号方式を刷新へ Keccak-256推奨
-[テクノロジー] SpaceX、イランのStarlink使用報道を否定 ワシントン・ポストに撤回要求
-[テクノロジー] Windows 11最新版26H2、メモリ8GBでも応答最大20%高速に
-[テクノロジー] オンラインゲームRuneScape、数百万人分のメールや認証情報流出か
-[テクノロジー] AI連携の標準MCP、仕様更新を毎年3月と9月の定期化へ
-[テクノロジー] 独自エンジンのブラウザLadybird、アルファ版公開 Mac・Linux対応
-[テクノロジー] GoogleのAI開発ツールAntigravity CLI、利用枠を4倍消費する不具合
-[テクノロジー] キヤノン、24年ぶりにArF露光装置を投入 半導体装置の品ぞろえ完成
-[ロボティクス] サムスン電子、初の人型ロボットを来年1月のCESで公開へ 10本指
-[ロボティクス] ROS 2の動作状態を丸ごと保存・比較するツール『ros2-snapshot』公開
-[ロボティクス] ROS 2向け統合開発環境『Rovant』v0.2.5公開 Windowsにも対応
-[ミーム] 【日本】『ちいかわ』 映画が興収186億円、『なんとかなれーッ』も流行語候補
-[ミーム] 【日本】『ドパガキ』 刺激を求め続ける自分を自虐するスラング
-[ミーム] 【日本】『〇〇すぎて滅』 M!LKの曲から気持ちの高ぶりを表す形が定着
-[ミーム] 【海外】『Huss Huss Huss』 パーティーに行かない男の口パクが続く
-[ミーム] 【海外】『Lucia will appreciate this』 GTA6のミッション文を改変
-[ミーム] 【日本】『フレネミー』 友達のふりをした敵を指す言葉が若者に定着
-[ミーム] 【日本】『パンチくん』 ぬいぐるみを抱く子ザル、SNS流行語大賞5位
-[ミーム] 【海外】GTA6発売で『GTA6より先に○○』ネタが引退、新ネタ続く
-[ミーム] 【海外】『My Moon My Man』 恋人の写真2枚で歌詞をつなぐ投稿
-[ミーム] 【日本】『ボンドロ』 ぷっくりシールを交換する遊びが続く
-[ミーム] 【海外】『I Got So Mad』 怒って取ったささいな行動を大げさに語る
-[ミーム] 【海外】『パティンソン何にでも出る』 ボンド役決定から架空の配役ネタ
-[ミーム] 【日本】アニメ『ヤニねこ』 ツッコミながら見る楽しみ方が続く
-[ミーム] 【海外】『力こぶハート』 力こぶの上で手でハートを作るポーズ
-[ミーム] 【日本】『スピキ』 ゲームのキャラの声で歌わせるMAD動画が拡散
-[ミーム] 【日本】『タゴサク構文』 映画『爆弾』の台詞回しを改変するネタ
-[ミーム] 【日本】『結論から言うね』 生成AIっぽい文体を投稿でまねるネタ
-[ミーム] 【海外】『W chews』 AI製の小人が料理を『うまい』と採点
-[ミーム] 【海外】『STORM』の群舞 MVのダンスを再現・AIで差し替え
-[ミーム] 【海外】フォートナイトの超レア景品『海賊ショップトークン』に執着
-[ミーム] 【日本】『21歳キャバ嬢』 Vlogの言い直しナレーションをまねる
-[ミーム] 【日本】『あかり、信じてるからな』 レシピを信じて作る合言葉
-[ミーム] 【海外】『Liberty Biberty』 保険会社の新マスコットをけなすネタ
-[ミーム] 【日本】『ポテチ白黒パッケージ』 白黒の袋に絵を描いて投稿
-[ミーム] 【海外】『Frutiger Aero yams』 Vista風の美学への謎の返し</description>
     </item>
   </channel>
 </rss>
