@@ -5,7 +5,35 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-17 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-17.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-17.md</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] 米株反発、半導体株が急伸 米中の半導体協力とマイクロン8%高
+[マーケット] ニデック、今期純利益1600億円に上方修正 データセンター向け好調
+[マーケット] 曙ブレーキ、印マザーサンがTOB 1株64円は時価101円を大きく下回る
+[マーケット] 米PMI速報、製造業52.2で予想54.0を下回る サービスも下振れ
+[マーケット] 米小売売上高11月は横ばい0.0% 予想通り、コアは予想上回る
+[マーケット] ビットコイン4.3万ドル割れ 年初来50%超安、ストラテジー株9%安
+[マーケット] オランダ、仮想通貨の含み益に年課税する法案可決 29年から最大38.5%
+[実用AI] Claude for Outlookが全有料プランで正式提供 Wordに赤入れ機能
+[実用AI] ChatGPT Plusでエージェント『dot』にメールで仕事依頼が可能に
+[実用AI] Google、サイバー防御特化AI『Gemini Titanium』 審査済み組織に限定提供
+[実用AI] Codexデスクトップ版、承認の初期設定が『Approve for me』に
+[実用AI] Anthropic、NVIDIA製半導体購入へ170億ドルの借り入れを協議
+[実用AI] 『Claudeでログイン』開始 22サービスのプラグインに対応
+[実用AI] Anthropic調査、AI活用業種は生産性20%向上 失業や賃金は変化小
+[実用AI] Meta、動画・画像生成AI『Muse Video 2』『Image 2』を公開
+[テック・ロボ] Boston Dynamicsの人型Atlas、ヒョンデ米工場で部品供給試験を完了
+[テック・ロボ] SpaceX、Broadcomと独自AI半導体を開発 TSMCで28年にも製造
+[テック・ロボ] タイムズカーのパーク24、情報漏えいで行政指導を受ける
+[テック・ロボ] りそな銀、マンション管理組合の情報漏えいか 振込先など3万件
+[テック・ロボ] ABB、産業ロボをPythonやROS 2で制御できる開発基盤を公開
+[監視アカウント] Claude Platform、監視ツール連携のOpenTelemetryを正式提供
+[監視アカウント] Anthropic、Rust向けSDKを公開ベータで提供開始</description>
+    </item>
     <item>
       <title>2026-12-16 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-16.md</link>
@@ -459,67 +487,6 @@
 [ミーム] 【海外】『System Reindeer』 ルドルフは霧のおかげで有名と論じるネタ
 [ミーム] 【海外】『Patrick Rabbit』 レタスを食べないウサギの動画がネタに
 [ミーム] 【海外】『Boruto Crying』 アニメの号泣場面がまた拡散</description>
-    </item>
-    <item>
-      <title>2026-12-03 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-03.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-03.md</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:03 +0900</pubDate>
-      <description>[AI] ChatGPT、自動で働くAI助手『Dots』をPlusと欧州に開放
-[AI] 中国Z.ai、主力AI『GLM-5.4』公開 画像入力対応で料金据え置き
-[AI] Google、音声対話AI『Gemini 4 Live』公開 応答3倍速く
-[AI] AWS、顧客のデータセンター内でClaudeやOpenAIのAIを稼働可能に
-[AI] Gemini、裏で作業を進める『Tasks』を190の国・地域で無料提供
-[AI] ByteDance、音声合成AI『Seed TTS 3.0』公開 評価で首位
-[AI] Mistral、生成物に電子透かしを付与 判定ツールも公開
-[AI] Perplexity、AIエージェントによる2週間の攻撃を受けたと公表
-[AI] Anthropic、AIの使い方と幸福度の関係を調査 量より使い方
-[AI] OpenAIとSalesforce、ChatGPTから営業管理を操作できる連携
-[AI] Meta、AIエージェント搭載の小型端末『Muse Charm』を米国で発売
-[AI] Claude、外部連携の仕組みMCPで手順書『スキル』も受け取れるように
-[AI] ByteDance、音声・効果音・BGMを一度に作る『Seed Audio 1.5』
-[AI] Prior Labs、表データ向けAI『TabPFN-4』 1000万行を扱える
-[AI] ゲームAI『Lumine 2』公開 大作ゲームの本編を最後まで攻略
-[AI] Microsoft、100言語超の文字起こしAI『Azure LLM Speech』提供
-[AI] HeyGen、AIアバター動画を2.5倍速く作る有料モード
-[AI] Anthropic、Claudeでの爆破予告をFBIに通報 韓国警察が出動
-[株] 投資の神様バフェット氏が死去、96歳 バークシャーが発表
-[株] 米Salesforce決算、売上・利益は予想超えも見通し弱く時間外10%安
-[株] NYダウ7日続伸、321ドル高 NVIDIA安でナスダックは0.45%下落
-[株] 米ADP雇用者数7.6万人、予想8.2万人を下回る
-[株] 片山財務相、円安進行に『断固たる措置に変わりない』と警告
-[株] 米Snowflake決算、売上が予想超え 強い見通しで時間外約10%高
-[株] 日経平均5日続伸 AI・半導体株に買い先行も上値は重く
-[株] 米VIX（恐怖指数）、6営業日で半減し19割れ 過去2度目の急低下
-[仮想通貨] 米NSA、量子・AI対策で暗号方式の即時移行を要請 Anthropic論文受け
-[仮想通貨] バイナンス、63億ドル流出の資産回収に着手 BitGoから資金受領
-[仮想通貨] ApeCoinのチェーンで不正発行、約987万ドル流出 APEは20%安
-[仮想通貨] SBI VCトレード、BTC・ETH・XRP担保の円建てローンを27年開始へ
-[仮想通貨] Fireblocks、量子耐性のビットコイン送金方式を公開 改修不要
-[仮想通貨] XRP Ledgerの貸し出し機能、稼働直前に撤回 検証で問題見つかる
-[仮想通貨] ロシア、取引所でBTCなど現物取引開始 非友好国の購入は半年禁止
-[仮想通貨] メタプラネット、2100BTC出資で米社子会社化 3日ナスダック取引開始
-[仮想通貨] 米Alpaca、FINRA承認でトークン化株と原株を一体で保管・清算へ
-[仮想通貨] バイナンス、Monadの『MON』を上場 新興銘柄の注意タグ付き
-[テクノロジー] NVIDIAフアンCEO、AI半導体の中国流入を議会で認める 株価下落
-[テクノロジー] ラピダス、主力AI半導体の量産を先送り 先行顧客向けは27年度維持
-[テクノロジー] 最高裁、スマホのロック解除だけ求める提出命令は違法と初判断
-[テクノロジー] 京都銀行で1万人超の個人情報が漏えい
-[テクノロジー] 鴻海がサイバー攻撃被害、攻撃者は身代金24億円を要求
-[テクノロジー] Apple直営店、iPhone Duoの交換用画面など修理部品が不足
-[テクノロジー] NVIDIAのPC向けチップRTX Spark搭載機、Linuxに試験対応
-[テクノロジー] Waymo、13〜17歳の無人タクシー利用を米8都市に拡大
-[ロボティクス] 三菱地所、人型ロボットによる物流拠点の荷役作業の検証を開始
-[ロボティクス] ローソン、調理ロボで作るできたてラーメン5品を3日から発売
-[ロボティクス] 米Cognex、深度カメラのRealSenseを約5億ドルで買収完了
-[ロボティクス] 日本精工、人型ロボ向けアクチュエータに小型・大型とQDD方式を追加
-[ロボティクス] 仏Enchanted Tools、清算手続き入り 接客ロボMirokaïの買い手探す
-[ロボティクス] AAEON、NVIDIA Jetson Thor搭載のロボット向けAI小型PC発売
-[ミーム] 【海外】『Spotify Wrapped』 年間まとめの結果をネタにする投稿が拡散
-[ミーム] 【日本】『ニホンオオデブネコ』 丸く太った猫の写真に付ける呼び名が拡散
-[ミーム] 【海外】『Dimension Slop』 名画を高次元の存在と称し天体と比べる投稿
-[ミーム] 【海外】『肩担ぎ鏡セルフィー』 肩に担がれて鏡越しに撮る動画が流行
-[監視アカウント] Claude Managed Agents（AIエージェント実行基盤）、Amazon Bedrockで試験提供</description>
     </item>
   </channel>
 </rss>
