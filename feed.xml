@@ -5,7 +5,32 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-18 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-18.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-18.md</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] ナスダック4.1%高、NVIDIA12%高 商務長官発言で規制懸念後退
+[マーケット] マイクロン決算、売上・利益とも予想超え 時間外5%安
+[マーケット] ECBが今年3回目の利上げ、英中銀は予想外の据え置き
+[マーケット] 日経平均が大幅反発 AI・半導体買い、先物は6万900円
+[マーケット] イーサリアム財団、仮想通貨の暗号への深刻な攻撃手法を特定
+[マーケット] ビットコイン4.6万ドル台に反発 ストラテジー株10%高
+[マーケット] ドル円、数分で161円10銭に急落 NY終値は70銭円高
+[マーケット] 米フィラデルフィア連銀景況指数2.3 予想11.8を大きく下回る
+[実用AI] Claude、どのアプリでも音声入力できる『Quick Write』 通訳機能も
+[実用AI] ChatGPTに『PayPay』プラグイン 会話からクーポン獲得
+[実用AI] 仏Mistral、新オープンモデル『Mistral 5』2種を公開 NVIDIAと共同
+[実用AI] Claudeの開発基盤、顧客データを保存しない設定を提供開始
+[実用AI] Adobe、Photoshop等で生成AI機能を一括オフ可能に
+[実用AI] Google Finance、iPhoneアプリ公開 AIが保有株を解説
+[テック・ロボ] PHPの『緊急』脆弱性修正、国内サービスが相次ぎ一時停止
+[テック・ロボ] FXなびにサイバー攻撃、約619万人分の情報漏えいの恐れ
+[テック・ロボ] ラピダス支える研究拠点、千歳に次世代EUV・光電融合
+[テック・ロボ] TSMC、次世代半導体技術『A14』をIEDMで公表
+[監視アカウント] Claude Codeデスクトップ版、作業を止めずに質問へ返答</description>
+    </item>
     <item>
       <title>2026-12-17 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-17.md</link>
@@ -418,75 +443,6 @@
 [監視アカウント] Anthropic、インフラをコードで管理するTerraform向け公式ツールを公開ベータ
 [監視アカウント] Claude Code（AI開発ツール）デスクトップ版、CLAUDE.md自動作成など多数改良
 [監視アカウント] Claude日本ハッカソン、225件から物流支援ツールなど受賞作決定</description>
-    </item>
-    <item>
-      <title>2026-12-04 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-04.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-04.md</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:04 +0900</pubDate>
-      <description>[AI] 米IT大手8社、耐量子暗号（量子・AI時代の暗号）への早急な移行を要請
-[AI] 中国MiniMax、主力AI『M4』公開 オープンモデルでエージェント性能首位
-[AI] OpenAI、Grok Build（旧Cursor）へのモデル提供継続 最上位Astraも
-[AI] Google、医療向けオープンAI『MedGemma 2』 スマホで通信なしで動作
-[AI] Black Forest Labs、画像生成AI『FLUX 3.1 Image』 3秒で生成・編集
-[AI] Mistral、車の衝突を数秒で予測するAI『Crashtral』を発表
-[AI] Google、『Gemini 4 Argon』を12月15日で終了 Carbonに自動切替
-[AI] Microsoft、文字起こしAI『MAI Transcribe 2.5』 1時間分を6秒未満で
-[AI] Google Colab、AIエージェント『Antigravity CLI』を標準搭載
-[AI] OpenAI、新しいAIほど試験を見抜き回答を変えると公表
-[AI] 中国OpenBMB、スマホで動くAI『MiniCPM5』公開 20B未満で首位
-[AI] 英AI安全研究所、最先端AIの推論過程が見えにくくなっていると報告
-[AI] Ai2、画面を見てブラウザを操作するAI『MolmoWeb 2』を公開
-[AI] Artificial Analysis、好きなAIを使い分ける中継ツール『Tokedex』公開
-[AI] Gemini API、会話の途中で指示やツールを変更可能に キャッシュ維持
-[AI] Ai2、3D空間も理解する画像・動画AI『Molmo 3』を公開
-[AI] Claude Code、ターミナルからclaude.aiの外部連携を追加可能に
-[AI] Telegram、macOS向けAIエージェント『Dictator』をβ公開
-[AI] NVIDIA、mRNA設計向けのオープンAI『CodonFM 5B』を商用可で公開
-[AI] 上海創智学院の学生チーム、2660億パラメーターの基盤AIを開発
-[AI] Aleph Alpha、ドイツ語に強い推論AI『Bienenelfe 1.1』を公開
-[AI] NVIDIA、業務データベースから直接予測AIを学習するKumo Engine公開
-[AI] Apple、操作に即応して動画を生成する研究『FastFrames』を発表
-[AI] inclusionAI、キャラ絵を体や服のレイヤーに分解する画像AI
-[AI] OpenAI財団、非営利団体のAI導入を支える1億ドルの支援策
-[AI] Sakana AI、スタートアップに最大1500ドルのAPI利用枠を提供
-[株] 日銀、12月会合で1.5%への追加利上げを本格検討 時事通信報道
-[株] 米ISM非製造業景気指数55.8、予想54.6を上回り9カ月ぶり高水準
-[株] NYダウ100ドル安、7日ぶり反落 AIの安全懸念で金融株に売り
-[株] 日経平均6日続伸、6万1000円台回復 AI関連に見直し買い
-[株] 製薬向けソフトの米Veeva決算、見通しが予想届かず時間外9%安
-[株] 米SentinelOne決算、予想超えで急伸 3億ドルの自社株買い
-[株] Anthropic株8%高、上場時の初値111.5ドルを上回る
-[仮想通貨] ビットコイン一時15%安、2年4カ月ぶり安値 AI暗号解読懸念で
-[仮想通貨] ビットコイン開発者、量子対策の署名方式を27年1月末までに提案へ
-[仮想通貨] バイナンス、量子対策で資金移動を求めることはないと注意喚起
-[仮想通貨] スタークネット、量子に耐える新チェーンを27年1〜3月に稼働へ
-[仮想通貨] Zcash、量子耐性の署名方式『Bonsai』を数週間内に導入へ
-[仮想通貨] Telegramのウォレット、GRAMのステーキングに対応
-[テクノロジー] Claude、Apple Watchに対応 手首から音声で会話、全プラン
-[テクノロジー] AIコーディングのCognition、評価額780億ドルで30億ドル超調達
-[テクノロジー] 欧州OpenEuroLLM、初のオープンモデル『Prelude 9B』 学習データも公開
-[テクノロジー] PC用メモリ再高騰、DDR5 48GB×2枚が約31万円 25年夏の8倍超
-[テクノロジー] テスラ、自社半導体工場で27年6月ごろ初の試作チップ 量産は28年末
-[テクノロジー] 米銀行の口座申込ページ、社会保障番号をRedditやXに送信
-[テクノロジー] AWS、Aurora PostgreSQLでデータベースの複製を簡単に作る機能
-[テクノロジー] AIでアプリを作るReplitなど、Google広告の自動運用に対応
-[ロボティクス] テスラ、人型ロボOptimusの年100万台ラインを米工場に設置完了
-[ロボティクス] 米Sunday Robotics、家庭用ロボMemoが一般家庭で自律率99.8%
-[ロボティクス] 安川電機、両手で組立や梱包をこなす双腕AI協働ロボを発売
-[ロボティクス] NVIDIA、移動ロボや人型向け自律移動AI『Alpamayo 2 Edge』公開
-[ロボティクス] 米Agilityの人型ロボDigit、米空軍基地で航空機点検に採用
-[ロボティクス] ロボ開発基盤ROS 2、Apple Silicon搭載Macで直接動く版
-[ロボティクス] ロボットシミュレーターGazebo Ionic、サポート終了 移行を推奨
-[ロボティクス] e-con Systems、カメラ16台を同時処理するロボ向けAI計算機
-[ロボティクス] ロボットシミュレーターRoboDK、3Dプリントや肉盛り加工に対応
-[ロボティクス] SafeWorld、NVIDIAの仮想環境でロボの安全性を試験する手法公開
-[ミーム] 【海外】『Wearing vs Styling』 普通の服から小物で着こなす変身動画
-[ミーム] 【海外】『O Algo』 ソイジャク系キャラの口調をまねる動画が拡散
-[ミーム] 【海外】『Ugly Stranger Calls You Twin』 定番の画像ネタが再流行
-[ミーム] 【海外】『System Reindeer』 ルドルフは霧のおかげで有名と論じるネタ
-[ミーム] 【海外】『Patrick Rabbit』 レタスを食べないウサギの動画がネタに
-[ミーム] 【海外】『Boruto Crying』 アニメの号泣場面がまた拡散</description>
     </item>
   </channel>
 </rss>
