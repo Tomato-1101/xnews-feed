@@ -5,7 +5,33 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-19 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-19.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-19.md</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:04 +0900</pubDate>
+      <description>[マーケット] 日銀、政策金利1.5%に利上げ決定 31年ぶり水準、2人反対
+[マーケット] NYダウ600ドル高で3日続伸 Anthropic12%高、時価総額2兆ドル
+[マーケット] 三井物産、自社株買い枠を計7000億円に 4000億円を新設
+[マーケット] 米商務省、47社を禁輸リストに追加 NVIDIA半導体の中国流出対策
+[マーケット] ビットコイン現物ETF、4日で9.1億ドル流出 日銀利上げ後4.5万ドル前後
+[マーケット] 米財務省、外国人のステーキング報酬で源泉徴収を不要に 暫定措置
+[マーケット] NY原油は81ドル台に反落 中東のタンカー攻撃で下げは限定的
+[実用AI] ChatGPTの音声が映像対応 新モデルGPT-Live-1.2で画面共有も
+[実用AI] Google、新モデル『Gemini Helium』を全ユーザーに 高速・低コスト
+[実用AI] GPT-6.3 Astra、Microsoft CopilotのWord・Excelで利用可能に
+[実用AI] ChatGPTにApple Watchアプリ 連絡先・リマインダーとも連携（X情報）
+[実用AI] Meta、30BのオープンモデルMuse Glimmer 1.5 家庭用GPUで動作
+[実用AI] Meta『Muse』、ビデオ通話風の音声会話が日本で開始 声21種
+[実用AI] ソニー・ホンダ等出資のNoetra、国産LLM2種を国内無償提供 非商用
+[テック・ロボ] メルカリ・メルペイ等で7216人分の顧客情報流出か APIの設定ミス
+[テック・ロボ] SBI系の銀行アプリに不正アクセス 5行で口座番号など漏えいか
+[テック・ロボ] テスラ、テキサスの半導体工場に80億ドル投資 州が4000万ドル助成（X情報）
+[テック・ロボ] ディア、作物分析のOrchard Roboticsを2.51億ドルで買収
+[監視アカウント] Claude、自社クラウドで動くManaged Agentsを限定ベータ提供
+[監視アカウント] Claude Code Projects、容量5倍の50GBに 自動モードも改善</description>
+    </item>
     <item>
       <title>2026-12-18 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-18.md</link>
@@ -386,63 +412,6 @@
 [ミーム] 【海外】『My Moon My Meow』 猫動画にニャー声カバーを付ける派生が拡散
 [ミーム] 【日本】『超かぐや姫!』 Netflix発アニメ映画のキャラ小ネタ投稿が人気
 [ミーム] 【海外】『12月3日はみんなセーター』 独り身を嘆くIn this town派生</description>
-    </item>
-    <item>
-      <title>2026-12-05 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-05.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-05.md</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:04 +0900</pubDate>
-      <description>[AI] OpenAI、売上が社内目標を約2割下回ると報道 AI関連株が急落
-[AI] アリババ、オープンAI『Qwen4-35B-A3B』公開 GPU1枚で動作
-[AI] 富士通、ゼロから学習した国産AI『Kozuchi PHOTON 35B』を発表
-[AI] OpenAIのサイバー向けAI、AWSでも同日提供へ 導入支援も共同で
-[AI] Instagram、表示のないリアルなAI画像・動画をおすすめから除外
-[AI] Chrome、2027年3月からP-256鍵の証明書を不信任 サイトに警告
-[AI] 豪AirTrunk、日本にデータセンター約3兆円投資 首都圏・大阪・地方
-[AI] GitHub Copilot Fusion、AI開発評価で首位 費用は3分の1
-[AI] 画像AIのBlack Forest Labs、初の言語AI『FLUNG 8B』公開
-[AI] Claudeのウェブ版、新デザインをβ提供 ピン留めや作品一覧
-[AI] Claude Code、gitのアドレス入力でプラグインを即導入可能に
-[AI] Hugging Face、モデルの隣にDockerイメージを置ける機能
-[AI] Salesforce、音声を直接理解するオープンAI『SOV-Omni-1-Mini』
-[AI] ByteDance、AI同僚『豆包工作AI同事』を飛書の全企業に開放
-[AI] テンセント、ロボット向けAI『Apexio-1.0』 長時間作業の成功率95%
-[AI] EUと欧州8社、半導体・産業AIの8計画を始動 ASMLやMistral
-[AI] Recursive、コード修正向けオープンAI『Flint 1.1』を公開
-[AI] higurashi-ai、聞きながら話せる音声対話AI『Haru-122B』
-[株] エヌビディア、決算書類の提出を延期 株価7.8%安でナスダック2.4%下落
-[株] 米雇用統計、雇用者数0.6万人減で予想下回る 失業率は4.0%
-[株] 日経平均1665円安で6万円割れ OpenAIの売上苦戦報道で半導体株に売り
-[株] 米ナスダックとNYSE Arca、1日23時間の取引を開始へ
-[株] 米ミシガン大消費者信頼感指数55.7、予想52.8を上回る
-[仮想通貨] ビットコイン5万ドル割れ、一時4万7856ドル 時価総額1兆ドル下回る
-[仮想通貨] ブラックロックなど支援のビットコイン団体、NSAに警告根拠の共有要求
-[仮想通貨] 古いAndroid版Chromeに脆弱性、保存パスワード流出の恐れ
-[仮想通貨] 米CFTC、予測市場の賭けの可否を判断する最終規則を承認
-[仮想通貨] 日本円ステーブルコインJPYC、償還上限を1回100万円に変更
-[仮想通貨] メタプラネット、保有ビットコインの一部売却を示唆
-[テクノロジー] TSMC、米アリゾナ投資を1000億ドル積み増し 総額2650億ドルに
-[テクノロジー] 楽天証券、情報漏えいの原因公表 検証環境の防御設定漏れを突かれる
-[テクノロジー] Windows 11、古いCD/DVD書き込みソフトのドライバで起動不能に
-[テクノロジー] ZOZO、取引先1506社の振込口座情報も漏えい 追加調査で判明
-[テクノロジー] YouTube、AIで作った音楽へのサブスク収益の分配を停止
-[テクノロジー] 109シネマズ、不正アクセスで7日に全国の劇場を原則休館
-[テクノロジー] NTTデータの不正アクセス、8金融機関でローン申し込みが停止
-[テクノロジー] AWS、業務AI『AWS Quick』にオフィスソフト機能 AIと共同編集
-[テクノロジー] 富士通、量子コンピューターに5年で3000億円規模の投資を想定
-[テクノロジー] MSI、NVIDIA RTX Spark搭載ミニPCを11日発売 ローカルAI向け
-[ロボティクス] Amazon、ロボット向け基盤AI『FAR-1』を発表 620億パラメータ
-[ロボティクス] 中国軍、人型ロボット兵士の試作機を公開 四足ロボと連携
-[ロボティクス] 中国当局、人と人型ロボットの『過剰な感情的交流』を規制へ
-[ロボティクス] Inbolt、AI画像認識を協働ロボUniversal Robotsの制御装置で直接実行
-[ロボティクス] Claude CodeなどがROS 2のロボを直接操作 OpenRUAを公開
-[ミーム] 【日本】『ショートスリーパー』 30分睡眠の配信がYouTube流行語大賞に
-[ミーム] 【日本】『めっちゃカメレオン』 体に絵を描き擬態するかくれんぼゲーム
-[ミーム] 【日本】『上等界隈』 ギャル発のほめ言葉、egg流行語大賞1位
-[ミーム] 【海外】『Rhode Cake Pop』 わざとらしい試食レビューをいじるネタ
-[監視アカウント] Anthropic、インフラをコードで管理するTerraform向け公式ツールを公開ベータ
-[監視アカウント] Claude Code（AI開発ツール）デスクトップ版、CLAUDE.md自動作成など多数改良
-[監視アカウント] Claude日本ハッカソン、225件から物流支援ツールなど受賞作決定</description>
     </item>
   </channel>
 </rss>
