@@ -5,7 +5,23 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:05 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-20 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-20.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-20.md</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:05 +0900</pubDate>
+      <description>[マーケット] ゴールドウイン、27年3月期予想を再び下方修正 中計目標も取り下げ
+[マーケット] 日本の7〜9月GDP改定値、0.8%減に下方修正 輸出が下振れ
+[マーケット] ビットコイン6%高で4.7万ドル台 売り持ち3.1億ドルが強制決済
+[実用AI] Anthropic、次期OpusからAIの事前学習研究への利用を遮断
+[実用AI] ChatGPTのPC操作機能Skydive、Windows対応 1月2日まで無料試用
+[実用AI] Google、話しながら聞ける音声AI『Gemini Live Duplex 1』
+[テック・ロボ] ノジマ、モバイル会員の情報最大1848万件漏えい 社内システムに不正侵入
+[テック・ロボ] ドンキの電子マネーmajicaに不正アクセス 約75万件漏えい、カード番号も
+[テック・ロボ] NVIDIA、台湾半導体MediaTekに35億ドル出資 フィジカルAIに布石
+[テック・ロボ] JR東日本のえきねっと、JRE ID 1万3336人分が漏えい</description>
+    </item>
     <item>
       <title>2026-12-19 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-19.md</link>
@@ -381,37 +397,6 @@
 [ミーム] 【日本】『タゴサク構文』 映画『爆弾』の台詞をまねる言い回し
 [ミーム] 【日本】『結論から言うね』 AIっぽい決まり文句をわざと使うネタ
 [ミーム] 【日本】『夜の踊り子』ミーム ボートレースの少年の踊りをまねる</description>
-    </item>
-    <item>
-      <title>2026-12-06 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-06.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-06.md</guid>
-      <pubDate>Sun, 06 Dec 2026 08:00:04 +0900</pubDate>
-      <description>[AI] OpenAIとAnthropic、未公開AIで暗号の弱点発見 耐量子暗号への移行を前倒し
-[AI] OpenAI、4次元の滑らかなポアンカレ予想をAIで反証と発表 Lean証明付き
-[AI] Anthropic、歴代Claudeの事前学習の成績曲線を初公開 未公開モデルも
-[AI] Microsoftら、AIに判断を任せる実行基盤Freehand 費用半分で上回る
-[AI] DeepSeek V4.1-Flashを循環型に改造する研究 記憶領域を1/36.8に
-[AI] DoorDash、AIツールを使ったハッカーに4カ国の顧客情報を窃取される
-[AI] 中国のAI開発者、Gemini 4の模倣学習を狙う Googleは不審アカウント遮断
-[AI] テンセントら、生成・編集・合成を1つで行う画像AI『WeGen2』公開 61B
-[AI] Sakana AI、既存のグラフ型AIを包含する新理論HilbNets発表
-[株] NVIDIA、内部統制に『重大な欠陥』と開示 CEO巡る調査続く
-[株] 米マイクロン、350億ドル（約5.6兆円）の自社株買い開始へ
-[仮想通貨] ビットコイン一時4.1万ドル割れ 1カ月で半値、古いウォレットも移動
-[仮想通貨] バイナンス、量子対策でコールドウォレットを未使用アドレスへ移管
-[仮想通貨] エスプレッソ、仕様変更なしでBTCを量子攻撃から守る手法発表
-[仮想通貨] トランプ・メディア、BTC急落で追加担保2500万ドル拠出
-[仮想通貨] リップル、XRP Ledgerの量子対策を27年の最優先課題に前倒し
-[仮想通貨] Kraken親会社Payward、米通貨監督庁から信託銀行の条件付き認可
-[仮想通貨] 米フィデリティ、NEARとハイパーリキッドの現物ETFを申請
-[テクノロジー] OpenSSH、新しく作る鍵の標準をECDSA NISTP384に変更
-[テクノロジー] Android 18 Beta 1、Pixel 7以降に配信 裏で動くアプリのメモリを制限
-[ロボティクス] Odyssey、アームや人型・車を1つのAIで動かす世界モデル発表
-[ロボティクス] 大成建設、建設現場のロボット向け専用マップを自動生成
-[ミーム] 【海外】『My Moon My Meow』 猫動画にニャー声カバーを付ける派生が拡散
-[ミーム] 【日本】『超かぐや姫!』 Netflix発アニメ映画のキャラ小ネタ投稿が人気
-[ミーム] 【海外】『12月3日はみんなセーター』 独り身を嘆くIn this town派生</description>
     </item>
   </channel>
 </rss>
