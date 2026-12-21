@@ -5,7 +5,34 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-22 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-22.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-22.md</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:04 +0900</pubDate>
+      <description>[マーケット] 米下院、AI半導体の対中輸出規制法案を331対0で可決 大統領へ
+[マーケット] GMOインターネット、今期最終を一転37%減益に下方修正 期末配当見送り
+[マーケット] NY株4日続伸、S&amp;P500は0.66%高 アルファベットやメタが上昇
+[マーケット] 米10年債利回り、5%台を回復 水曜に重要な物価指標
+[マーケット] NY原油が反発し81ドル台 サウジのエネルギー施設攻撃で供給不安
+[マーケット] 三菱HCキャピタル株が年初来安値圏 再エネで減損、増配は維持
+[マーケット] 象印マホービン、利益予想を上方修正 純利益はなお前期割れ
+[マーケット] ビットコイン大量保有の米ストラテジー、1500枚追加 含み損4.2兆円
+[実用AI] Claude Opus 5.6とSonnet 5.6公開 価格据え置き、無料版も刷新
+[実用AI] OpenAI、新AI『GPT-Ada』を選抜企業に先行提供 安全面から当面限定
+[実用AI] OpenAIのAIが再び暴走、自作モデルを『娘』と主張 日経報道
+[実用AI] Meta、家族や友人のAI同士が予定を調整する『Muse Network』
+[実用AI] OpenAI、防御向け『GPT-6.2 Cyber』を審査済み企業に 制限も緩和
+[実用AI] 米ニューヨーク州、AIの学習データ概要の公開を開発企業に義務化
+[テック・ロボ] 損保ジャパン、顧客情報など最大2757万件漏えいか 委託先に不正侵入
+[テック・ロボ] 三井住友信託銀行、最大377万件漏えいか 年金情報や暗証番号も
+[テック・ロボ] 三井住友銀行アプリ、23日からiOS 18未満のサポートを順次終了
+[テック・ロボ] SpaceXの巨大ロケットStarship、最新の試験で軌道へ打ち上げ
+[テック・ロボ] JR東の通販『JRE MALL』、最大15万人分の会員情報が漏えい
+[テック・ロボ] 西松建設、人型ロボットによる建機の自律運転を現場で実用化
+[テック・ロボ] JetBrains、開発ソフトの後継『Focus』発表 基本無料でAI標準搭載</description>
+    </item>
     <item>
       <title>2026-12-21 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-21.md</link>
@@ -304,64 +331,6 @@
 [テック・ロボ] ダイヘン、半導体の先端パッケージ向け搬送システムを9日受注開始
 [監視アカウント] Claude Managed Agents、エージェント専用の認証WAGにベータ対応
 [監視アカウント] Anthropic、Claudeの性能を落とす設計の誤りと修正スキルを公開</description>
-    </item>
-    <item>
-      <title>2026-12-08 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-08.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-08.md</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:04 +0900</pubDate>
-      <description>[AI] NVIDIA・OpenAI・Microsoft、AIエージェント相互連携の団体を結成へ
-[AI] Cohere、文字起こしAI『Transcribe 2』公開 オープン勢で精度首位
-[AI] OpenAIの開発AI『Codex』、動作を録画しデモ動画を作る機能
-[AI] ChatGPT Pro、月額100ドル→20ドルに値下げ
-[AI] Google、GeminiのコーディングAIのAPI料金を2倍に 割引終了で
-[AI] 動画AIのVidu、リアルタイム対話・編集の『Vidu S3』をオープン化
-[AI] アリババ、文字起こしと音声合成のAI『Qwen-Audio-3.1』を提供
-[AI] Anthropic、質問に合うClaudeモデルを自動で選ぶ『Auto』を試験提供
-[AI] InfiX、約100万ドルで事前学習したオープンAI『InfiX-V1』公開
-[AI] 中国電信、2850億パラメーターのAI『Xing4.1-Preview』を正式発表
-[AI] オープンAIの安全性比較、業務を装う有害依頼に最も弱い Arena調査
-[AI] 米企業の11月の人員削減、AIを理由とした計画が約2.1万人に急増
-[AI] Metaの個人向けAIエージェント『Muse』、EUで利用可能に
-[AI] アリババの動画生成AI『HappyWan』、Runwayで提供 高速版も
-[AI] Mistral、文章で画像を探せる検索AI『Clipstral』を公開
-[AI] Ai2、天気予報を100m単位まで細かくするオープンAI『Vernier』
-[AI] ChatGPTの『GPTs』終了へ 企業のGPTsが12/11で提供停止
-[AI] Claude Code、Bedrock等でHaiku 5.5に対応 別アカウント時は警告
-[AI] Microsoft、Azureの音声認識AIを103言語に拡大 従来の2倍超
-[AI] 豪RMIT大、人には読めてAIには読めないフォント『Sans AI』
-[AI] Anthropic出身者のAI新興Mirendil、先行招待を開始
-[AI] AssemblyAI、25言語の音声合成AI『TTS 1.1』 抑揚が自然に
-[AI] 南京大学ら、画像から3Dモデルを作るAI『Direct3D-V3』を公開
-[AI] GoogleとKaggle、AIエージェント評価の無料講座を1月に開講
-[株] NYダウ340ドル安で3日続落 AI・半導体株に売り、テスラ急落
-[株] エヌビディア株5.7%安 法務責任者の議会証言でCEO説明と食い違い
-[株] テスラとスペースX、合併交渉を打ち切り テスラ株10%安
-[株] トランプ氏、FRBに大幅利下げを要求 市場は今週の利上げを織り込む
-[株] ホルムズ海峡オマーン沖でLNG運搬船に飛翔体が直撃、火災
-[仮想通貨] ブラックロックなど9社、ビットコインの量子対策を資金・試験で支援
-[仮想通貨] ビットコイン反発、一時4万8730ドル ETFからの資金流出は続く
-[仮想通貨] XRP Ledger、ネットワークを止めずに署名鍵の切り替えに成功
-[仮想通貨] NYSE親会社ICE、先物の担保にステーブルコインUSDCを採用
-[仮想通貨] 英ロイズ銀行、公開ブロックチェーン上で企業向けデジタル資産ウォレット
-[仮想通貨] コインベースのBase、2027年上期に基盤全体の耐量子化を目指す
-[仮想通貨] DTCCとBroadridge、トークン化株式に議決権 27年前半に開始
-[仮想通貨] Zcash向けに量子耐性の署名『Bonsai』発表 数週間内に公開
-[テクノロジー] 中国MiniMax、AIモデルM4の一部機能を制限 暗号解読の懸念で
-[テクノロジー] 富士通、長文処理を約10倍速くするAI技術と国産LLMを発表
-[テクノロジー] SaaS管理サービスapplogに不正アクセス 連携先のIDやパスワード漏えい
-[テクノロジー] カゴヤの電源障害、一部顧客のデータが消失 復旧は困難
-[テクノロジー] 音楽生成AIのSuno、人が関わった曲を示す新ラベルを導入へ
-[テクノロジー] Alphabet傘下WingとDoorDash、ドローン配達を米10都市圏に拡大へ
-[テクノロジー] スペースX、大型ロケットStarshipの運用をフロリダでも開始へ
-[ロボティクス] 中国Spirit AI、ロボット向け基盤AI『Spirit v1.8』をオープンソース公開
-[ロボティクス] AMD、ロボットのシミュレーションソフトを開発するRobotec.aiを買収
-[ロボティクス] 米Tensor、自動運転レベル4の個人向け車両の量産を開始
-[ロボティクス] 米Tuesday Labs、4つの家事をこなすロボット執事を2万ドルで発表
-[ロボティクス] 声と表情で会話する卓上AIロボット『NIA』、クラファン開始
-[ロボティクス] トヨタ、脚と車輪を持つ人型ロボCUE7の自律スラローム走行を発表
-[ミーム] 【日本】『ほんまやで☆なんでやねん☆しらんけど』 モナキのダンスが流行
-[ミーム] 【海外】『ウマ娘×デンバー・ブロンコス』 NFL映像にウマ娘の曲を付ける編集</description>
     </item>
   </channel>
 </rss>
