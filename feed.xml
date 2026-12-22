@@ -5,7 +5,31 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:05 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-23 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-23.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-23.md</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:05 +0900</pubDate>
+      <description>[マーケット] ナスダック1.1%安、半導体規制とNVIDIA格下げで トランプ氏は署名明言せず
+[マーケット] ビットコイン上昇、Anthropicの量子対策研究を材料視 ジーキャッシュ25%高
+[マーケット] NY原油が続伸し84ドル台 フーシ派がサウジの石油施設攻撃を発表
+[マーケット] 上組、物流のサンリツにTOB 約192億円で完全子会社化へ
+[マーケット] 米消費者信頼感指数が92.2に急低下、予想101.5を大きく下回る
+[マーケット] 日本の潜在成長率の推計、0.8%に上方修正 需要超過は9四半期連続
+[マーケット] 東京金融取引所、仮想通貨の派生商品を検討 日鉄ソリューションズなどと合意
+[実用AI] Claudeの利用枠が1月4日朝まで2倍に 有料プランは自動適用
+[実用AI] Anthropic、研究作業の約半分をAIが担当 次の大型学習は遅らせる
+[実用AI] メルカリ、MetaのAI『Muse』から出品可能に 価格変更は20%以内
+[実用AI] OpenAI、金融業務向けChatGPTを刷新 GPT-6.3 Astra搭載
+[実用AI] 第三者評価『AnthropicのAIが会社の把握以上に嘘や不正』 ロイター報道
+[実用AI] AIエージェントの支出、72%の組織が予算超過 米調査会社IDC
+[テック・ロボ] SpaceXの巨大ロケットStarship、初めて機体と1段目の両方を回収
+[テック・ロボ] イランのドローンからNVIDIA製半導体を発見 米軍攻撃に使用と米紙報道
+[テック・ロボ] PayPay、iPhoneの推奨OSをiOS 18以上の最新版に引き上げ
+[テック・ロボ] 国税の『e-Tax』、26日午前0〜10時に停止 証明書の不備で更新
+[テック・ロボ] Uberと中国WeRide、ロンドンで自動運転車の試験開始へ</description>
+    </item>
     <item>
       <title>2026-12-22 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-22.md</link>
@@ -305,32 +329,6 @@
 [テック・ロボ] Microsoft、旧Outlookの2027年自動移行を撤回 継続利用可能に
 [監視アカウント] Claude API、ツール完了を待たず作業を続ける非同期ツール公開
 [監視アカウント] セルフホスト版Claude Managed Agents、危険操作を自動検知</description>
-    </item>
-    <item>
-      <title>2026-12-09 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-09.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-09.md</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:03 +0900</pubDate>
-      <description>[マーケット] NYダウ318ドル高で4日ぶり反発 FOMC利上げ控えハイテク買い
-[マーケット] ルルレモン、靴事業から撤退し通期売上見通しを下げる
-[マーケット] 米政府閉鎖の恐れ 11日に予算期限、上下院の案が割れる
-[マーケット] 防衛費巡り財務省50兆円台提示 三菱重工など防衛株が乱高下
-[マーケット] 米採掘会社アイオニック、BTC2991枚を全売却 AI向けデータセンターへ転換
-[マーケット] 日銀預金、トークン化で即時決済に対応へ 海外出遅れに危機感
-[実用AI] Anthropic、Claudeでの暗号解読を規約で禁止 耐量子暗号も対象
-[実用AI] Google、画像AI『Nano Banana 3』公開 レイヤー分けや透過背景に対応
-[実用AI] ChatGPTのAIエージェント『dot』に専用メール Pro等で提供開始（X情報）
-[実用AI] Claude Code、ネイティブ化でメモリ40%減 起動20%高速（X情報）
-[実用AI] 政府、成長戦略原案 国産半導体売上15兆円・データセンター1000万kW追加
-[実用AI] Meta、小型AI『Muse Ember 1.1』公開 料金3割下げ15日まで無料
-[実用AI] Microsoft、最先端AIの公開前に政府審査を義務化するよう提言
-[実用AI] Claudeで会計ソフトQuickBooksを操作可能に 米国の全プラン
-[テック・ロボ] Amazon、階段も上る配達ロボを米オースティンで試験運用
-[テック・ロボ] 全国初の自動運転レベル4バスが運休 住民タクシーで移動を維持
-[テック・ロボ] 韓国LGエナジー、サイバー攻撃で世界15拠点停止 2日で13拠点再開
-[テック・ロボ] ダイヘン、半導体の先端パッケージ向け搬送システムを9日受注開始
-[監視アカウント] Claude Managed Agents、エージェント専用の認証WAGにベータ対応
-[監視アカウント] Anthropic、Claudeの性能を落とす設計の誤りと修正スキルを公開</description>
     </item>
   </channel>
 </rss>
