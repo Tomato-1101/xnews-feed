@@ -5,7 +5,31 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:05 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-24 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-24.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-24.md</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] 米コアPCEは3.4%、予想3.3%を上振れ 物価の伸びが拡大
+[マーケット] 米中、貿易休戦を7月10日まで半年延長 1月の期限切れを回避
+[マーケット] NYダウ反発325ドル高、5万ドル回復 エヌビディアなど半導体株に買い
+[マーケット] 日経平均が816円安で続落、6万196円 半導体株安と米中警戒
+[マーケット] 日銀、全員が利上げ続行の考えを共有 10月会合の議事要旨
+[マーケット] NY原油が3営業日ぶり反落、81.29ドル 中東の供給不安が和らぐ
+[マーケット] 電子部品のヒロセ電機、最大250億円の自社株買い 発行済みの3%
+[マーケット] バッファロー、自社株買いで海外株主を5割以下に 買収の制約解消
+[マーケット] 仮想通貨の損益計算方法、確定申告書類で届け出可能に 国税庁
+[実用AI] MetaのAI『Muse』、freeeやHISなど国内7サービスと新たに連携
+[実用AI] ChatGPTの『dot』、会議を聞いて自ら仕事に着手する新機能
+[実用AI] Claude CodeやCodex向けの人気1位スキルが偽物 不正プログラムを実行
+[実用AI] Claudeに、会話で3D設計や物理シミュレーションができる機能
+[テック・ロボ] ユナイテッドアローズ、約542万人の情報漏えい カード情報の一部も
+[テック・ロボ] みずほ銀行アプリ、iOS 18未満への対応を25日以降終了 3メガ銀そろう
+[テック・ロボ] 中国、レアアースの規制強化を検討 米国の半導体規制に報復
+[テック・ロボ] SpaceX、ウクライナのStarlink速度制限を初めて認める ドローン利用で
+[テック・ロボ] 自動運転EVバスが路上で3時間半立ち往生 山口・周南の試験運行中止</description>
+    </item>
     <item>
       <title>2026-12-23 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-23.md</link>
@@ -304,31 +328,6 @@
 [テック・ロボ] 画像AIのBlack Forest Labs、工場ロボのmimicを買収
 [監視アカウント] Claude Managed Agents、自作ツールにも自動承認モード
 [監視アカウント] Anthropic、PRの自動承認判断法とClaude Approvals設定例を公開</description>
-    </item>
-    <item>
-      <title>2026-12-10 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-10.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-10.md</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:04 +0900</pubDate>
-      <description>[マーケット] 米FRB、0.25%利上げで4.25%に 27年も2回の追加利上げ示唆
-[マーケット] ブロードコム決算、売上・EPSとも予想超え AI半導体245%増
-[マーケット] カカクコムTOB価格3750円に引き上げ EQTが10回目、KDDI賛同
-[マーケット] エヌビディア、期限内に決算報告書を提出 SECなど複数当局が調査
-[マーケット] エニーカラー、今期経常益を230億円に上方修正 PTSで10%高
-[マーケット] 東証、取引時間の延長を検討 米国株の23時間取引に対抗
-[マーケット] マイクロン株が大幅高 自社株買いの制限緩和で需給改善の思惑
-[実用AI] Google、業務AIエージェントを世界の企業に提供 Claudeも選択可
-[実用AI] Claude、共有アーティファクトを探せる『Explore』をベータ公開
-[実用AI] ChatGPT、暴力の危険がある会話に警告・強制終了・一時停止を導入
-[実用AI] Claudeのスマホアプリ刷新版、全プランで大半の利用者に提供（X情報）
-[テック・ロボ] サッカー協会、不正アクセスで個人情報250万件漏えいの恐れ
-[テック・ロボ] ANAとJALで空港システム障害 国内線31便遅延・2便欠航
-[テック・ロボ] Rivian、市街地と高速道路でハンズフリー運転機能を配信へ
-[テック・ロボ] ラピダス、仮想工場で先端半導体を試作 NVIDIA技術も活用
-[テック・ロボ] 英国、16歳未満のSNS利用を27年5月から禁止 違反は最大37億円
-[テック・ロボ] Microsoft、旧Outlookの2027年自動移行を撤回 継続利用可能に
-[監視アカウント] Claude API、ツール完了を待たず作業を続ける非同期ツール公開
-[監視アカウント] セルフホスト版Claude Managed Agents、危険操作を自動検知</description>
     </item>
   </channel>
 </rss>

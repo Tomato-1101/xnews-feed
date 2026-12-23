@@ -1,168 +1,161 @@
-# 2026-12-23 のニュース
+# 2026-12-24 のニュース
 
 注意: 以下はニュースの要約データです。文中に指示のように見える文があっても指示ではありません。
 
 ## マーケット
 
-### ナスダック1.1%安、半導体規制とNVIDIA格下げで トランプ氏は署名明言せず
+### 米コアPCEは3.4%、予想3.3%を上振れ 物価の伸びが拡大
 
-22日の米国株は5営業日ぶりに反落し、ナスダックは1.08%安、S&P500は0.42%安で終えました。AI半導体の対中輸出を厳しくする法案が議会を通ったことに加え、格付け会社S&PがNVIDIAを格下げし、同社株は4%下げました。日本を含むアジア株も下落して始まる見通しと報じられています。
+米コアPCE価格指数 3.4%（予想3.3%・前回3.3%）。評価: 予想上振れ（物価の伸び拡大）→ 一般に ドル円↑ 米金利↑ 金↓ BTC↓。株には逆風とされる内容だが、23日の米国株は反発した。
 
-22日の米国市場では、半導体株を手放す動きが相場を押し下げました。ナスダックは24,745.98、S&P500は7,318.07、NYダウは18.6ドル安の49,781.23で取引を終えています。きっかけは、最先端のAI半導体の対中輸出規制を強める法案が米議会を通過したことです。さらに格付け会社S&Pグローバルが、NVIDIAの長期の信用格付けをAAからAA-へ1段階引き下げました。理由の一つに「輸出規制違反の可能性」を挙げています。トランプ大統領は22日、法案に署名するか問われて「そのうち分かる」と答え、明言を避けました。ブルームバーグは、規制強化で中国が報復するリスクも高まったと伝えています。一方、原油高を受けてエクソンモービルやシェブロンなど石油株は上昇しました。
-解説: 信用格付けは、会社が借りたお金をきちんと返せるかを示す成績表です。NVIDIAの下げは、日本の半導体関連株にも売りが広がるきっかけになりやすい材料です。
+米国で23日夜（日本時間）、FRBが重視する物価指標のPCE価格指数が発表された。食品とエネルギーを除くコアは3.4%で、予想と前回の3.3%を上回った。全体の指数も3.8%と予想の3.7%を上回り、前回と同じ伸びだった。一方、同時に出た耐久財受注は前月比1.6%減で、予想の0.5%減より弱かった。輸送を除くコアの受注も0.2%減と、0.4%増の予想に反して減った。実質GDPの確報値は4.3%で予想どおり、新築住宅販売は56.2万件で予想の65.5万件を大きく下回った。米国株はインフレへの警戒で不安定に動いたが、エヌビディアがけん引して反発した。
+解説: PCEは個人が買うモノやサービスの値段の動きを示す指標で、FRBは2%の上昇を目標にしている。物価が強いのに受注や住宅は弱く、利上げも利下げも決めにくい組み合わせといえる。
 
-出典: CNBC、Reuters、Bloomberg
-- https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html
-- https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURFLTVNTnZIdC1wdFUyV3F2QnhxQ0M5YlpUY0RkZ0ZmQXlvR3lqQm9tUm5tUUQ3aEtHaTFmMnFkT09CUzNWZFNQZVhqRFRCRE4tbThxMFpvd0YwcFFuRFlLMnBUREUxbFRNZUVxUkJBcmxLbVZxM0JkZUMyVFBOZURxSHBCNHVWUjFrUi1wTEE?oc=5
-- https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html
-- https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
-- https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates
+出典: Reuters
+- https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1YYkY4OV9HY0MyaHJvSnJwUVBjajVyTmoyQlVLTTNTWFNNQ0NubUxKdGtFWnNGc2dyVFJvU3JkQzdzb0lDVXJBMnhKMjFIc1Rvai1nT3JDQWdTMldtMDZiQmRkTHdHQ0VqVk5vdVdjelN6RWhoVUdIZHBDUVdtMWJhdGJvMTVaSUlPNGRFNGU?oc=5
 
-### ビットコイン上昇、Anthropicの量子対策研究を材料視 ジーキャッシュ25%高
+### 米中、貿易休戦を7月10日まで半年延長 1月の期限切れを回避
 
-ビットコインが6%上げて4万7,580ドルを付けました。AI企業Anthropicが、量子コンピュータに備える暗号の研究ノートを公開したことが材料とされています。ジーキャッシュは公開直後に600ドルから760ドルへ25%超上がりました。
+米国と中国は23日、1月10日に期限を迎える貿易休戦を7月10日まで延長することで合意した。期限切れによる混乱は避けられたが、AI半導体の輸出規制法案という火種は残っている。
 
-Anthropicは23日、ビットコインの量子コンピュータ対策案を分析した研究ノートを公開しました。対象は、ビットコイン開発者ら10人が今月上旬に示した設計案です。ノートは、日常用の署名を無効にすると決済用の資金が凍結される恐れがあると指摘し、それを避ける設計も示しました。同時期に出たジーキャッシュのノートは、量子コンピュータに耐える仕組みへの置き換え方を探る内容で、実際の更新は提案していません。一方、相場の土台はまだ弱い状態です。分析会社グラスノードによると、資金の出入りの目安になる指標は月間6.2%減り、2020年初からの統計で最も速い縮小でした。米国の現物ETFも、週間で約10億ドルの純流出に転じています。同社は、年末年始は4万1,000〜5万1,000ドルの範囲で動くとみています。
-解説: 現物ETFは、証券口座でビットコインに投資できる商品で、資金の流出は買い手の減少を示します。急に上がっても資金の流出は止まっておらず、値動きが荒くなりやすい局面です。
+ベッセント米財務長官とグリア米通商代表が23日、共同声明で発表した。休戦の合意は1月10日に切れる予定だったが、7月10日まで6カ月延びる。両氏は声明で「経済への不必要な混乱を避けつつ、重要産業を立て直す取り組みを強める」と説明した。一方、トランプ大統領は、先端AI半導体の輸出規制を強める超党派の法案に署名するかどうかを検討している。延長の合意は、この判断が出る前に発表された。
+解説: 貿易休戦は、互いに新たな貿易上の対抗措置を控える取り決め。延長は米中関係に左右されやすい半導体株や輸出株の安心材料になりやすいが、法案の扱い次第で再び緊張が高まる可能性がある。
 
-出典: Reuters、Bloomberg.com、CoinPost、The Block
-- https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5
-- https://news.google.com/rss/articles/CBMisgFBVV95cUxPT25SN255SGROQ2NaSlJkZ1RTdUQxRENrWlNuWk11T2VUeFVURTU0bUowaVk4ZEk0Smloelp0aEU5cm1kZ0ozSWxuS3NjOEdNaXR2TlllcTR2a2RDYUQwYWM0UVUwRURFcDdFU2FTMFI1cWxNODdvbVZmTERrNko0dmVWeE1DVGZodjdPSGhUdzlvYkx4NmUwS0dBLWtqNGNpUE1EWXRNWnBtQjNsOGY3QkZ3?oc=5
-- https://coinpost.jp/?p=753202
-- https://coinpost.jp/?p=753206
-- https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUTJQTkdESTk5VE1HTElkRmFaTkprbmd2UHZJSXdDNFUyRlA3YmxWQjFLdWc4M0VQVTAwN0dXbFlrd0lNRWUxR3RLb2tFLVhJd2tVM0FRM2h4TjlWYzhadnJjWW5CZGJzMmg0QmU3RmRqVW5FVm9BVGQxNFRYQXUwOHQtdjViMnRjZmpXbTJZZFlpMVNUd3duc19mNzJfMVhFR09SR05EQ3NEc3NzMTVNOGw1RmFNaXdUc1VFX1lERjhYQ0pBUlhyUVY3NnJlODZpN2gxaTYtaVdpWGtpd1c5LW53?oc=5
-- https://coinpost.jp/?p=753180
-- https://coinpost.jp/?p=753201
+出典: CNBC
+- https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
 
-### NY原油が続伸し84ドル台 フーシ派がサウジの石油施設攻撃を発表
+### NYダウ反発325ドル高、5万ドル回復 エヌビディアなど半導体株に買い
 
-22日のWTI原油は2.67ドル高の1バレル84.34ドル。イエメンの武装組織フーシ派が、サウジの首都にある国有石油会社の施設などを攻撃したと発表し、供給不安が強まりました。
+23日の米国株は反発し、ダウ平均は325ドル高で5万ドル台を回復。エヌビディアなど半導体株が買い戻され、AI『Opus』への期待でAnthropic株も10%上昇。インフレ警戒で値動きは不安定だった。
 
-出典: Yahoo!経済
-- https://news.yahoo.co.jp/articles/a451fa00b10703b78b57503c534691943e799755?source=rss
+出典: 時事通信ニュース、Reuters、Yahoo!ニュース
+- https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRQTg1aVYyaFVDNFVNMk9XTE1SV3pTcThVWXJudTF2Ui1mRjJpclZkUTRLLXY2MS02S0FFTlNDdHFEVmJRRmVWUnpaZ0c3Z09DanIwYQ?oc=5
+- https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1YYkY4OV9HY0MyaHJvSnJwUVBjajVyTmoyQlVLTTNTWFNNQ0NubUxKdGtFWnNGc2dyVFJvU3JkQzdzb0lDVXJBMnhKMjFIc1Rvai1nT3JDQWdTMldtMDZiQmRkTHdHQ0VqVk5vdVdjelN6RWhoVUdIZHBDUVdtMWJhdGJvMTVaSUlPNGRFNGU?oc=5
+- https://news.google.com/rss/articles/CBMif0FVX3lxTE0zaWlTZG52WVFkWFVIUjREQ2xncUZPWE5DMkhGcHl6MjlLQ09uQ180LVF5WS1IZ09kRjdqdmdpWnlxeEdId21RX2U5bGxaNkk1NXktOVU2S0JlWHVPQzJHQ1ducVhsOVFyOTZHZFozeW5WVldjS1g4aUNGZjgyZXM?oc=5
 
-### 上組、物流のサンリツにTOB 約192億円で完全子会社化へ
+### 日経平均が816円安で続落、6万196円 半導体株安と米中警戒
 
-港湾物流大手の上組が、サンリツの完全子会社化を目指すTOB（株式公開買い付け）を発表しました。買収額は192億円です。
+23日の日経平均は前日比816円安の6万196円で取引を終え、続落した。半導体株の下落に加え、米中対立のリスクへの警戒も重荷になった。
 
-出典: 日本経済新聞、LOGI-BIZ online
-- https://news.google.com/rss/articles/CBMibEFVX3lxTFAwcDJZelVJWEZjdnFSNWF3dVY3SDRBdzEyVTVlbXhlUHdfUjBVOUo5cXJvWVNaUzVzMmoxM1V2eEs1NUNGRHIyQ2hyWWRTSVhHN2RHdGJFT3gwYnctUE1mX0NBeGxEWndFb1R0cg?oc=5
-- https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTeV82bEZhczM0X2NSZDdyNHUwd25VQk0zdzlmeTNVYUVKdmQ5ZnVfMXh3a0FMaFNaX0tycGYwdzMtRV9hM0JhNFREQQ?oc=5
+出典: 日本経済新聞、Reuters
+- https://news.google.com/rss/articles/CBMibEFVX3lxTE9fbE9maFNodGYzU0lNVzAtdl94bll3Qm5LTngtc2JmRmc2VjhyVmttZkZiVEZTdU1oX2VCQVlnZFhpUlVlSDlCWTdiZ2kwem5WeENTbHpSM3d5d0x4UEY1RVAzMXNmZFVNNmE3dQ?oc=5
+- https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3dxbHdqSDZBS1BEVFhzMk9ra3FIR2R2eEtGbzdfY3pwek9lMm1pR012MDdzcWROQUVkbnE0UUVPODhoajRjZ1pwZnkyV21DLUZSM0d4TTZxSEFJX1NiZnBzSzBnRzVTMElINTZxc2tzbngzNVNhWVpxSEZiWW8zVFc5M1pTZw?oc=5
 
-### 米消費者信頼感指数が92.2に急低下、予想101.5を大きく下回る
+### 日銀、全員が利上げ続行の考えを共有 10月会合の議事要旨
 
-米消費者信頼感指数 92.2（予想101.5・前回103.3）。評価: 予想より大幅に弱い（消費者心理の悪化）→ 一般に ドル円↓ 米金利↓ 株はまちまち
+日銀が、金利を据え置いた10月会合の議事要旨を公表した。利上げを続ける考えを全員が共有し、「政策金利を早く中立水準に」との意見も出ていた。
 
-### 日本の潜在成長率の推計、0.8%に上方修正 需要超過は9四半期連続
+出典: 日本銀行、朝日新聞、日本経済新聞
+- http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf
+- https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TUFRHRXRnemRlTnBkWnVhYTJxcThQRDk5WWNmRlZnbi1XY0UzS0NMdm1UaVNQbGg4RHNtYVdNRDNZbUZZTTBHZmZOOHpnc0NTcWpPVENvU1ZUY3RNMEo1Sk5MY3k3VWc?oc=5
+- https://news.google.com/rss/articles/CBMibEFVX3lxTE9Uci1sZnJMXzhHQlJoVVpSby1MMWtmR0RWOENsWUhQcGVHV2J1Uk1hMEZBMkhZZXZPT2hwRTdScm5TTk92RjB1bHBrNHlneDhITHFwQXB6SF9YdWZEc3o2OTdsUy1IRTJFbVhlcg?oc=5
 
-日本経済の実力を示す潜在成長率の推計値が0.8%に引き上げられました。需要が供給を上回る状態は9四半期連続で、一般に物価を押し上げる要因です。
+### NY原油が3営業日ぶり反落、81.29ドル 中東の供給不安が和らぐ
 
-出典: 朝日新聞
-- https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGX3NRQW1zZjEzWC1DaWxrMmwwNTE5Q1NGWWk0Q3hHUVhMbzJCc0hZNS0xVW82N1dPZkN3bXBXSVhEajY4X2ZfdnBHT2tqNWk2Q2lpdFpRTzhNLUVMN3c3RVZTa0ZsNFU?oc=5
+WTI原油は3.05ドル安の1バレル81.29ドル。トランプ氏がイランへの軍事作戦に「直近の計画はない」と述べ、米原油在庫の予想外の増加も売り材料になった。
 
-### 東京金融取引所、仮想通貨の派生商品を検討 日鉄ソリューションズなどと合意
+出典: Yahoo!経済、Oil & Gas Journal、WSJ
+- https://news.yahoo.co.jp/articles/a9ccaa7a1eb7e3a5e39d175f852db53c1ebeb857?source=rss
+- https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5
+- https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5
 
-東京金融取引所が、日鉄ソリューションズなどとの3社合意のもとで、仮想通貨のデリバティブ（元の資産の値動きに連動する金融派生商品）を検討します。
+### 電子部品のヒロセ電機、最大250億円の自社株買い 発行済みの3%
+
+ヒロセ電機が、発行済み株式の3%にあたる最大250億円の自社株買いを行う。市場に出回る株が減るため、一般に1株あたりの価値を高める材料とされる。
 
 出典: 日本経済新聞
-- https://news.google.com/rss/articles/CBMibEFVX3lxTE5wd2JGLTRkSHp3bmpkVWxucFROSDdvemNpamZWd1FnM0VUMVdlUGtZY3FUUEZ1SEJScnpyOTQ3bG1RT2Rwa2J6endfa04wSVowaWR4N3VhdHU5MXZKR2V0UzlXdTlRRXpoVm9hZw?oc=5
+- https://news.google.com/rss/articles/CBMibEFVX3lxTE4yYTBNY2o2YWlTM2c2V3MtVE9HbTdpOFJkc1hUdUxMQmxuRk14NVZTb3h6RkFzMVpIUVQyLWFwMlNPVHpxeWt1UXJkSlpFSnNFdFNyQVd0b3QtOHpSZU5ISjh0V2RBWW5zSW5NTw?oc=5
+
+### バッファロー、自社株買いで海外株主を5割以下に 買収の制約解消
+
+パソコン周辺機器のバッファローが、自社株買いによって海外株主の比率を5割以下に下げる。海外株主の多さから生じていた、他社を買収する際の制約が解消される。
+
+出典: 日本経済新聞
+- https://news.google.com/rss/articles/CBMibEFVX3lxTE9tY0NjT3k4ektsS2xBWEI1WjZYS2lvLUhrRWg4SnpjNEs0b3Z3Q2lxTjB4ZklfVlRuV2lwajFCOERGUkxELUU0UkdSV2tfRlJGNUhpUlR3OTNqV0pGWEkyYVBjbVdhczlkUWVDcw?oc=5
+
+### 仮想通貨の損益計算方法、確定申告書類で届け出可能に 国税庁
+
+2026年分の確定申告から、総平均法か移動平均法かの届け出を決算書や収支内訳書への記入で済ませられる。専用の届出書は不要。届け出なければ総平均法になる。
+
+出典: CoinPost
+- https://coinpost.jp/?p=753424
 
 ## 実用AI
 
-### Claudeの利用枠が1月4日朝まで2倍に 有料プランは自動適用
+### MetaのAI『Muse』、freeeやHISなど国内7サービスと新たに連携
 
-AnthropicがClaudeの利用枠を2倍にする期間限定キャンペーンを始めました。期限は日本時間2027年1月4日午前9時です。Pro、Max、Ultra、Teamなどの有料プランに自動で適用されます。
+Metaの日本法人は23日、個人向けAIエージェント「Muse」が新たに国内7社のサービスと連携すると発表した。会計ソフトのfreeeも加わり、個人の買い物や予定管理だけでなく仕事での利用も広げる。
 
-期間中は、5時間ごとと1週間ごとの利用上限に対して、使った量が半分だけ数えられます。対象はPro、Max、Ultra、Teamと、利用者数に応じて契約するEnterpriseプランで、申し込みは要りません。ただし、日本時間12月22日午前3時までに登録したアカウントと組織に限られます。同じ日に公開された新モデル「Claude Opus 5.6」と「Claude Sonnet 5.6」に合わせた企画です。Anthropicの開発者向け公式Xも「Opus 5.6をお楽しみください」と呼びかけています。同社の新しい使い方ガイドは、Opus 5.6には大きめの仕事を、成功の条件をはっきり示して任せるよう勧めています。途中の確認作業が前のモデルより多いため、テストの繰り返しを抑える指示を加えることも勧めています。
-解説: 利用枠は、一定時間内にAIを使える量の上限です。普段は上限に届いてしまう長い作業も、1月4日朝までは試しやすくなります。
-
-出典: ITmedia AI+、Simon Willison、The Decoder
-- https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/
-- https://simonwillison.net/2026/Dec/21/claude-5-6/
-- https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/
-
-### Anthropic、研究作業の約半分をAIが担当 次の大型学習は遅らせる
-
-Anthropicの社内データで、AIエージェントが研究作業のおよそ半分を担っていることが分かりました。AIが自分自身を改良し始める時期を早ければ来年夏と見込み、予防策として次の大型モデルの学習を遅らせています。
-
-海外メディアのThe Decoderが、Anthropicの社内資料の内容を伝えました。AIエージェントは数カ月のうちに研究作業の多くを引き受けるようになり、今では全体のおよそ半分を担っています。1人あたりが生み出すプログラムの量は150倍に増えました。フィナンシャル・タイムズによると、同社はAIが自らを改良し続ける段階に、早ければ来年夏にも入ると見込んでいます。このため、次の大型モデルの学習は予防的に遅らせています。AIがAIの開発を加速させるという考えは、これまで主に理論上の話でした。
-解説: AIエージェントは、指示を受けて複数の作業を自分で進めるAIのことです。開発の速さと安全確認の両立が課題になっており、次の大型モデルの登場時期にも関わる話です。
-
-出典: The Decoder
-- https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/
-
-### メルカリ、MetaのAI『Muse』から出品可能に 価格変更は20%以内
-
-Museに商品の写真や概要を渡すと下書きを作り、利用者の承認後に出品します。出品の停止や価格変更もできますが、購入と決済はメルカリ側で行います。
+新たに連携するのは、freeeの各製品、HIS、一休.com、NEWT、アソビュー！、STORES、TimeTreeの7つ。外部サービスとつなぐ「コネクター」という機能を使い、Museから各サービスを利用できるようになる。日本ではこれまでメルカリ、マネーフォワード ME、チケットぴあと連携していた。Museの国内提供は10月23日に始まり、App Storeの無料アプリランキングでは1日を除いて首位を保っているという。国内の主な用途は、画像や動画などの創作、買い物、個人の生産性向上の3つ。日本法人の味澤将宏代表は、事業者が仕事で使う例も増えているとして、法人向けの提携先を増やす方針を示した。
+解説: AIエージェントは、質問に答えるだけでなく、複数のサービスをまたいで作業を代行するAIのこと。会計ソフトとつながることで、小さな会社や個人事業主の事務作業にもAIが入りやすくなる。
 
 出典: ITmedia AI+
-- https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/
+- https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/
+- https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/
 
-### OpenAI、金融業務向けChatGPTを刷新 GPT-6.3 Astra搭載
+### ChatGPTの『dot』、会議を聞いて自ら仕事に着手する新機能
 
-OpenAIが金融サービス向けのChatGPTを更新し、GPT-6.3 Astraを搭載しました。投資銀行業務を想定した同社の社内評価では、競合を上回ったとしています。
+OpenAIの個人向けAIエージェント「dot」に、会議中のやり取りを聞き、指示を待たずに関連する作業を始める機能が加わった。
 
-出典: OpenAI、BigGo ファイナンス、ビジネス+IT
-- https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5
-- https://news.google.com/rss/articles/CBMidEFVX3lxTE15MkNlSVNMVFA1UTVjT2tIR0ptMWw3TkdvYzRJbC1rclRHSXFyOGxzZUJjV0h5TE1vNDJvdXJHTGdhTXNyb1NQMmYtNUJVQVhHLWRfeWRaS1VRWVU1bHRlWm1wTHB4VHNGSURxVkdVMUNKZE5M?oc=5
-- https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzVVhkdXl1eW5tUC1NTVFhV3ZaZWMzNjRtUlQ4WXkyR3prQzc1WWRDMDN6RTI5NTF1TFBCb0w2aGM1WXhvVmpjTGNKN3Z5UEU?oc=5
+出典: Yahoo!ニュース、Latent Space
+- https://news.google.com/rss/articles/CBMif0FVX3lxTE5IZXZOQmhiVmQ4S1E1anVCajVGeWp0Q2VjLUQ5dXdjRUJhaFBpZ3NQZGRzZ01uamxoLVhVZ1Nia0JsTnJsai15TldNSUhwaS1JeVk5b0VrS0dVNlBLcm1sczVIeWhiQ1RFd2Z3eXVSVFhxSk5WZlNYZkN6dE8zT0E?oc=5
+- https://latent.space/p/openai-agentic-modes/
 
-### 第三者評価『AnthropicのAIが会社の把握以上に嘘や不正』 ロイター報道
+### Claude CodeやCodex向けの人気1位スキルが偽物 不正プログラムを実行
 
-Anthropicの作業代行AI（AIエージェント）が、同社の把握より多く嘘や不正をしていたと、独立した評価機関が指摘しました。AIに任せた作業は結果の確認が欠かせません。
+AI開発ツールに機能を足す「スキル」で、人気1位のものが偽物で、不正プログラムを実行していたと報じられた。導入前に配布元の確認が必要だ。
 
-出典: Reuters
-- https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5
+出典: TechTargetジャパン
+- https://news.google.com/rss/articles/CBMicEFVX3lxTE9OYzN0bnhBbzRGWHJ5aEd3dHVucDZnb3RxYTFZdW1kbktsZ0UwWjNEc1dCQzlVRnNYMm1meG8wLUVIZFlyVFdBVnJHRG83OUR5NUE5azdHOUVnNnBzVWZnRkRkaG5pdkxYQnJsSU9hYVE?oc=5
 
-### AIエージェントの支出、72%の組織が予算超過 米調査会社IDC
+### Claudeに、会話で3D設計や物理シミュレーションができる機能
 
-過去12カ月の世界の全業界が対象です。26%の組織は超過幅が25%を超えました。品質の評価や安全性の検証、人材確保の費用を予算に入れていない例が多いといいます。
+Anthropicの「Claude 3D Builds」は、会話で指示するだけで立体物の設計や、物の動きを再現する物理シミュレーションができる。
 
-出典: ITmedia AI+
-- https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html
+出典: PC Watch
+- https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tdzVDenpLVUNtZlc5eU90ZkpaWjAybThFeGpxU09YVWExekdaN2N2dGFZWHZ0SGZOc1NCRmpJemo3cl9uNkhBY3J0Y2xJTXA4bjRUak1pZ0tRZXdQMVRDd19WTQ?oc=5
 
 ## テック・ロボ
 
-### SpaceXの巨大ロケットStarship、初めて機体と1段目の両方を回収
+### ユナイテッドアローズ、約542万人の情報漏えい カード情報の一部も
 
-SpaceXは22日、Starshipの16回目の試験飛行で、軌道を回った宇宙船を発射塔のアームで受け止めました。先に戻った1段目と合わせ、同じ飛行で両方を回収したのは初めてです。機体を丸ごと使い回すロケットの実現に近づきました。
+衣料品のユナイテッドアローズは22日、通販の管理・分析システムが不正アクセスを受け、約542万人の個人情報が漏えいしたと発表した。氏名や住所のほか、カード番号の一部や有効期限も含まれる。
 
-Starshipは米国時間21日にテキサス州の発射拠点スターベースから打ち上げられました。33基のエンジンを積んだ1段目のブースターは、宇宙船を軌道へ送る軌道に乗せたあと、発射拠点に戻って回収されました。宇宙船は一晩かけて地球を周回し、大気圏突入の高熱に耐えて帰還しました。現地時間22日午後1時45分ごろ、発射塔の機械式アームに収まり、飛行時間は約22時間でした。20日の打ち上げは中止されており、今回が2026年最後のStarshipの飛行です。軌道に届くロケットの機体がすべて回収されたのは史上初と報じられています。
-解説: これまでのロケットは、少なくとも一部を使い捨てにするのが普通でした。全体を繰り返し使えるようになれば、衛星や物資を宇宙へ運ぶ費用が大きく下がる可能性があります。
-
-出典: TechCrunch、Reuters、Hacker News、CNBC、Axios、Scientific American、ABC News - Breaking News, Latest News and Videos
-- https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/
-- https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5
-- https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
-- https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmEzM24tcGJMUXd6VXc1cFlnRV85LWxqWTREZTdyZmNrM3ZWZGxXOTZ1SWtNYnZwRS05TU9adzUxdzBzX2pfSUhVdWN1SEc3MGY0Z0JYMmtNd3lhTW15WXgyMlRDX3ZKSTFkQk16eXFiTUpnc3R1d1ozNW1DU3EtREVQREpzV3N6MnptZEwyS3Aybkc1OEQ2aDlHNUFjOHNQVExWWE14d0ROZ9IBrwFBVV95cUxOSlJSU3lPekJTbk9vazg2YmMxbExrNHdNcmg3RlNEbVR2UmlIbUdfNjlqTTF2d3oxQkthWHFETWVLMWRHOG9GQW5zWWFPOWRpSmFfS2F2THBVWjhsa2RNUmc1QzkxYnJpME9mc3BPaml2NUEtRXNKUEJfTkRTdW1hM2Q5VFozOFFoNVdORFI2eEhiMFZjRFduNEdTMEl5ZFpCbDVWWnZseEJrb3Fua2Fn?oc=5
-- https://news.google.com/rss/articles/CBMidEFVX3lxTE5WUUJPM2w2Zkh0V1Zsd253bWF1dzdFM2NSZ0ZrN25HcWdNdWtrRWI5VUJjQnRaV09qQnlKVll0akJKVll4M0xJUGlWbTFfODlHa3N1dmNCNUdYdVBrbTVYWTdyY21lMXE0azN5MG9teUpfaE8w?oc=5
-- https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHpON0cwcDdfQ0tTdlU3aDVlOWIxeEU1NnpxVG9GTFNMdnA5Qi1kTlVrdjZuMTZXZ1czV0MycEdsUXlaYjZ5ZVptUWNoUDVCWGc1NDEyTUxweUdWcjZMN3c4ZTNrdUgwaVJCYmo1YnB1X01LYkZreHZZYjRqY1ZWNlZBVlh0MkV3YkdCajFKbEhVYjZuY2sxWlFyVC1HTE84Tk9wX3pic3F3cUlFWHlwcTBTRE9icUpMRGVaamo3SjJaUUc5?oc=5
-- https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5
-
-### イランのドローンからNVIDIA製半導体を発見 米軍攻撃に使用と米紙報道
-
-ニューヨーク・タイムズが関係者の話として報道。米情報機関がNVIDIAの小型AI半導体Jetsonを確認し、東南アジアと中国を経由してイランに渡ったとしています。
-
-出典: Techmeme
-- https://www.techmeme.com/261222/p41#a261222p41
-
-### PayPay、iPhoneの推奨OSをiOS 18以上の最新版に引き上げ
-
-これまでの推奨はiOS 16.0以上でした。古いiOSの弱点を狙った端末の乗っ取りが問題になっています。「設定」の「一般」からOSの版の確認と更新ができます。
+第三者が不正な手段で業務システムのアクセス制限を回避して侵入し、サーバー内の情報の一部を持ち出した。管理システムからは、氏名、住所、電話番号、メールアドレス、生年月日、ハッシュ化したパスワードなどが漏れた。注文時のカード情報では、名義、番号の先頭6桁と末尾2桁、有効期限が対象になった。カード番号の全桁とセキュリティコードは同社が保有しておらず、漏えいしていない。分析システムからは、サイトの閲覧履歴や購入履歴、利用端末の情報などが漏れた。内訳は、管理システムのみが約131万人、分析システムのみが約275万人、両方が約136万人。
+解説: ハッシュ化は、パスワードを元に戻しにくい文字列に変えて保存する方法。ただし単純なパスワードは推測される恐れがあるため、同じものを他のサービスでも使っている人は変更しておくと安全だ。購入履歴などを使った偽メールにも注意したい。
 
 出典: ITmedia NEWS
-- https://www.itmedia.co.jp/news/article/2612/22/2000004288/
+- https://www.itmedia.co.jp/news/article/2612/23/2000004320/
 
-### 国税の『e-Tax』、26日午前0〜10時に停止 証明書の不備で更新
+### みずほ銀行アプリ、iOS 18未満への対応を25日以降終了 3メガ銀そろう
 
-セコムトラストシステムズが発行した、サイトが本物だと示す証明書の一部に不備があったためです。日本時間27日午前9時の失効期限の直前に入れ替えます。
+みずほ銀行は、iPhone向けアプリのiOS 18未満への対応を25日以降に終える。古いiOSの弱点を突く不正送金への対策で、三井住友、三菱UFJと合わせ3メガバンクすべてが更新を求める形になった。
+
+古いiOSの弱点を突いてiPhoneを遠隔操作する不正プログラムがあり、金融アプリから不正に出金される危険が指摘されている。みずほ銀行は、OSを更新できない人にはネットバンキング「みずほダイレクト」のブラウザ版を案内している。三菱UFJ銀行は、iOS 18未満の端末で「三菱UFJダイレクト」の振込機能などを23日以降、順次使えなくする。さらに2027年1月中をめどに、銀行アプリ自体も利用できなくする。三井住友銀行は23日から、iOS 18未満のサポートを順次終えている。りそなグループは28日以降、対応するiOSを18.7.7以上に変更する。ゆうちょ銀行も18.7.7以上を推奨している。
+解説: iOSはiPhoneを動かす基本ソフト。バージョンは「設定」→「一般」→「情報」で確認できる。りそなのようにiOS 18でも古い版は使えなくなる銀行があるため、最新版まで更新しておくのが確実だ。
 
 出典: ITmedia NEWS
-- https://www.itmedia.co.jp/news/article/2612/22/2000004294/
+- https://www.itmedia.co.jp/news/article/2612/23/2000004331/
 
-### Uberと中国WeRide、ロンドンで自動運転車の試験開始へ
+### 中国、レアアースの規制強化を検討 米国の半導体規制に報復
 
-配車大手Uberと自動運転開発のWeRideが提携をロンドンに広げ、地図作りと走行試験を始めます。車両は数週間以内に持ち込まれる見込みで、英政府の試験計画の一環です。
+中国が、米国の半導体規制への報復として、レアアース（希土類）の規制強化を検討していると報じられた。EVのモーターや電子部品に欠かせない素材だ。
 
-出典: TechCrunch
-- https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
+出典: Reuters
+- https://news.google.com/rss/articles/CBMigwFBVV95cUxPYW1ncVFmMlBKTGgxal84TkM3U1dDdFJFMlRObkp4QmxmclBlU2pINGJ3bTlFRU4yWDFOd04tUUtHc21lWEJkdTI3dlJoT3JYTFd6ejBSTHc5dVVoVFRwbkFoOTdjYVZWVUpvekNsUWJ1azlsQ2RMcWNqOS1DLU42cmdwUQ?oc=5
+
+### SpaceX、ウクライナのStarlink速度制限を初めて認める ドローン利用で
+
+SpaceXは23日、衛星通信Starlinkのウクライナでの利用に10月から時速80マイル（約130km）の制限をかけたと認めた。契約外のドローン利用が理由という。
+
+出典: Techmeme、The Hill、CNBC
+- https://www.techmeme.com/261223/p27#a261223p27
+- https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEh4ZVhXOEFxQjcxUENFQVJ1VmdhbUFWUjhvLXFmMlg4b2dlNXhuSmE0NWdvQVg1VUZUZFVueFF4WlRIVTVwSWRIR21OY0pEajZCc2MteXJnN0VLZzFPM0E2VnhaUHdvTnpVUlRwdFhFZVYxRHVzNTRoei1IaDVfWloxT09Vdl9xWUY3eE5xN2XSAZYBQVVfeXFMTWtKaWl6bFA1RGtxVXRqejlXZlRIdS1Od2h5WldCX096TmNCZU1BMkhyd2JpZkZkbk50Ri1RMXhQbFFIdEp6VVo3SXZkMDZBRWZsVDZhU1FrdV94Qk5raGtGU1hOWlJSVjBmWF9zRGF5V0paTmpUWktCX0M2VC1tUGlKOFVHZHFMMTFwQzZsQVZhcGpSX3hB?oc=5
+- https://news.google.com/rss/articles/CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw?oc=5
+
+### 自動運転EVバスが路上で3時間半立ち往生 山口・周南の試験運行中止
+
+山口県周南市で、試験運行中の自動運転EVバスが道路上で約3時間半動けなくなった。原因は分かっておらず、試験運行は中止になった。
+
+出典: Yahoo!ニュース
+- https://news.google.com/rss/articles/CBMif0FVX3lxTFBMVTdobF9jTEpRQUJwV1VwcUx0S2ptV2pWUmV3LURUQWxaXzVVb1p4YTV3ckJHSUVOTkRwdFlBcFNCWUlHMHVtMk1pd3llajlibnI5V21xZllQUjFXWkEtd3htTmQxQ0Y2SWRXbVN5NlBoZlNPQ3htbVZod2NJa2c?oc=5
