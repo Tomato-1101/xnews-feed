@@ -5,7 +5,31 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-25 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-25.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-25.md</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] NYダウ432ドル高で続伸、5万539ドル 米中休戦延長で年末高に期待
+[マーケット] 日銀の植田総裁、利上げ判断でAI動向を『重要な点検ポイント』に
+[マーケット] 小林製薬に投資ファンドNSSKがTOB検討 創業家と組み非公開化へ
+[マーケット] ビットコインが4万8000ドル台に上昇 原油安と量子への不安後退で
+[マーケット] NY原油が続落し80.88ドル トランプ氏がイランへの即時攻撃を否定
+[マーケット] スーパーの平和堂、業績予想を下方修正 買い控えや価格競争で
+[マーケット] 日本企業の自社株買い、4〜9月は12兆円で配当を上回る
+[実用AI] ChatGPTとCodex、文章の指示で効果音やBGM入りの音声を作成可能に
+[実用AI] OpenAI、『娘』や仮想結婚式で話題のAIの試験を再開 詳細も公開
+[実用AI] OpenAIのアルトマン氏、最先端AIを監督する米連邦機関の新設を提案
+[実用AI] Google、防御向けAI『Gemini Helium for cyber』を審査済み組織に
+[テック・ロボ] トランプ氏、AI半導体の対中輸出規制法案に『署名する』 中国は対抗警告
+[テック・ロボ] ドスパラで727万人の情報漏えいか 口座情報も、じゃんぱらは78万件
+[テック・ロボ] ZOZO、取引先3324社の情報漏えい 顧客最大594万人分にも恐れ
+[テック・ロボ] 競輪のシステムに不正アクセス、24日の全レース中止 25日も大半順延
+[テック・ロボ] ルネサスとアトム、人型ロボット向け半導体の開発で基本合意
+[テック・ロボ] ドーナッツロボティクス、人型ロボを月25万円で建築向けにリース
+[テック・ロボ] オランダの裁判所、Metaにスマートグラスの国内販売停止を命令</description>
+    </item>
     <item>
       <title>2026-12-24 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-24.md</link>
@@ -301,33 +325,6 @@
 [テック・ロボ] 米商務省、量子コンピューターの機器・ソフトを輸出規制
 [テック・ロボ] 米陸軍、自律走行の物流車両開発でCarnegie Roboticsに約6億ドル
 [監視アカウント] Claude稼働状況ページ、成功リクエスト率表示に刷新</description>
-    </item>
-    <item>
-      <title>2026-12-11 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-11.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-11.md</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:04 +0900</pubDate>
-      <description>[マーケット] NYダウ1586ドル安 AI投資不安と追加利上げ観測で3指数急落
-[マーケット] 日銀、12月会合で1.5%へ利上げへ 27年も引き上げ継続と日経報道
-[マーケット] 米CPI前年比3.7%で予想通り コアも2.9%で一致
-[マーケット] ビットコイン5%安の4.7万ドル台 FRB利上げで5万ドル割れ
-[マーケット] 前田道路、スバル興業にTOB 1株7824円で約31%上乗せ
-[マーケット] TSMCの11月売上高63.5%増 AI半導体の需要が押し上げ
-[マーケット] イスラエル首相交代 アイゼンコット氏がネタニヤフ氏を破る
-[実用AI] Claude Duet正式公開 メールや予定を見て仕事を先回りするAI
-[実用AI] Google AI Ultra、外部コーディングAIでも定額枠で利用可 1/9まで
-[実用AI] Google、文字起こしAI『Gemini Transcribe 1』 最大36%値下げ
-[実用AI] 米タイム誌の今年の人、AnthropicのアモデイCEOに
-[実用AI] 英控訴裁、AIモデル自体は著作権侵害でないと判断 Gettyが敗訴
-[実用AI] Gemini搭載メガネ発売 サムスンやWarby Parkerと共同開発
-[テック・ロボ] 学研の共通IDに不正アクセス 未成年含む最大262万件が漏えい
-[テック・ロボ] 楽天証券、KARTEへの不正アクセスで156万件の情報漏えいの恐れ
-[テック・ロボ] ウマ娘やグラブル、AWSへ移行し21日から順次再開へ
-[テック・ロボ] エヌビディア、AI半導体の使用場所を管理へ 機器の所有権も保持
-[テック・ロボ] Google、量子コンピューター初の商用契約をMITと締結 28年稼働
-[テック・ロボ] 画像AIのBlack Forest Labs、工場ロボのmimicを買収
-[監視アカウント] Claude Managed Agents、自作ツールにも自動承認モード
-[監視アカウント] Anthropic、PRの自動承認判断法とClaude Approvals設定例を公開</description>
     </item>
   </channel>
 </rss>
