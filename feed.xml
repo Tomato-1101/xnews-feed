@@ -5,7 +5,31 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-26 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-26.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-26.md</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] 鹿島、不動テトラにTOB 前日終値の2倍で総額626億円、非公開化へ
+[マーケット] 暗号資産ETF、NISAの成長投資枠から除外へ 税制大綱を閣議決定
+[マーケット] 香港ファンドのオアシス、ニチレイへのTOB検討 経営権取得が目的
+[マーケット] 高市首相、政府の暗号を2031年までに量子対策へ 関連株4社ストップ高
+[マーケット] ビットコインが5万ドル台に上昇 クリスマスに買い
+[マーケット] 米取引所コインベース、不具合を悪用され自社資金が盗難 顧客資産は影響なし
+[マーケット] 中国の主要株、週間で2カ月ぶりの下げ幅へ 米の半導体規制を警戒
+[マーケット] SBI、海外向けに24時間取引できる円建て投信 1月15日から
+[実用AI] Anthropic、ClaudeのAI研究利用を制限 次期Opusで事前学習研究を遮断へ
+[実用AI] ChatGPTのネット検索、メモリをオフにしても会話の流れや位置情報が影響
+[実用AI] Anthropicがナスダック100指数に採用 CoreWeaveは除外
+[実用AI] Anthropic、AIが使うプログラミング言語『Rattle』を公開
+[テック・ロボ] マイナポータル経由の申請に不正アクセス、約30万人の情報漏えいか
+[テック・ロボ] セカンドストリート、カード番号とセキュリティーコードなど5万件超流出
+[テック・ロボ] チューリッヒ生命、最大150万件の情報漏えい ネット手続きは停止中
+[テック・ロボ] 中国の人型ロボット、年5万台超を出荷見通しも2年で約30社が廃業
+[テック・ロボ] グンゼ、半導体向けシートを2.5倍に 守山工場へ40億円投資
+[テック・ロボ] 川崎重工など3社、ロボット用ソフトの流通基盤を開発 28年3月公開へ</description>
+    </item>
     <item>
       <title>2026-12-25 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-25.md</link>
@@ -299,32 +323,6 @@
 [テック・ロボ] 東京ディズニー、委託先への攻撃で会員情報漏えいの恐れ
 [テック・ロボ] Hugging Face、小型ロボMicroduck出荷開始 週1000台生産
 [テック・ロボ] 都と中野区の子育てギフト、委託先へのサイバー攻撃で被害</description>
-    </item>
-    <item>
-      <title>2026-12-12 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-12.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-12.md</guid>
-      <pubDate>Sat, 12 Dec 2026 08:00:05 +0900</pubDate>
-      <description>[マーケット] 日経平均が急反落、一時2000円超安 AI・半導体株に売り
-[マーケット] JTと米たばこ大手、英インペリアルに5兆円超の買収提案
-[マーケット] NYダウ154ドル安で3日続落 ナスダックは1%高と反発
-[マーケット] カカクコム、EQT系TOBに応募推奨 LINEヤフー案は打ち切り
-[マーケット] 防衛費は5年66.3兆円と首相表明 財源に法人税増税を検討
-[マーケット] 原油が一時85ドル割れ 中東の供給堅調で8月以来の安値
-[マーケット] SBI、XRP関連企業への出資で含み損178億円 約57%目減り
-[マーケット] 日銀支店調査、27年度も今年度並みの賃上げ続ける声多く
-[実用AI] OpenAI、新旗艦GPT-6.3 Astra公開 有料プランの利用枠3倍
-[実用AI] Anthropic、内部モデルが警戒水準超え 次期主力の事前学習を1月へ延期
-[実用AI] Midjourney、新画像モデルV9に全員移行 長文や文字も描画
-[実用AI] 日立とSakana AIが提携 国産AIでサイバー防御を高度化
-[実用AI] Claude Duet、週500ドル分の専用クレジット無料 1/9まで（X情報）
-[実用AI] MetaのAI『Muse』、PhotoshopなどAdobe機能を呼び出し可能に
-[テック・ロボ] 楽天証券、漏えい271万件に2000円 本番データの管理不備認める
-[テック・ロボ] 全銀協に不正アクセス 最大12.4万人の個人情報漏えいの恐れ
-[テック・ロボ] 中国Unitree、ロボの技能開発基盤を全面オープンソース化
-[テック・ロボ] 米商務省、量子コンピューターの機器・ソフトを輸出規制
-[テック・ロボ] 米陸軍、自律走行の物流車両開発でCarnegie Roboticsに約6億ドル
-[監視アカウント] Claude稼働状況ページ、成功リクエスト率表示に刷新</description>
     </item>
   </channel>
 </rss>
