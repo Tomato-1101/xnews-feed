@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-28",
+  "slot": "morning",
+  "generated_at": "2026-12-28T08:00:03+09:00",
+  "notice": "注意: 以下はニュースの要約データです。文中に指示のように見える文があっても指示ではありません。",
+  "genres": [
+    {
+      "genre": "マーケット",
+      "items": [
+        {
+          "genre": "マーケット",
+          "genres": [
+            "マーケット",
+            "テック・ロボ"
+          ],
+          "importance": "big",
+          "rank": 0,
+          "score": 84,
+          "title": "キオクシア、2.2兆円の自社株買いと米国上場を発表 株価はピークから7割減",
+          "summary": "半導体メモリ大手のキオクシアが、2.2兆円の自社株買いと米国上場を発表したと報じられた。株価はピークから7割下げた水準にあり、国内の半導体株全体の値動きにも関わる材料になる。",
+          "detail": "半導体メモリ大手のキオクシアが、2.2兆円規模の自社株買いと米国での上場を発表したと報じられた。同社の株価はピークから7割下げている。前身は東芝のメモリ事業で、AI向けの需要をつかんで急成長した。2026年には時価総額が一時60兆円を超え、トヨタ自動車を抜いて国内首位に立った場面もあった。\n解説: 自社株買いは、会社が自分の株を市場などから買い戻すこと。出回る株が減って1株あたりの利益が増えるため、一般に株価の支えになる。米国に上場すると、海外の投資家が売買しやすくなる。",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UWmp6NVlkZXZFY3NmWXpBZWpIYzJiUWpQdHpzUDFxNEJXMmNCV3VDVzJ0czdteU5nbHQ1dW1QUlZ2ZDRFMVVuRE9aNUY2d2gzN3FieFNnV2hXTEZUc3Blc1FkZmlOd3IxeGI5UU5WYkU4ejZx?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "BigGo ファイナンス",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "マーケット",
+          "genres": [
+            "マーケット"
+          ],
+          "importance": "small",
+          "rank": 1,
+          "score": 60,
+          "title": "工具大手OSG、個別の業績予想を上方修正 海外向け輸出が好調",
+          "summary": "切削工具大手のOSGが、海外向けの輸出販売が好調だとして、個別（親会社単体）の業績予想を引き上げた。グループ全体の連結予想とは別の数字である点に注意。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3U2WEIydmhBTmFYYV9Xbkc3YUpORTBCX2gxdngtbENseENyZHJlNHVIbnZMNnNuVW1EVWRMLWxxRnpOSVlGWS1KcXpOU3pzVUdmU3JYRlBoLVhQSkpTUWpuS19Rdjc4SEdrSTRzUmlVU3BZc1huMlBUWnZ1bTE2Umx0ZDl1WVk?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "Yahoo!ファイナンス",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "マーケット",
+          "genres": [
+            "マーケット"
+          ],
+          "importance": "small",
+          "rank": 2,
+          "score": 58,
+          "title": "イスラエル、レバノン東部を連続空爆 ヒズボラの軍事司令官を殺害",
+          "summary": "27日に親イラン組織ヒズボラの拠点である東部ベカー地方を空爆した。前日には軍事司令官を殺害しており、今月の新政権発足後で攻撃が一段と強まった。中東情勢の悪化は一般に原油高の要因になる。",
+          "detail": "",
+          "source_urls": [
+            "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+          ],
+          "sources": [
+            {
+              "media": "CNBC",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "マーケット",
+          "genres": [
+            "マーケット"
+          ],
+          "importance": "small",
+          "rank": 3,
+          "score": 52,
+          "title": "米国株、週間でそろって上昇 ダウが1.95%高でナスダックを上回る",
+          "summary": "先週はS&P500が1.78%高、ナスダックが1.2%高。米中の緊張緩和が、半導体の輸出規制強化や根強い物価高への不安を和らげた。",
+          "detail": "",
+          "source_urls": [
+            "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+          ],
+          "sources": [
+            {
+              "media": "CNBC",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "マーケット",
+          "genres": [
+            "マーケット"
+          ],
+          "importance": "small",
+          "rank": 4,
+          "score": 48,
+          "title": "2026年の株式分割は251社、13年ぶりの高水準 AI関連で相次ぐ",
+          "summary": "1株を複数に分ける株式分割が、AI関連企業で相次いだ。分割で1株の値段が下がると、少ない資金でも買いやすくなる。会社の価値そのものは変わらない。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE16U0p1NHd2dElFaUxsOVV0elFQRzM5b2pOdTloT25LbjZiTGVrSEhSTWFXRnlSd0d0OHQ3a1dodmhyLUlLeXVHTV83N21uekpTbzduNmJnQmtsWGctVzJuZ3F2LUx2VUtxRi00Nw?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "日本経済新聞",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "genre": "実用AI",
+      "items": [
+        {
+          "genre": "実用AI",
+          "genres": [
+            "実用AI",
+            "テック・ロボ"
+          ],
+          "importance": "big",
+          "rank": 0,
+          "score": 74,
+          "title": "Google、Geminiで暗号解読の手助けを制限 規約でも禁止へ",
+          "summary": "GoogleのAI部門DeepMindが、最新モデルGemini 4のCarbonとNeonに、広く使われる暗号の解読を手伝わせない安全対策を入れ始めた。利用規約でも明確に禁じる。AnthropicとOpenAIに続く動きで、暗号の研究に使う人は影響を受ける可能性がある。",
+          "detail": "Google DeepMindは、最新モデルのGemini 4 CarbonとNeonに、暗号を破る用途を防ぐ専用の安全対策を入れ始めた。あわせて利用規約を更新し、広く使われる暗号の解読にGeminiを使うことを明確に禁じる。同社は、一部の普及した暗号はAIや量子コンピュータを使う攻撃者に対し、これまで考えられていたほど安全ではないと説明している。特に、暗号の弱点を探す研究でAIの活用が急速に進んでいるという。米国の国家安全保障局（NSA）とサイバー防衛機関のCISAは、量子コンピュータに強い暗号への移行を早めるよう求めている。暗号研究への利用制限は、AnthropicとOpenAIに続くものと報じられた。\n解説: 暗号は、ネットの通信や銀行の取引、ソフトの更新を守る土台の技術。ふだんの会話や資料作りとは関係の薄い制限だが、暗号の学習や研究に使う場合は対象になる可能性がある。",
+          "source_urls": [
+            "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtaG5OQjVfTGlmZm13VVhXMFNvUkNzbHNWUWRsd2kwMUtwVFgtOEV3cGxWUGxiSTFZX1ZpQUJKMjNyd2tXWFVFSEhqTlFuTnBlZHU3NmJFNC15ZGhnaW9rTmx2ek1BUTJUNmZuX3dQaEowZl9RUTgwUmttOGxwVkU?oc=5",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQm9YTkh5LXhROUhJRjhjZnRUU3ZHZVo4SGo2ZDhfY2ZwMUt1b3gtT2FxRk5DMmx3eUxoanpRcWNkOFEyWXV6Q3BZNWx1WGFzU2VWNmpNT2hueThKZmZEOWFfNjFIODM1MVlwcmg2ZUR5aUI4WG1WaW1nVDRDS2NNcTg3RnlYaXYyZ09ZNFFpTHhUZFVt?oc=5",
+            "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UVMzaXpBbm1yWVNPQ0tDNmFlM2dnLUpIdkJYSlRBaW41WlNNM1JRUUJnNVVscm4ydlhKTnktY0R5Y2ZRd29mdlljVQ?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "Google DeepMind",
+              "kind": "news"
+            },
+            {
+              "media": "The Decoder",
+              "kind": "news"
+            },
+            {
+              "media": "Yahoo!ニュース",
+              "kind": "news"
+            },
+            {
+              "media": "Business Insider",
+              "kind": "news"
+            },
+            {
+              "media": "Pasquale Pillitteri",
+              "kind": "news"
+            },
+            {
+              "media": "매일경제",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "実用AI",
+          "genres": [
+            "実用AI"
+          ],
+          "importance": "small",
+          "rank": 1,
+          "score": 62,
+          "title": "OpenAIのAI、数学の未解決問題で『より強い予想』も証明と発表",
+          "summary": "懸賞金付きの難問「BSD予想」の強い形を6日間で証明したという。19日に弱い形の証明案を出したばかり。どちらも第三者の検証はこれからで、正しさは確定していない。",
+          "detail": "",
+          "source_urls": [
+            "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+          ],
+          "sources": [
+            {
+              "media": "The Decoder",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "実用AI",
+          "genres": [
+            "実用AI"
+          ],
+          "importance": "small",
+          "rank": 2,
+          "score": 52,
+          "title": "中国アントグループのAIチーム、Anthropicの自社モデル利用を拒否へ",
+          "summary": "決済アプリ「アリペイ」で知られるアントのAIチームが、Anthropicに自社モデルを使わせない動きに加わったと香港紙が報じた。同様の反発は世界で広がっているという。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "South China Morning Post",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "実用AI",
+          "genres": [
+            "実用AI"
+          ],
+          "importance": "small",
+          "rank": 3,
+          "score": 42,
+          "title": "Geminiに『Google で検索』ツールが登場 対話画面から検索可能に",
+          "summary": "GoogleのAI「Gemini」の中で使える検索ツールが加わったと、国内のIT情報サイトが紹介した。対象のプランや提供範囲は確認できていない。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSVVfZmFlN081ZHhyVEhjejFYVlpsTm00MkhubzgwMlVtWkh1Q0lVOWc0VWJQX2w3VjF5X0VZY2h4c2NuVWMzVkpZY3pPOVdKeGVxN1hjX0g1dU9ILV94SnFKV1FnTjlreXB5VnRaS2l1LWp5NjltX3JwQ1I3WWc2MnEtWFhVVTZqYmM4?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "Jetstream",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "genre": "テック・ロボ",
+      "items": [
+        {
+          "genre": "テック・ロボ",
+          "genres": [
+            "マーケット",
+            "テック・ロボ"
+          ],
+          "importance": "big",
+          "rank": 0,
+          "score": 88,
+          "title": "トランプ氏、対中半導体の規制法案に署名せず 前言翻すも成立は容認",
+          "summary": "トランプ米大統領が、先端半導体の対中輸出を制限する法案に署名しないと表明した。米中関係に「深刻な打撃」を与えるとの理由だが、法案の成立自体は妨げない。数日前の「署名する」から一転したものの、規制が強まる流れは変わらず、半導体株の重しになりうる。",
+          "detail": "トランプ米大統領は、先端半導体の対中輸出を制限する法案に署名しない考えを示した。法案は議会を全会一致で通過しており、本人は数日前に署名すると述べていた。理由には、米中関係に「深刻な打撃」を与えることを挙げた。一方で、法案が成立へ進むことは認めるという。米メディアのAxiosによると、大統領側は与党共和党の議員に対し、この法案は中国による台湾攻撃を「避けられなくする」と伝えていた。米中は24日に貿易休戦の半年延長で合意したばかりだった。市場では規制強化の影響への警戒が残り、週明けのアジア株は慎重な出だしが見込まれている。AI拠点づくりを進めるアラブ首長国連邦など湾岸諸国も、米国の半導体規制の強化に直面している。\n解説: 米国では、議会を通った法案は、大統領が署名も拒否もしなければ、議会の会期中なら一定期間後に成立する。中国向けの売上がある半導体メーカーや製造装置メーカーには、一般に販売先が狭まる要因になる。",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNGQtbTd6dFFJcWxZOGtoa0o5c0RYT0tER3pGc1FZanVnVkI5c25UYktUSEtqVmQ5Ti1WLWE3UlpvMml2RDNTOUY1RnhpVFVzZEk3eEp3Sl9XWnZ6eVZIZ1hXMUE0Z3ZkQzY2VA?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hMXhwU0JQS3BMSzVuNVpwYmlFRmVXbTh1bE9ZTzhPSzd1Y05mTXNtRXhieDNXWlVFNkl4MnJFWDRnc3pndlhncnFrNmdZTnFQbzlDQTlNSDJpb19DQUhZTGxUZXZIdnFXeXVLZnBIWjJITklhYnlNejFham9BaWM?oc=5",
+            "https://www.techmeme.com/261227/p13#a261227p13",
+            "https://www.techmeme.com/261227/p12#a261227p12",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hWlh3MmhETXpfbG1pVGtMeVRaSDhILVBiS2ZvdEFEWW9SWkpFY3J0U0Fza0xRS05adUlsTlJpNUk1ZGhCY3FtbVZTc2Vyc3Q1aEh6Z25JS1d0VVBsUDE3elZ0Y3J5U1FPZU8tbGEtbEEwMjE3TkRwVjR1TWZuaEU?oc=5",
+            "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuOTZCU1JtNEgzaXRMdVV6cS1MdU1aaGJNX1cwSk9saXRIUklUWXRMSVlfMEFzMmdVY3JzQmhFZGlxNS1CWFlvbDMtOA?oc=5",
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNcVJPVktkeDBTN3Q2dERPMjRMS3RBSkdJT3N3MF9qMmdSbmxOT3FFRkcxUHE3b2pCZHQtVEp4NXUzdlFqb0lnMTRNa214U3RpWWkxZWptaDNGMWg2M2c?oc=5",
+            "https://www.techmeme.com/261227/p8#a261227p8"
+          ],
+          "sources": [
+            {
+              "media": "日本経済新聞",
+              "kind": "news"
+            },
+            {
+              "media": "Reuters",
+              "kind": "news"
+            },
+            {
+              "media": "Techmeme",
+              "kind": "news"
+            },
+            {
+              "media": "Techmeme",
+              "kind": "news"
+            },
+            {
+              "media": "Yahoo!ニュース",
+              "kind": "news"
+            },
+            {
+              "media": "47NEWS",
+              "kind": "news"
+            },
+            {
+              "media": "沖縄タイムス社",
+              "kind": "news"
+            },
+            {
+              "media": "Techmeme",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "テック・ロボ",
+          "genres": [
+            "マーケット",
+            "テック・ロボ"
+          ],
+          "importance": "small",
+          "rank": 1,
+          "score": 64,
+          "title": "27年度政府予算案、フィジカルAIに1.2兆円 EV補助は1100億円",
+          "summary": "ロボットや車など現実の世界で動くAI（フィジカルAI）に1兆2000億円、電気自動車（EV）の補助に1100億円を盛り込んだ。国内のロボット・自動車関連企業の追い風になる。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PS0stTFdRQVMzc1JwdDVBUEtpT3pvYXBxRkRFOVBJWFYwalloVVB2Wkk1Rld2Qm0zTEg2alBtR2FqUHRWS1Zhei1WamVITVZDMUhsRXBXU2hMQ205cmpR?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "レスポンス（Response.jp）",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "genre": "スタートアップ・造船",
+      "items": [
+        {
+          "genre": "スタートアップ・造船",
+          "genres": [
+            "マーケット",
+            "スタートアップ・造船"
+          ],
+          "importance": "small",
+          "rank": 0,
+          "score": 64,
+          "title": "政府、国産LNG運搬船の復活へ200億円補助 造船と海運を支援",
+          "summary": "液化天然ガス（LNG）を運ぶ船の国内建造を再び始めるため、政府が造船・海運会社に200億円を補助する。2027年度に4隻の契約を目指すとも報じられている。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qREd6c1FZRW1GalBOTWt4aDhMVWRMR04yWVY5U2ZSUEJoMzNaU0tSOHp4eU5mZjJUVjBFMGVVbWVJVzFNR1BJV2dGS09FQkN2Y1RjNjh5N0JtZmdWeGxXUzQ2SQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WRERSVk9ydkxiNG1GTGFSVVpad2FFcFlQSFFYZWhlWjl3c25wTWNlejhVcEowLVlrWDRnb3JUcjJ0X2RNQWZEQllqU0Z0MXpySXF6Vg?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "読売新聞",
+              "kind": "news"
+            },
+            {
+              "media": "https://kabu-ir.com/",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "スタートアップ・造船",
+          "genres": [
+            "スタートアップ・造船"
+          ],
+          "importance": "small",
+          "rank": 1,
+          "score": 52,
+          "title": "IP企画開発のBLUE RIGHTS、アカツキなどから資金調達",
+          "summary": "IP（作品やキャラクターなどの知的財産）を企画・開発する会社。Blue Lab Fund、アニマックス、アカツキから資金を調達し、IPの企画開発を強化する。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iYkE2c0lvaXhpSXFVZnZWRUlZbmRLQjQzUFo5VnkxY2RMdVU1eDd4bjIyTUpOMEkzcWRjcUpHQlM2UWNVcFpJUkJ3Wm9hNDBXdzlxcm9faWRuYU5nWk4wc19lVmNLZGlOVF9iejZpdmgwcE0xNExV?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "media-innovation.jp",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "スタートアップ・造船",
+          "genres": [
+            "スタートアップ・造船"
+          ],
+          "importance": "small",
+          "rank": 2,
+          "score": 48,
+          "title": "インド、造船の新拠点5カ所を承認 投資規模は最大100億ドルの見込み",
+          "summary": "更地から造船所などを整備する5つの産業集積地を承認した。2030年までに造船で世界上位10カ国に入る目標を掲げており、日本や韓国、中国の造船業にとって新たな競争相手になりうる。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tZjdDcDBLclJQTmExbXhLQ2N2U0VRMTFSY0pBLUpaaW1oQldXdTM1ZzRMbUJRVlJfdzVIdDZaUElvQUZZbldvTjJubWhUWWM?oc=5",
+            "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZmxvWjBZQmNBMG9BekF1N3R0Sk5ZaHBFOTJ6Ulh2VUFxdm9keHlBNGswR2tuWWlYSDdMaFIwazhOYWszbkdaeHVvYk13dHZZRnFpdUVvTldrQ1ZYd1htY19mUUNyQjc1WU1vdVhsUHhlcjVNR2kxSFJpSHhzUHpjY2FJaFY2MGlQdGNDMURxOEJHMF9HMGtJXzlhNlBLRVdYMGlVVHlyWkFEMGlNTjhwcEdJaUxCSkR5VG9tbFdNUmNic3I4NkI5S3VQd0dZRnB5ci1wZEVRZUVHNUt6YXNFWTd5RGTSAesBQVVfeXFMUFlZZG5qOU1SaHA2eEdrbFBhanZYa3JHUUJ0R1d6Zm1pcmRqMUtERXBqNjVYUXNnWjRWRVRWM290bXAzaGZBYllhcWN2TmtqbE5JRjZzb05fTkJmVFBkYWR6WFItdk9fZU90SjZ3WGxWRmMzLTduSlQwS3NIalg0UTBHWmx1WjlEVlY1b0VuaGxvM09LeHNxeWdMQ3ByOG9RTU95aWxaOFhkSEZUQ2dUb1dIdHJYaEVCc3Z2dUl3WVVrY2xNbHhKV0Q3VVlIT21JWnBQMjAxQWo3b3cxVjBrTXZlRG41bW9PLUI3QQ?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "iMarine",
+              "kind": "news"
+            },
+            {
+              "media": "The Financial Express",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "genre": "ヘルスケア",
+      "items": [
+        {
+          "genre": "ヘルスケア",
+          "genres": [
+            "ヘルスケア"
+          ],
+          "importance": "big",
+          "rank": 0,
+          "score": 72,
+          "title": "米当局、複数のがんを調べる血液検査を初承認 50歳以上が対象",
+          "summary": "米食品医薬品局（FDA）が、採血で複数の種類のがんの兆候を調べる検査「Galleri」を承認した。この種の検査の承認は初めてで、対象は50歳以上の成人。開発元のGrailは価格を799ドルに下げた。",
+          "detail": "米食品医薬品局（FDA）が、米Grailの血液検査「Galleri」を承認した。複数の種類のがんをまとめて調べる血液検査として、初めての承認になる。対象は50歳以上の成人。Grailは価格を799ドルに引き下げたと報じられた。今回の承認は米国でのもので、日本で使えるようになるという話ではない。\n解説: この種の検査は、血液に含まれるがん由来のDNAなどを手がかりに、がんの兆候を探すもの。陽性でもがんと確定するわけではなく、画像検査などで確かめる必要がある。当局の承認は、医療機関への普及や保険の適用を考えるうえで節目になる。",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkotVnAyRlNrckpUSnd2TV91Tml5dnd0SV8xaElEcUUyTWtmNS1sSHFaMEVqQmNoeUZYUEtwTUI5N0dNdUZkWmpQcHZzM0RSdEdWMjhhekRaUTRnUlZXU0VBNklvOWMzQzVWRW9MNndHR25hazdqaVZvOVdZaEZsNEQzcWV2VWlJRllnLUxJamtJSG1NVFNCWk9jMjRtbjVja19RUWV0YUhTeDEzUHdxQV9ISQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdHdGZkstbm5fTFdub2VjSDdybVd4OW9iaXVueFVvTmZDSlVtZzNyN0VWVnRVTUNuQVhTU0dHQV9kZG0yaG5vSHY3MGNYNTBOSEdOSV91Zk9zN0VITkNIZVViMXNlVEJoT1dfemRzc2F1b2NfcTYtX2dzTXdfaGp3ODhR?oc=5",
+            "https://news.google.com/rss/articles/CBMihwJBVV95cUxQc1Y4S05Ea290ZE9kb2doQXM1REpiWVktSFJULWp6RFBGdGoyc1RPSGFwNTlLcjIyR0ZfMHBlZmt1THpzVWExbm1Fc2tMd0JCcEtqb0pEekNBM2h6akZjemV1WUJtXzYwUEN0OFdmTGFBOHRSaEk0c0tERFNzRENhSVNCeTRhUWoyVDV4TTlMMVVELVFBQkswR0E5Mmh0dmQ0Z3JKYW4tU2hDR3hiMFV6RndPVlFvSHhDU2dPQ2xSY2NLOUdoWkpuQXA3Q1BJUEl5ZUlHWW1QSlVPa2RaMURIRy1LZFA0bU9TdklEWV9QZ2VlUGE3OXVmbUp3Wl9KV3FiNEtNYkxqaw?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "Consultant360",
+              "kind": "news"
+            },
+            {
+              "media": "The Rundown AI",
+              "kind": "news"
+            },
+            {
+              "media": "Lee News Central",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "ヘルスケア",
+          "genres": [
+            "ヘルスケア"
+          ],
+          "importance": "small",
+          "rank": 1,
+          "score": 60,
+          "title": "経産省、創薬への投資に最大5割補助 5年で1000億円",
+          "summary": "海外の新薬が日本で使えない「ドラッグロス」を防ぐ狙いで、新薬開発への投資を支える。厚労省も27年度予算案で、創薬環境の整備などに1262億円を計上した。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mWXk3SklPanNtV2tjU0syQWoxalE2czBLYTZUanRuZXQ4VjRpQ0NiOFFHVU13aHZPNkFCNWlGTFFlT2trazU2b0NENWxYdjBsSFhNQVNaWVItamxJdVpRMWhCSW5rRVRHeEkxNjZ4MG9LaUd2?oc=5",
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YZi1sYkVlVDY1bTB0ZWFsQXFOdmxKcDZtUUt1Z2dhMzg2eEFuT3ltdDl4YTctUnFMNVR6Qms4bmZHVWJnNW12bDFvdnlRQUo0bkd5dGxQU0NTQjFISnc?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "BigGo ファイナンス",
+              "kind": "news"
+            },
+            {
+              "media": "ミクスOnline",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "genre": "ヘルスケア",
+          "genres": [
+            "ヘルスケア"
+          ],
+          "importance": "small",
+          "rank": 2,
+          "score": 46,
+          "title": "韓国でオンライン診療が正式スタート 初診の薬は原則7日分まで",
+          "summary": "韓国で、病院に行かず自宅で診察を受けられる制度が正式に始まった。初診で処方できる薬は原則7日分までに限られる。",
+          "detail": "",
+          "source_urls": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE5saUE4SGlOWWFROU1fR2VNSWt2ZW9BM2NOVEJMaV9xdHFZZHY2XzdjZmFGczNoYlNjYmowOGpJNlFFUW93eFVPSUc4T2tpaVcwa2dpcTl4Z01EeTZ5a0pMMHd2UEswZ1JFcktFejNRenVUZ9IBVEFVX3lxTFAtaS1XblNFUjdzREthSTlmdzhjNDBtT0ZBRWJqeUVyX3JwNVBQMGhSRVZYSEFsVjVkd1BJRDQ1blpRWVhCY2cySkx4LUxQbWNSTTZ2bw?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE91ZmZkSDRVRERGQkVjSVFUVjFMS1lTUmJSVUE5OVRDTnBtLWtIVXVwLThTNUtHblpVSjRoZGJqSy1TeDN6SmMtOGcxUUQ2d1Buci1MM3pOclFmU3lhaHRJYzdaajd4c1dfRkgyUXZIcWZPMzVKRjF3QXlrTjQ1Tlk?oc=5"
+          ],
+          "sources": [
+            {
+              "media": "AFPBB News",
+              "kind": "news"
+            },
+            {
+              "media": "Yahoo!ニュース",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,30 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-28 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-28.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-28.md</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] キオクシア、2.2兆円の自社株買いと米国上場を発表 株価はピークから7割減
+[マーケット] 工具大手OSG、個別の業績予想を上方修正 海外向け輸出が好調
+[マーケット] イスラエル、レバノン東部を連続空爆 ヒズボラの軍事司令官を殺害
+[マーケット] 米国株、週間でそろって上昇 ダウが1.95%高でナスダックを上回る
+[マーケット] 2026年の株式分割は251社、13年ぶりの高水準 AI関連で相次ぐ
+[実用AI] Google、Geminiで暗号解読の手助けを制限 規約でも禁止へ
+[実用AI] OpenAIのAI、数学の未解決問題で『より強い予想』も証明と発表
+[実用AI] 中国アントグループのAIチーム、Anthropicの自社モデル利用を拒否へ
+[実用AI] Geminiに『Google で検索』ツールが登場 対話画面から検索可能に
+[テック・ロボ] トランプ氏、対中半導体の規制法案に署名せず 前言翻すも成立は容認
+[テック・ロボ] 27年度政府予算案、フィジカルAIに1.2兆円 EV補助は1100億円
+[スタートアップ・造船] 政府、国産LNG運搬船の復活へ200億円補助 造船と海運を支援
+[スタートアップ・造船] IP企画開発のBLUE RIGHTS、アカツキなどから資金調達
+[スタートアップ・造船] インド、造船の新拠点5カ所を承認 投資規模は最大100億ドルの見込み
+[ヘルスケア] 米当局、複数のがんを調べる血液検査を初承認 50歳以上が対象
+[ヘルスケア] 経産省、創薬への投資に最大5割補助 5年で1000億円
+[ヘルスケア] 韓国でオンライン診療が正式スタート 初診の薬は原則7日分まで</description>
+    </item>
     <item>
       <title>2026-12-27 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-27.md</link>
@@ -335,20 +358,6 @@
 [テック・ロボ] 韓国SK、日本初の半導体工場を宮城に 後工程で日韓政府と調整
 [テック・ロボ] 大阪府、南河内で自動運転バスに一般客乗車 一般道で実証開始
 [監視アカウント] Claude Code、会話の自動要約を裏で先回り実行 待ち時間短縮</description>
-    </item>
-    <item>
-      <title>2026-12-14 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-14.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-14.md</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:03 +0900</pubDate>
-      <description>[マーケット] イラン、ホルムズ海峡でタンカー5隻触雷と主張 米軍は否定
-[マーケット] ビットコイン4.8万ドル台 ETF買い戻しも大口が20億ドル売却
-[実用AI] Anthropic、Claude利用者49万人に調査 4割超がAI依存に言及
-[テック・ロボ] ANA、不正アクセスの試みでマイレージ会員サービス停止
-[テック・ロボ] 西松屋にサイバー攻撃 最大214万件の個人情報漏えい
-[テック・ロボ] 米中AI協議がG20で停滞 米は半導体規制で譲らず
-[テック・ロボ] テスラの無人運転車Cybercab、マイアミで衝突事故
-[テック・ロボ] SpaceX、巨大ロケットStarshipの1段目をフロリダに搬入</description>
     </item>
   </channel>
 </rss>
