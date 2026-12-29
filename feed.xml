@@ -5,7 +5,40 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-30 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-30.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-30.md</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:03 +0900</pubDate>
+      <description>[マーケット] 米国株が続落、ダウ25ドル安 長期金利5%超とAI株売りが重荷
+[マーケット] ビットコインETF、初の年間純流出へ 13万BTC超が流出
+[マーケット] 鹿島、不動テトラにTOB 「テトラポッド」の会社を子会社化へ
+[マーケット] ワタミへのTOBが成立、上場廃止へ 会長の資産管理会社が買い付け
+[マーケット] NY原油が4日続落、78ドル台 中東からの輸出継続で安心感
+[マーケット] 日経平均、29日午前は反発 半導体株などが上昇
+[マーケット] 米裁判所、個別株の無期限先物を一時差し止め コインベースなど対象
+[マーケット] モデルナ、ワクチン特許訴訟で逆転勝訴 13億ドルの追加支払い回避
+[実用AI] Google、Gemini 4の2モデルのコード盗難 利用者データ流出の形跡なし
+[実用AI] Claudeパソコン版で無断収集の端末情報、Anthropicが削除へ 対象は10%未満
+[実用AI] OpenAI、利用者増より売上を優先 27年前半の上場目標 FT報道
+[実用AI] 中堅・中小のAIエージェント、27%が「利用者が一部に偏る」と回答
+[テック・ロボ] 出版大手の小学館、約228万人分の情報が漏えいした可能性
+[テック・ロボ] SpaceX、月の通信網「Lunarlink」を申請 衛星605基の計画、株価は上昇
+[テック・ロボ] 中国Moore Threads、メモリー96GBの個人向けGPU「S180」発表
+[テック・ロボ] 環境省、フィジカルAIのごみ選別を後押し 官民組織で導入促進
+[スタートアップ・造船] 中国のロボットAI企業Robbyant、シリーズAで8.4億ドル調達
+[スタートアップ・造船] 実験自動化の中国QuikTech、シリーズAで約24億円調達
+[スタートアップ・造船] SpaceX出資のVC、Future Venturesが2.75億ドルの新ファンド
+[スタートアップ・造船] 内海造船、シンガポールの海運会社からコンテナ船2隻を受注
+[スタートアップ・造船] 水中無人機の英Ray Systems、25万ポンドを調達 海の防衛向け
+[ヘルスケア] 米FDA、高血圧の新薬ロルンドロスタットを承認 効果不十分な人の追加薬
+[ヘルスケア] 急性呼吸器感染症の報告、全国で平均を大きく上回る 第51週
+[オープンモデル] MiniCPM-o 5.5: 見聞きしながら話し、道具も使う対話モデル
+[オープンモデル] MAGI-2: Sand.aiの音声付き動画をつくる巨大モデル、家庭用の縮小版も
+[オープンモデル] LLaDA3.0-Live: 中国Antの、聞きながら話せる音声対話モデル
+[今日のTips] Claudeの記憶と過去チャット検索：前の話を引き継ぐ</description>
+    </item>
     <item>
       <title>2026-12-29 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-29.md</link>
@@ -344,35 +377,6 @@
 [テック・ロボ] ABB、産業ロボをPythonやROS 2で制御できる開発基盤を公開
 [監視アカウント] Claude Platform、監視ツール連携のOpenTelemetryを正式提供
 [監視アカウント] Anthropic、Rust向けSDKを公開ベータで提供開始</description>
-    </item>
-    <item>
-      <title>2026-12-16 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-16.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-16.md</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:03 +0900</pubDate>
-      <description>[マーケット] NYダウ786ドル安、年初来マイナスに転落 NVIDIA年初来安値
-[マーケット] TISI、インテリジェントウェイブにTOB 1株3623円・総額465億円
-[マーケット] 円が4カ月ぶり162円台に下落 米利上げ継続観測でドル買い
-[マーケット] 米PPIコア前月比0.4%上昇、予想上回る インフレ圧力
-[マーケット] 日銀、37年ぶり年3回利上げへ 植田総裁下で7回目
-[マーケット] ビットコイン4.5万ドル割れ 米利上げ観測とドル高で売り
-[マーケット] 英中銀、ポンド建てステーブルコイン規則を確定 発行上限400億ポンド
-[マーケット] 米SEC、株価指数ETFのトークン化を容認 ウィズダムツリーに
-[実用AI] Gemini、Mac操作代行を無料開放 日本の無料ユーザーも対象
-[実用AI] Google、外部AIのGmail連携を27年2月から制限へ（X情報）
-[実用AI] Claude Science単体アプリの提供終了へ Claude本体へ統合
-[実用AI] Gemini agent、日本でもGemini Liveで順次提供開始
-[実用AI] NEC、AI社員が237体に 「全員AIの部署」の仕組みを外販へ
-[実用AI] OpenAI、国家サイバー統括室と協力覚書 地域金融・医療を支援
-[実用AI] Anthropic、社内AIエージェントの稼働時間が約1年で500倍に
-[テック・ロボ] ルネサス、シャープ亀山第2工場を850億円で取得 パワー半導体量産へ
-[テック・ロボ] iOSの未修正脆弱性を研究者が公開 アプリ隔離を突破可能
-[テック・ロボ] トレンドマイクロ、販売パートナー向けサイトでパスワード流出
-[テック・ロボ] Boston Dynamics、四足ロボSpotで宅配 Vehoと提携
-[テック・ロボ] 自動運転支援openpilotが1.0に 居眠り検知を常時オン
-[監視アカウント] Claude Code、音声で会話しながら開発指示が可能に ベータ提供
-[監視アカウント] Claude Code、過去の修正履歴でAIレビュー精度を測る新機能
-[監視アカウント] Claudeデスクトップ版、画面のメールやAPIキーを隠す配信モード</description>
     </item>
   </channel>
 </rss>
