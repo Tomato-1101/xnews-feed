@@ -5,7 +5,46 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:00:03 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-31 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-31.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-31.md</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:04 +0900</pubDate>
+      <description>[マーケット] FRB全員が12月の利上げを支持、追加利上げもほぼ全員が必要視
+[マーケット] 米国株が3日続落、AI相場への疑念でNVIDIAやMetaが安い
+[マーケット] 日経平均、2026年は20%超の上昇で終了 円と国債は下落
+[マーケット] NY原油が5日続落、76ドル台 米国の在庫が予想外に増加
+[マーケット] ビットコイン、初の2年連続下落へ 22日時点で年間49%安
+[マーケット] Snap、子どもの利用巡り米38州などと和解 最大5億ドル、株は5.7%高
+[マーケット] 住宅ローン10年固定、3行が1月の金利下げ りそなは変動型を上げ
+[マーケット] エスイー、今期の最終利益予想を3.4倍に上方修正
+[実用AI] SpaceX、Claudeの回答でGrokを学習と米報道 マスク氏は反論、株価3%安
+[実用AI] Geminiのコード盗難、FBIが捜査 Anthropicも侵入の試みを阻止
+[実用AI] Claude Opus 5.6、「データ保存なし」契約の企業でも30日保存
+[実用AI] Qwen-Image-3.5: アリババの画像生成AI、数百回の編集でも細部を維持
+[実用AI] 韓国、AIエージェントからの電話を切ってよいと公務員向けに緊急指針
+[テック・ロボ] SpaceXの大型ロケットStarship、初の「ダブルキャッチ」に成功
+[テック・ロボ] オラクル、OpenAIの半導体を購入へ ブロードコムが巨額融資と報道
+[テック・ロボ] 中国の半導体2社、香港上場の初日に株価2倍超 XTXは114%高
+[スタートアップ・造船] ロボット向けデータ基盤のRerun、約3300万ユーロを調達と報道
+[スタートアップ・造船] 造船大手HD現代重工業、スマート造船所の新技術導入で労使が合意
+[スタートアップ・造船] 独ポンプ大手KSB、故障予測AIのai-omaticを完全子会社化
+[スタートアップ・造船] チェコの投資会社Orbit Capital、1.2億ユーロの成長企業向けファンド
+[スタートアップ・造船] 電池併用のRoRo船、海運CLdNと韓国HD現代が開発計画を開始
+[スタートアップ・造船] 宇宙から実験試料を持ち帰る伊Space Factory、240万ユーロ調達
+[ヘルスケア] 米FDA、体の活動データを使う脊髄刺激装置「Prospera RM+」を承認
+[オープンモデル] Mundus Dev: 文章や写真から歩き回れる3D空間を作るモデル
+[オープンモデル] Xing4.1-Flash: 中国電信のAI、国産半導体だけで学習した大型モデル
+[オープンモデル] LLaDA3.0-Air-Preview: 中国Antの、画像も読める高速な大型モデル
+[オープンモデル] Kandinsky3D-geo: 1枚の画像から細かい立体形状を作るモデル
+[オープンモデル] MoGe-4D: Microsoftの、動画から立体と動きを復元するモデル
+[オープンモデル] OMNIVIA: 見聞きしながら同時に話せるロシア語の音声対話モデル
+[オープンモデル] mili-tts: 端末の中で動く中国語の音声合成、商用利用も可能
+[オープンモデル] gnm-v4-lite: 顔の動きをCPUだけで読み取る38MBの軽量モデル
+[オープンモデル] Preemptive Prompter: 入力途中で質問の完成を見抜く超小型モデル
+[今日のTips] CodexのAGENTS.md：決まりを毎回読ませる</description>
+    </item>
     <item>
       <title>2026-12-30 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-30.md</link>
@@ -349,34 +388,6 @@
 [テック・ロボ] ラピダス支える研究拠点、千歳に次世代EUV・光電融合
 [テック・ロボ] TSMC、次世代半導体技術『A14』をIEDMで公表
 [監視アカウント] Claude Codeデスクトップ版、作業を止めずに質問へ返答</description>
-    </item>
-    <item>
-      <title>2026-12-17 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-17.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-17.md</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:03 +0900</pubDate>
-      <description>[マーケット] 米株反発、半導体株が急伸 米中の半導体協力とマイクロン8%高
-[マーケット] ニデック、今期純利益1600億円に上方修正 データセンター向け好調
-[マーケット] 曙ブレーキ、印マザーサンがTOB 1株64円は時価101円を大きく下回る
-[マーケット] 米PMI速報、製造業52.2で予想54.0を下回る サービスも下振れ
-[マーケット] 米小売売上高11月は横ばい0.0% 予想通り、コアは予想上回る
-[マーケット] ビットコイン4.3万ドル割れ 年初来50%超安、ストラテジー株9%安
-[マーケット] オランダ、仮想通貨の含み益に年課税する法案可決 29年から最大38.5%
-[実用AI] Claude for Outlookが全有料プランで正式提供 Wordに赤入れ機能
-[実用AI] ChatGPT Plusでエージェント『dot』にメールで仕事依頼が可能に
-[実用AI] Google、サイバー防御特化AI『Gemini Titanium』 審査済み組織に限定提供
-[実用AI] Codexデスクトップ版、承認の初期設定が『Approve for me』に
-[実用AI] Anthropic、NVIDIA製半導体購入へ170億ドルの借り入れを協議
-[実用AI] 『Claudeでログイン』開始 22サービスのプラグインに対応
-[実用AI] Anthropic調査、AI活用業種は生産性20%向上 失業や賃金は変化小
-[実用AI] Meta、動画・画像生成AI『Muse Video 2』『Image 2』を公開
-[テック・ロボ] Boston Dynamicsの人型Atlas、ヒョンデ米工場で部品供給試験を完了
-[テック・ロボ] SpaceX、Broadcomと独自AI半導体を開発 TSMCで28年にも製造
-[テック・ロボ] タイムズカーのパーク24、情報漏えいで行政指導を受ける
-[テック・ロボ] りそな銀、マンション管理組合の情報漏えいか 振込先など3万件
-[テック・ロボ] ABB、産業ロボをPythonやROS 2で制御できる開発基盤を公開
-[監視アカウント] Claude Platform、監視ツール連携のOpenTelemetryを正式提供
-[監視アカウント] Anthropic、Rust向けSDKを公開ベータで提供開始</description>
     </item>
   </channel>
 </rss>
