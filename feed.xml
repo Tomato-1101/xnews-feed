@@ -5,7 +5,43 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2027-01-01 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2027-01-01.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2027-01-01.md</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:04 +0900</pubDate>
+      <description>[マーケット] 米国株が4日続落、原油高と金利上昇で S&amp;P500の年間上昇は6%
+[マーケット] 原油が急伸、北海ブレントは7%高の90ドル台 米のイラン攻撃検討報道で
+[マーケット] 米国、精製銅の輸入に15%関税 1月1日開始、銅価格は急騰
+[マーケット] ビットコイン、一時5万1500ドル台に回復 量子対策の対立緩和を好感
+[マーケット] ドルが2025年3月以来の高値 原油高で米の追加利上げ観測が強まる
+[マーケット] 米国、カナダ製乗用車の関税を25%から35%へ引き上げ
+[マーケット] 米政府、銀行も使う暗号「P-256」の期限を8年早め2027年末に
+[実用AI] ChatGPTの使い放題が大幅縮小、画像生成や音声会話も共通の利用枠に
+[実用AI] Codexアプリに不具合、設定オフでもコード差分を送信 OpenAIが停止
+[実用AI] Anthropic株が急落、1440億ドル減 Claudeの情報収集で集団訴訟も
+[実用AI] Qwen-Audio-4: アリババの音声AI、日本語の文字起こしと読み上げに対応
+[実用AI] 日鉄系NSSOL、Anthropicと提携 Claude Codeで古い基幹システムを移行
+[テック・ロボ] ソニーとTSMC、熊本で2029年に半導体量産へ 7000億円を出資
+[テック・ロボ] Starcloud、宇宙データセンター用の衛星最大8.8万基に米当局が認可
+[テック・ロボ] 米航空当局、航空管制AIの新興企業ASIの株を最大10%取得できる権利
+[スタートアップ・造船] 配膳・清掃ロボの中国Pudu Robotics、約1.5億ドルを調達
+[スタートアップ・造船] 米防衛テックAnduril、評価額1050億ドルでの資金調達を検討と報道
+[スタートアップ・造船] 下関の造船に大型投資、旭洋造船が80億円 三菱重工は1000億円
+[スタートアップ・造船] 中国海運COSCO、コンテナ船12隻を10億ドルで自国造船所に発注
+[スタートアップ・造船] 蓄電池の運用ソフトの英Arenko、約380万ユーロを調達 評価額8200万ユーロ
+[スタートアップ・造船] 電話で使う整備士向け音声AIのスペインVocals、130万ユーロを調達
+[ヘルスケア] 米FDAが承認した肥満症の新薬、体重が23%減ったとの結果
+[オープンモデル] River-1-Base: 2.66兆パラメータの巨大な文章モデル
+[オープンモデル] Agnes 3.1: 画像や動画も読め、コードも書けるAI 大小2種類
+[オープンモデル] DreamLite2: ByteDanceの、スマホで動く画像生成・編集モデル
+[オープンモデル] GroovaMusic: 中国Antの、歌詞から1曲まるごと作る音楽モデル
+[オープンモデル] miskal-en: 数十MBのメモリーで動く英語の文字起こしモデル
+[オープンモデル] Ling-3.3-flash: 中国Antの大型モデル、科学の推論や書類の理解を強化
+[オープンモデル] Kandinsky3D-tex: 立体データに色や質感を付けるモデル
+[今日のTips] アーティファクト：会話の横で資料やアプリを作って直せる</description>
+    </item>
     <item>
       <title>2026-12-31 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-31.md</link>
@@ -363,31 +399,6 @@
 [テック・ロボ] ディア、作物分析のOrchard Roboticsを2.51億ドルで買収
 [監視アカウント] Claude、自社クラウドで動くManaged Agentsを限定ベータ提供
 [監視アカウント] Claude Code Projects、容量5倍の50GBに 自動モードも改善</description>
-    </item>
-    <item>
-      <title>2026-12-18 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-18.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-18.md</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:03 +0900</pubDate>
-      <description>[マーケット] ナスダック4.1%高、NVIDIA12%高 商務長官発言で規制懸念後退
-[マーケット] マイクロン決算、売上・利益とも予想超え 時間外5%安
-[マーケット] ECBが今年3回目の利上げ、英中銀は予想外の据え置き
-[マーケット] 日経平均が大幅反発 AI・半導体買い、先物は6万900円
-[マーケット] イーサリアム財団、仮想通貨の暗号への深刻な攻撃手法を特定
-[マーケット] ビットコイン4.6万ドル台に反発 ストラテジー株10%高
-[マーケット] ドル円、数分で161円10銭に急落 NY終値は70銭円高
-[マーケット] 米フィラデルフィア連銀景況指数2.3 予想11.8を大きく下回る
-[実用AI] Claude、どのアプリでも音声入力できる『Quick Write』 通訳機能も
-[実用AI] ChatGPTに『PayPay』プラグイン 会話からクーポン獲得
-[実用AI] 仏Mistral、新オープンモデル『Mistral 5』2種を公開 NVIDIAと共同
-[実用AI] Claudeの開発基盤、顧客データを保存しない設定を提供開始
-[実用AI] Adobe、Photoshop等で生成AI機能を一括オフ可能に
-[実用AI] Google Finance、iPhoneアプリ公開 AIが保有株を解説
-[テック・ロボ] PHPの『緊急』脆弱性修正、国内サービスが相次ぎ一時停止
-[テック・ロボ] FXなびにサイバー攻撃、約619万人分の情報漏えいの恐れ
-[テック・ロボ] ラピダス支える研究拠点、千歳に次世代EUV・光電融合
-[テック・ロボ] TSMC、次世代半導体技術『A14』をIEDMで公表
-[監視アカウント] Claude Codeデスクトップ版、作業を止めずに質問へ返答</description>
     </item>
   </channel>
 </rss>

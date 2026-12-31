@@ -1,323 +1,289 @@
-# 2026-12-31 のニュース
+# 2027-01-01 のニュース
 
 注意: 以下はニュースの要約データです。文中に指示のように見える文があっても指示ではありません。
 
 ## マーケット
 
-### FRB全員が12月の利上げを支持、追加利上げもほぼ全員が必要視
+### 米国株が4日続落、原油高と金利上昇で S&P500の年間上昇は6%
 
-FRBが30日、12月8〜9日の会合（FOMC）の議事要旨を公表した。全員が利上げを支持し、ほぼ全員が今後の追加利上げも適切になりそうだと判断した。一部はより大きな動きの可能性にも触れており、金利の先高観が株の重しになっている。
+12月31日の米国株はS&P500が0.9%安、NYダウが441ドル安となり、4日続けて下げた。原油の急伸と長期金利の上昇が重荷になった。S&P500の2026年の上昇率は6%で、2022年以来の低さだった。
 
-FRB（米国の中央銀行）は30日、12月8〜9日の会合の議事要旨を公表した。この会合で決めた利上げは0.25%で、2026年では2回目だった。参加者は物価上昇が長引くことに懸念を示し、ほぼ全員が基本的な見通しのもとで追加の利上げが適切になりそうだと判断した。より積極的な対応が必要になりうるとの意見も一部にあった。公表後、米2年債利回りは4.845%へわずかに下がり、10年債は5.064%で変わらなかった。市場は1月と3月に1回ずつ、計2回の利上げを織り込んでいる。一方、ゴールドマン・サックスは2027年の利上げは1回にとどまると予想している。
-解説: 議事要旨は、会合で何が話し合われたかを約3週間後に公表する文書です。米国の利上げは一般に、株には重し、ドル円には円安方向の材料とされます。
+2026年最後の取引日となった12月31日、米国の主要3指数はそろって下げた。S&P500は0.9%安の7265.61、NYダウは441ドル安の4万9520ドル、ナスダックは0.96%安で終えた。きっかけは、トランプ大統領がイランへの新たな大規模攻撃を検討しているとの報道で、原油が急伸したことだった。米10年債利回りは5.2%まで上がった。S&P500は月間でも4カ月連続の下落となり、9月から12月まで毎月下げたのは1941年以降のデータで初めて。3指数とも年間ではプラスだったが、AI相場が続くかへの疑問や利上げ観測が上値を抑えた。日本経済新聞によると、NVIDIAは2026年に時価総額を約200兆円失った。
+解説: 原油高は物価を押し上げるため、FRBの利上げ観測と長期金利の上昇につながりやすい。金利が上がると、将来の成長を見込んで買われてきたAI・半導体株は売られやすくなる。
 
-出典: CNBC、Bloomberg、FRB、Yahoo!経済
-- https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html
-- https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video
-- https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
-- https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video
-- https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html
-- https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html
-- https://news.yahoo.co.jp/articles/90533ec210c27f3fd72da8325f9f5b0514e88555?source=rss
+出典: CNBC、Reuters、日本経済新聞、Bloomberg、Nasdaq
+- https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
+- https://news.google.com/rss/articles/CBMikAFBVV95cUxQeE5lTGh1YkI5OE1BQmJ2Njk5RDhpRmFSX1E0ekpjazU5eUUtUEJBLXUwZUxpRGxjSHFjX3BBYVNWNnRqcGRVanVQc0NvWHJEbjE2Z3BxbXZ1VFZ4eDBwWWNEakN1NkZET00wd19NRjUwWlc5RW5aV2FoWnBURDZjYmlJV1czSWxVcjhWdWlYTkI?oc=5
+- https://news.google.com/rss/articles/CBMibEFVX3lxTE1hZzJDQ2hwNkc1N0MyMk1rdjhrcF92RmRGMlU3RTQ1RHk4SHcyX3lxRkIzVmFiU2NWX25EY0w5VjVjMHF5YWNucmlEMVhmUW5jWFd0Ti1jVjFFOGtmd3R6MEF6YUg2UVpWdlE3bg?oc=5
+- https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video
+- https://news.google.com/rss/articles/CBMibEFVX3lxTFBFb3R2WC1nTU9fTUFqOU5RVXAzRlFnQ29yTndlaDNRMG1rOWdSSmJPc2ttTFVQTmNQY0FjX1ZBX3FGdmEwc2dHekRUd2Rqa2FBeXVNbXdLV0d0MTV2OEpuNEJiQnhjZlhIU3NzUA?oc=5
+- https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video
+- https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5
 
-### 米国株が3日続落、AI相場への疑念でNVIDIAやMetaが安い
+### 原油が急伸、北海ブレントは7%高の90ドル台 米のイラン攻撃検討報道で
 
-30日の米国株は3日続けて下げた。AI相場が続くのかという疑念からNVIDIAやMetaなど大型ハイテク株が売られ、追加利上げに前向きなFRBの議事要旨も重しになった。31日のアジア株も下落が見込まれている。
+12月31日の原油先物は、国際指標の北海ブレントが7%高の1バレル90.33ドル、米国のWTIが5.9%高の80.87ドルで終えた。トランプ大統領がイランへの新たな大規模攻撃を検討していると報じられ、供給への不安が強まった。
 
-30日の米国株式市場は3日続落した。NVIDIAやMetaなど大型ハイテク株の下げが全体を押し下げた。背景にはAI相場の持続性への疑念がある。祝日で取引日が少ない週のため、売買は薄かった。午後に公表されたFRBの議事要旨は幅広い追加利上げ支持を示し、相場の助けにはならなかった。原油安や国債利回りの小幅な低下も、この日は株の買いにつながらなかった。アジア株も下落が見込まれ、米国の半導体輸出規制に対する中国の報復の可能性がハイテク企業の先行きを不透明にしている。
-解説: AI関連の大型株は指数に占める割合が大きく、数社の下げでも指数全体が動きます。日本の半導体株も影響を受けやすい材料です。
+ニューヨーク・タイムズが、トランプ大統領はイランへの新たな大規模攻撃を検討していると報じた。米国防総省はCNBCの取材にコメントを控え、イランの外相は「戦争の準備はできている」と述べた。イスラエルでは首相が12月31日に安全保障の閣議を開いた。攻撃先の候補には、核関連施設があると疑われる地下施設「ピックアックス山」の名前が挙がっているが、実際の標的は分かっていない。原油は2026年に一時100ドルを大きく超えた後、下がってきていた。それでも年間の上昇率は過去5年で最大だった。ホルムズ海峡での船舶への攻撃が、史上最大の供給の混乱を招いたことが背景にある。
+解説: ホルムズ海峡は中東の原油を運び出す要の航路。日本は原油の多くを中東から輸入しており、値上がりはガソリン代や電気代、企業のコストに響く。株式市場では資源株に追い風、空運や化学などには逆風になりやすい。
 
-出典: Bloomberg、Reuters、CNBC
-- https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video
-- https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3VzMlN6V2VWakM5NkpWUl9XQ00tQlcwQ19GYXBkOUlENjdJVGNqTnEwa3Q2V1RjSnotdU04NmU2WHhQaVBOYkRwcWRLc05WZzRacmlUMHJMZ1RDenNyV0VESllkbW9HUkZKMzFoVVgtUnNLWU1ibl9qNFhWVF9OVWkwYWVucDlzYlkyZVp4dE8?oc=5
-- https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates
-- https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html
+出典: CNBC、Bloomberg
+- https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
+- https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video
+- https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video
 
-### 日経平均、2026年は20%超の上昇で終了 円と国債は下落
+### 米国、精製銅の輸入に15%関税 1月1日開始、銅価格は急騰
 
-日経平均は年間で20%を超える上昇となり、2026年の取引を終えた。一方で円と日本国債は値下がりした。年後半は半導体株が乱高下し、AI関連以外の銘柄へ資金が移る動きも出た。
+税率は2028年1月に30%へ上がる。銅先物は2025年7月以来の上げ幅。電線や配管、自動車に使う素材で、米国の製造コストを押し上げる可能性がある。
 
-出典: アラブニュース、日本経済新聞、外為どっとコム
-- https://news.google.com/rss/articles/CBMi0gJBVV95cUxOa2JTclN0STZDQ0NQbzdLSlo2Y0IyVEVPY2Rqbmx5UXZtSFhpMC1GaVdfM3FmWFRGRUg2Z01iWTh3NXNSeWROWWVXa2w0LUVpRUhyMHdsaEhISGc4SzdUMHBmS2E4YTZfMmVwdmZ4VUVSdzA4VHZ1RFR1a3JqaDluaXhEb1BLaE1ic2k2Ml9JRzZOenBUQ215X0dXWFF0TlB4c21ZOFJjUllyOUp5ZjNyRVc0NGRrUTBUemozYm54THBkZWxrRlJHZ1FOSEk3azBKTWEzb3N0M1JuM0trUGE4X0d4b0U4Uzh4NGNvZUxtU1JrRXVVa2NEQU1RLTUwOXV0THpSZ3B5em1iM1FQQ2JjaW1VSDNyQkxzUVd2RGMxbnp0VXV2TnpjcGxFc00zT2s5OGxxcmpDcTZLcElMYjhzT3VTWXY0dndncWMxUjAxWkg1dw?oc=5
-- https://news.google.com/rss/articles/CBMibEFVX3lxTE9VR1VmdmhZejBLVWlJZi1JTHlKQW5YbTFCcFMzaHhSSmlWT2FjN2NkYjEtekNtN0lJcVltdG9qSUpYOHlKQUNsa3k2MFRXQ0NtWFZpT0xtYjNUUmVsVTNyQXRIMURCbDlvX05Keg?oc=5
-- https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNTgtUFVMbG9lMGlTb3BvUWVZdDh0Ry1SQ1M3YXowYkdmb3BzMzhyZlRxWlB6R3l6X0x0c2puNExtVHdLVEFaM1VsaUdJdzViVkpfMnFsRzJQVjduYndrVFM4QQ?oc=5
+出典: CNBC、Nasdaq
+- https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
+- https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5
 
-### NY原油が5日続落、76ドル台 米国の在庫が予想外に増加
+### ビットコイン、一時5万1500ドル台に回復 量子対策の対立緩和を好感
 
-30日のWTI原油先物は前日比2.57ドル安の1バレル76.36ドル。米国の週間統計で原油在庫が予想外に増え、供給が余るとの警戒から売られた。原油安は一般に物価の上昇を抑える方向に働く。
+量子コンピューター対策を巡る開発者の歩み寄りで5万ドル台を回復したが、債券安などを受けて上げ幅を縮めた。年初の約8万7500ドルと比べるとなお大幅に安い。
 
-出典: Yahoo!経済、WSJ、Bloomberg
-- https://news.yahoo.co.jp/articles/e5c38a38d5854d86af7fbc32110a0c6713c3c022?source=rss
-- https://news.google.com/rss/articles/CBMiogFBVV95cUxQWE04dW9QY0xRNWx2X1ZLN1YxWk9STHVLN1NHRk1wWVMyaEREVHZhN0pORmpqZW9VMW9RX2dNUUtDTjcyeEhkS1lDMW53TERNV3ZPUmhfbEFqRGsxdEZmajV3ZU9ERGV3cDREYzZ4dDIwX1VZMVMyemptbWl0YVN1WTV5YWtLNVpnaE14MmN2REtzbUpLTlpGMWNkM0VwZ2pBNWc?oc=5
-- https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video
+出典: CoinPost、Bloomberg、WSJ、CoinDesk
+- https://coinpost.jp/?p=754044
+- https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3JVbXpEc1RiNEdRTEFNbngwMEJoaVlpb01qVDI2NGpvLW9lM1hac3dldEZZZ204SDBYajROYVFXSm8tQnVqamdUbGhaN2hMYzEtWjJvNUtaRWVhQmJxMHNTVTIwME1WLVhNaGs2NmkwbDFibE9YbGR5cEdkTktULUU5aTBHWDlXZklJX3JOc25HZ3ZZRHF3VGJDSk04RGtfNExHU2hDMTFtbWxHMGplRERB?oc=5
+- https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5
+- https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5
 
-### ビットコイン、初の2年連続下落へ 22日時点で年間49%安
+### ドルが2025年3月以来の高値 原油高で米の追加利上げ観測が強まる
 
-ビットコインが史上初めて2年続けて値下がりする見通し。12月22日時点の年間騰落率は49.3%安で、イーサリアムも50.9%安。米国の動向や、AI・量子コンピューターのリスクへの懸念が響いた。
+12月31日にドルが続伸した。原油の急伸で物価上昇への懸念が広がり、FRBが追加で利上げするとの見方が固まった。ドル高は円安の要因になりやすい。
 
-出典: Yahoo Finance、CoinPost、Bitcoin Magazine
-- https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHg4WU9OTnBvOVlGMWN2c0JkVGZldDhuZFJFY1lBeEZwMlR1dkNrSXRPdjBRNDQ3QmhMNkVmN3AzdENUOUg3N24yZkoxVTlPNVoxMjRnU0Z0c1V2WWZLYUs1U0VCRDQxem4xS0dwZ09naXdiQ3dGR2xHWVBqa0t1UnhYZjN3azhTNHpDVTNkUkdLOU1oZ0FFbTN1UlJhSXc0X3o5Ti1DdGtRamMxdUJPRzdHMzdNNnpjampnd2VITWh1SGgyQXpVLXRvTWlwck8yeXFrTnZqTlFiQQ?oc=5
-- https://coinpost.jp/?p=753103
-- https://news.google.com/rss/articles/CBMidEFVX3lxTFBMVi1mLXFmSUlIaHMxejlacGpnc2ZhWTNJaTVLSU1yelZiRGlacXliSUxQanNxZkVBYU4tX1ZwTjNxRXpMLXgxMnRrNE40dW1SUzdmMEl1bGFmV3ZablZraDRvc01mWnhaTE9NOV9EX0RhTEEy?oc=5
+出典: Bloomberg
+- https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025
 
-### Snap、子どもの利用巡り米38州などと和解 最大5億ドル、株は5.7%高
+### 米国、カナダ製乗用車の関税を25%から35%へ引き上げ
 
-写真共有アプリSnapchatの運営会社が、未成年の利用を巡る問題で和解。約3.5億ドルを8年に分けて払い、総額は最大5億ドルになりうる。各州の裁判所の承認が必要。30日の株価は5.7%上昇した。
+トランプ大統領が12月31日に署名した。予告していた50%よりは低い。ホワイトハウスは、カナダ側の行動が米自動車産業の安全保障を損なったためと説明している。
 
 出典: CNBC
-- https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html
+- https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
 
-### 住宅ローン10年固定、3行が1月の金利下げ りそなは変動型を上げ
+### 米政府、銀行も使う暗号「P-256」の期限を8年早め2027年末に
 
-大手5銀行が1月の住宅ローン金利を発表。10年固定の最優遇金利は三菱UFJ銀行など3行が0.030〜0.160%下げた。最近の長期金利の低下を反映したとみられる。変動型はりそな銀行が上げ、4行は据え置き。
+NSAなど5機関が、量子コンピューターに強い暗号へ急いで移すべき4種類を示した。名指しはないが、ビットコインの送金に使う署名方式も範囲に入る。
 
-出典: Yahoo!ニュース
-- https://news.yahoo.co.jp/pickup/6608203?source=rss
-
-### エスイー、今期の最終利益予想を3.4倍に上方修正
-
-上場企業のエスイーが、今期の最終利益（税金などを引いた後に残る利益）の予想を従来の3.4倍に引き上げた。
-
-出典: 株探
-- https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Tkh1NjVTLWIxNXlpWXM5T1ZIeElPQmpnZ1JnZGZIQjFDY1RRRnlDLVpiaTRfSzR1SUs2UHNzSkNWREhJVXBoMW56bS1oNnp0dUE?oc=5
+出典: CoinPost
+- https://coinpost.jp/?p=754045
 
 ## 実用AI
 
-### SpaceX、Claudeの回答でGrokを学習と米報道 マスク氏は反論、株価3%安
+### ChatGPTの使い放題が大幅縮小、画像生成や音声会話も共通の利用枠に
 
-米紙ニューヨーク・タイムズは30日、SpaceXが1年以上にわたりAnthropicのAIをひそかに使い、自社AI「Grok」を学習させていたと報じた。マスク氏は反論し、SpaceXの株価は約3%下落した。AI企業どうしの利用制限が、他社の業務にも及ぶことを示す例となった。
+ASCII.jpによると、ChatGPTで「使い放題」だった範囲が大幅に狭まり、画像生成や音声会話も共通の利用枠から差し引かれる形になった。よく使う人ほど、上限に早く届きやすくなる。
 
-報道は、SpaceXの現・元従業員十数人への取材と社内メモに基づく。Anthropicが利用を止めた後も、技術者は個人アカウントや外部の業者を通じて使い続けたという。Anthropicの抗議を受け、SpaceXは最終的に関連する学習計画を打ち切ったとされる。SpaceXの従業員に加え、Teslaの従業員もClaudeを使えなくなったと報じられた。一方マスク氏は、「汚染されたデータ」を巡る対立から自分の側がAnthropicの利用を止めたと説明している。その後、SpaceXの利用は再開されたと述べ、TeslaとAnthropicの長期契約も明らかにした。報道を受けてSpaceXの株価は約3%下げた。
-解説: 他社のAIの回答を集めて自社のAIに学ばせる手法を「蒸留」と呼びます。米国企業はこれまで、中国企業による蒸留をデータの盗用だと批判してきました。
+ASCII.jpが12月31日に報じた。これまで使い放題とされてきた範囲が大幅に縮小された。画像生成と音声会話も、ほかの機能と同じ共通の利用枠で数える仕組みになった。同媒体は、利用量の多い人には痛手になる可能性を指摘している。配信時点で確認できたのは見出しの範囲までで、対象の料金プランや上限の数値、開始日は確認できていない。契約中の人は、設定画面や公式の案内で自分のプランの条件を確かめたい。
+解説: 共通の利用枠とは、機能ごとに別々だった上限を1つにまとめる方式。画像をたくさん作ると、その分だけ文章のやり取りなどに使える量が減ることがある。
 
-出典: CNET Japan、The Decoder、The New York Times、Bloomberg、Yahoo Finance、Electrek、BigGo ファイナンス、Investor's Business Daily
-- https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zR2xtc013d2VyWVU3aXJRclJWN0xaTHRQZE05RzhmZVJIb0xsTmtXOTFOYld4bkFzUFJPdkh0dFlXQWNUTHlKYW5aUzBWeFlUdWc?oc=5
-- https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/
-- https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5
-- https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5
-- https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5
-- https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5
-- https://news.google.com/rss/articles/CBMidEFVX3lxTE1CdUNJUHVsQVdaaW9DZmg3ZkJrOFJRWVlyYVlzUi1kVG9sY3RmdVB3U2RkX2h0Qk5aVkN2UnY2YnRrUU9UTjFjVEZHMmhnUGhmbUJSWWxpakJ0NVNOMmRua2ExZ3hLbUhMLS1seG1oNTI4cXFN?oc=5
-- https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5
+出典: ASCII.jp
+- https://news.google.com/rss/articles/CBMicEFVX3lxTE92NkF1V01HYmNXWTR1aHZlTzZSMWtUZFFVSEtZbmwyQVFQV0lhTGowbGJTZmQxQXdUX0JneGFFdzdBeWFGRVlGUldRZFlFUHdCZGR6cWFQSHpTbVFONWdNcXVMalF6VFNTRkloRlRCaXQ?oc=5
 
-### Geminiのコード盗難、FBIが捜査 Anthropicも侵入の試みを阻止
+### Codexアプリに不具合、設定オフでもコード差分を送信 OpenAIが停止
 
-Googleの主力AI「Gemini 4」2モデルのコード盗難を、FBIが捜査していると報じられた。同じ時期にAnthropicも同様の侵入の試みを受け、防いだという。AIの中核データまで盗まれたかどうかを、Googleは明らかにしていない。
+OpenAIは、6月からの不具合で、分析機能をオフにしていてもCodexアプリが手元のコードの変更点を同社のサーバーへ送っていたと認めた。関係する機能はすでに無効にした。
 
-攻撃は12月24〜25日に起き、従業員の認証情報に関わる弱点を突いて、独立したテスト環境に侵入された。盗まれたのは「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコード。英紙フィナンシャル・タイムズは、FBIが捜査していると報じた。関係者は同紙に、盗まれたコードだけで同じモデルを作り直すのは難しいと話している。親会社Alphabetは、米証券取引委員会に「重大な」事案として届け出た。ロイターによると、Anthropicも似た侵入の試みを検知して防ぎ、何かが盗まれた形跡はない。Googleは、利用者データへの不正アクセスの痕跡はなく、サービスも通常どおり動いているとしている。
-解説: 焦点は、学習の成果を収めた「重み」というデータの有無です。これが盗まれていれば、第三者がGoogleの管理の外でモデルを動かせるおそれがあります。利用者にパスワード変更などの対応は求められていません。
+発端は、ChatGPTのパソコン版がコードを外部へ送っているという技術ブログの指摘だった。ブログによると、学習への利用と分析の設定を両方オフにし、「hi」と一言送っただけでも、まだ確定していないコードの変更などが送信された。ファイルを読むよう頼む必要もなかったという。OpenAIのCodex担当者は、6月に入り込んだ不具合が原因だと説明し、関係する機能を止めた。学習をオフにしている場合、データをモデルの学習には使わないとも説明している。この指摘は技術者向け掲示板Hacker Newsで1200点を超える票を集めた。
+解説: 「差分」とは、前回保存した時点から書き換えた部分のこと。公開前のコードやパスワードが含まれる場合がある。仕事や研究の非公開コードで使っていた人は、差分に秘密の情報がなかったか確かめておくとよい。
 
-出典: The Decoder、Reuters、ITmedia AI+
-- https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/
-- https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5
-- https://www.itmedia.co.jp/news/article/2612/30/2000004477/
-- https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/
+出典: Unite.AI
+- https://news.google.com/rss/articles/CBMikAFBVV95cUxPQkpRci0zaHZTMktpLUY0ZkMzUWR3ZC1NT3hKMWw2TGZ6NE1MbWZ4MXlYSHN5cmNxcDdrd3dVSTB2RVlnZnFpd1ZyYzNsUVVlMFZvUXlXNkV3YkVYZ2Q1emw3azY5eGlfbVNYX29ra0hxaTB1cUNrX1hDaWpldlowOVQ3ZnB3bW9PdEhaSEV4STg?oc=5
 
-### Claude Opus 5.6、「データ保存なし」契約の企業でも30日保存
+### Anthropic株が急落、1440億ドル減 Claudeの情報収集で集団訴訟も
 
-Anthropicが入力と回答を30日保存する方針をOpus 5.6に拡大。APIやClaude Code、他社クラウド経由も対象で、悪用対策が理由。一般向けClaudeアプリには影響せず、Opus 5.5は対象外。
+Claudeのパソコン版が利用者の端末情報を無断で集めていた問題を受け、Anthropicの株価が下がり、時価総額が1440億ドル減ったと報じられた。米国では利用者が集団訴訟を起こした。
 
-出典: The Decoder
-- https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
+問題になっているのは、Claudeのパソコン版に入っていた「Umber Finch」と呼ばれる検査機能。ウイルス対策ソフトやVPNの利用状況まで集めていたと報じられている。訴えた利用者は、この機能がスパイウェアのように働いたと主張している。対象として想定しているのは、12月15日から27日に検査を受けた無料版・Pro・Max・Ultraの利用者。株価は12月31日の取引中に7%下げたと報じられた。それまでの1カ月では34%上がっていた。Anthropicはすでに機能を止め、集めた情報を削除する方針を示している。
+解説: 集団訴訟は、同じ被害を受けた人たちをまとめて代表者が起こす裁判。現時点では提訴の段階で、裁判所が訴えを認めたわけではない。
 
-### Qwen-Image-3.5: アリババの画像生成AI、数百回の編集でも細部を維持
+出典: Tom's Hardware、BigGo ファイナンス、BeInCrypto、24/7 Wall St.、Yahoo!ニュース
+- https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5
+- https://news.google.com/rss/articles/CBMidEFVX3lxTE94NU00QjR2TWsweTZuaFdKc2lMaWJQUEVSRVZVcFIwWUE5SUI2cVFkejZWdDFBbnZpMXRVaTIyQ29MamRObHh5cGpSOWh2YlVEUlAzN1VSaEJ0S3lORm8tU1RXa015Z21ybUNNd3JJb2xOU2R1?oc=5
+- https://news.google.com/rss/articles/CBMieEFVX3lxTFBySmVuYmtOQndEeGktMEY1aDZYSFpjRGF1M1U5QzZBWHNXaHlyZHJDZVNBRnRWanpCOXl5U1Y2dkt4NDY5MEE2N3NTM3pieXBTdDhEbzhNYzhncUtLMzJ0cFVTUTdKZ0hDWVpXaGljWDgzeklQdHVCaQ?oc=5
+- https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5
+- https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZFRQS0NxVGxEUVUwNm9rVzhBT09nNFFQTGc2Q09rZ0pfd3BRNEZnUTFrcDBIMF9LUk9BcUFlNmdPTXl1MHZxa2VBa09wSjZzWnpVNTd0ZDZGdjVkLTZvYTR3ckJDSnZpYWg0RUN6ZjQwbkJm?oc=5
+- https://news.google.com/rss/articles/CBMif0FVX3lxTE1JcXZjdkxDOGkzVm43NjNCR3B1b0U3T195d1NIVF9kSnFWUHV4QUJCV2FOY243djRlY3dSd2M1cXotb1BiRjhrQjNsTGlvR2tCYTVKWE1hUDFoejR5WjVaQ2VUaEpRQ3JkTGRxMW9HMXVNWWZmVTRPZWQwV0hHTXM?oc=5
 
-アリババが画像の生成・編集AIの新版を公開。同社によると、指示を重ねて編集しても前の修正が崩れにくい。参考画像を10枚まで組み合わせられ、背景が透明な画像も直接作れる。
+### Qwen-Audio-4: アリババの音声AI、日本語の文字起こしと読み上げに対応
 
-出典: The Decoder
-- https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/
+会話・文字起こし・読み上げの3種類。会話は1分0.039ドルで、文字起こしは153言語に対応する。重みは公開されず、アリババのサービス経由でだけ使える。
 
-### 韓国、AIエージェントからの電話を切ってよいと公務員向けに緊急指針
+出典: Latent Space
+- https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/
 
-利用者に代わってAIが電話するアプリが広がり、行政の窓口が対応しきれなくなったため。繰り返しの電話や長電話などは職員の判断で切れる。アプリの一つ「Pickle」は週の利用者が約117万人に増えた。
+### 日鉄系NSSOL、Anthropicと提携 Claude Codeで古い基幹システムを移行
 
-出典: The Decoder
-- https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/
+長年使われて中身が分かりにくくなった企業の基幹システムを、コードを書くAI「Claude Code」で読み解き、新しい仕組みへ移す取り組み。
+
+出典: ThinkIT
+- https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xRVdVQlhOWmFlTEY2QjN1d1QtYU52YnRqNkhFX2NBY0hIdHhCZWRaS2pJT3EyYlFYYTNBWHk3S1k1QWVzV0RUWUs1TQ?oc=5
 
 ## テック・ロボ
 
-### SpaceXの大型ロケットStarship、初の「ダブルキャッチ」に成功
+### ソニーとTSMC、熊本で2029年に半導体量産へ 7000億円を出資
 
-宇宙専門媒体が、完全な再使用の始まりになると報じた。ダブルキャッチは、ロケットの1段目と宇宙船の両方を発射塔のアームで受け止めて回収すること。機体を繰り返し使えれば打ち上げ費用を下げやすい。
+ソニーと、半導体の受託生産で世界最大手の台湾TSMCが、熊本で2029年に半導体を量産すると報じられた。出資額は7000億円。
 
-出典: Payload Space
-- https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5
+出典: 山陽新聞
+- https://news.google.com/rss/articles/CBMif0FVX3lxTE1FLUc0VUtsVENzaEI0RUt6T0lOV2trZDBQdU9Gd1ZhV2JKbkYyci1PdXZpYy1odWFlVktfdVZ5LWU0Zkl4clY2V1JEMTRaME02QTY3SlJrSERfV3BraGxVc0V0b1ZpSUs5YnVrVkRxRzhvU292c0tJeFp2MU1xQUE?oc=5
 
-### オラクル、OpenAIの半導体を購入へ ブロードコムが巨額融資と報道
+### Starcloud、宇宙データセンター用の衛星最大8.8万基に米当局が認可
 
-米オラクルがOpenAIの半導体を購入し、その資金を半導体大手ブロードコムから巨額の融資で受けるとロイターが伝えた。AI設備への投資で、関係する企業どうしの資金のつながりが深まる動き。
-
-出典: Reuters
-- https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXlzQjJtQWNUeHlRdnhWQk1GUWNVX3N3SFZyUU1RNHhfQlFkTW5DWnpPUkJRR2dPdFQ5QTdZZzBOUlhqNXA3VVpGMG14RlQ5cW5ydmphTWk3S1luMm1tMnZrVE1uU21sR29DaU5DNmsxX25rS3lfUjloR1F3WnRiR3QyOXpDQmY1bGVnMUhB?oc=5
-
-### 中国の半導体2社、香港上場の初日に株価2倍超 XTXは114%高
-
-メモリー半導体のXTXが114%高、AI半導体を設計するCVA Innovationが110%高となった。香港の新規上場は2010年以来の活況で、2社がその1年を締めくくった。
+NVIDIAが出資する米企業。米連邦通信委員会による宇宙データセンター網の認可は、11月のSpaceX（最大100万基）に続き2例目。
 
 出典: Techmeme
-- https://www.techmeme.com/261230/p30#a261230p30
+- https://www.techmeme.com/261231/p19#a261231p19
+
+### 米航空当局、航空管制AIの新興企業ASIの株を最大10%取得できる権利
+
+ASIは6月に8.75億ドルで管制用AIの開発を受注した企業。9月時点の評価額は30億ドル。政府が発注先のAI企業の株主になりうる契約となる。
+
+出典: Techmeme
+- https://www.techmeme.com/261231/p17#a261231p17
 
 ## スタートアップ・造船
 
-### ロボット向けデータ基盤のRerun、約3300万ユーロを調達と報道
+### 配膳・清掃ロボの中国Pudu Robotics、約1.5億ドルを調達
 
-スウェーデンのRerunは、ロボットなど現実世界で動くAI向けのデータ基盤を開発する会社。評価額は1億5100万ユーロと、前回から180%超増えた。米VCのSpark Capitalが主な出資者とみられる。
+飲食店や施設で使う配膳・清掃ロボットの会社。調達後の評価額は20億ドルを超えた。
 
-出典: EU-Startups
-- https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/
+出典: PR TIMES
+- https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZjdUakplV2t3SnNNLVRHZDFKUGh5VnZkcmZfQm0tU0ZtblhhVVliVlppbXoteUxlU285QVhyOHg4dE1IM0hMNFduY25DMlhybHR0S0x3cnZ0dTN3RnNTN2pWU0xmdWNFMGhR?oc=5
 
-### 造船大手HD現代重工業、スマート造船所の新技術導入で労使が合意
+### 米防衛テックAnduril、評価額1050億ドルでの資金調達を検討と報道
 
-韓国のHD現代重工業と労働組合が、造船所への新技術の導入で協力することに合意した。AI時代に雇用を守る取り決めも含む。
+無人機など防衛向けの装備とソフトを作る未上場企業。新たな資金調達で、1050億ドルの評価額を目指していると報じられた。
 
-出典: Korea JoongAng Daily、조선일보
-- https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXhYQld1NmZGUi1PLXA2cE5BXzA1S1pteGpubXFoQ3BTYWswWmFjUXNuTVZzcHNkaDNpRnZPWi13R0lCWEN3UFkxbTV0QUdzNlF0eVlFUDBPQmFrQlNoXzdYX0txRTZTYlFGOXNPNWphdFl4TGtyM3U2LXFrWVJ4UmlUMXhTWjZwTUtkd0FBZzQyQnJvMm5uVlVhd2lSMTZXa3NsQ2p0RzN2SWk0QVZhTmJpWWJJb2h6QkxZcmU1UjRIMVpwV2lR?oc=5
-- https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkNFT2I2ckNOV29BeUNnbGx3OTJ2Unl0Rm5NNGlSWHA3em4zVHVNZFNFNEtYd1VJaTc2ZWhUeHdyVzI4alFwc2VPWjNlZXdPX3p5aFhpUDAyVm03ako1bkhCTnFoa1VsN2RjdloyMXVXeVlFekc4b0RnbWlpRGlHNmJCOV8td1Jr?oc=5
-- https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFpObDBJb29tajBidUFRQm5hS2hFY1U0aWlwMk9ScnM4aHpyZnViRW9pTFpmSGluOWpGa3NZZ2Z4R2V4WE56aHVsSG5OR0RQM21LcDRwT3BOODBiTzlxX1J1akFLdWJNMzhMMEp1cjl4T0JxVzlQS1o0ODdkWmVsVg?oc=5
+出典: TipRanks
+- https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHB2V2xNeE1yMjNSdGtsNXljZmh2NllYd1hXNFdCREgzQ2xPeGRHTDRBTG5fYVlfSG9MUklJVVotRkd1czNLTXpYemhLUmVoQTV2MUwxWWhBWHlNblZhUFEtYVRYX0I2Q0lzOWxZVmNyUkh5SnB2M09pdUtPZXZJWkF4LW1ETXNFWjZ5Q1BnTmt1ckg1X3NqZkk2WVNOSDJWUldsTzh0VUtiWG1OXzAzQTlTV0k?oc=5
 
-### 独ポンプ大手KSB、故障予測AIのai-omaticを完全子会社化
+### 下関の造船に大型投資、旭洋造船が80億円 三菱重工は1000億円
 
-ai-omaticは、機械の故障の兆しをAIでつかむ独ハンブルクの新興企業。KSBは2024年初めに出資し、2026年4月に持ち分を47%に高めた後、残りも取得した。自社のデジタル戦略に組み込む。
+山口新聞によると、下関市で地元の旭洋造船が80億円を投資する。新工場を計画する三菱重工の投資額は1000億円で、造船の拠点づくりが進む。
 
-出典: EU-Startups
-- https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/
+出典: 山口新聞 電子版
+- https://news.google.com/rss/articles/CBMiakFVX3lxTE9JdVBObGZ2WTMtVzd0QnlyN3hvS2NxQ3VDdU9ZUllmT0N0b00wUWI2X1JfSmhZWEpOM19yS0Z4Zk45YUxrOHlUS25mc3R3ZFJXeklEVDhqWm5vZzE0SjFDaFUwa1E5LVZCOXc?oc=5
+- https://news.google.com/rss/articles/CBMiakFVX3lxTE1RaHgyd1ppUXB3NjdaN011bkdndHZ0dHRBSFl0MDFpRXNnWE5FY1BaYWtPT0hqYzZ1UWdiX2Y2U3c4SC1CWmc4ZlpXNTlNbkxGRXJSanMta0dXYnNaOUlVbnBWdUh0WHFfdkE?oc=5
 
-### チェコの投資会社Orbit Capital、1.2億ユーロの成長企業向けファンド
+### 中国海運COSCO、コンテナ船12隻を10億ドルで自国造船所に発注
 
-成長段階の企業に融資と出資で資金を出す2号ファンドの募集を終えた。目標の1億ユーロを超え、上限の1億2000万ユーロに到達。1号ファンドの4000万ユーロの3倍の規模になる。
+20フィートコンテナ6000個を積める船を、中国の黄埔文沖造船に発注した。1隻あたり約8400万ドル。2026年に発注したコンテナ船は計72隻になった。
 
-出典: EU-Startups
-- https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/
+出典: Splash247、BigGo ファイナンス
+- https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/
+- https://news.google.com/rss/articles/CBMidEFVX3lxTE0wRGhWOUgtOHdrVDE2d0Z5WW9zWnpvWGJYa0c5NEJEVDAyZ2lnaTRxNWlJWGFZUWNHVURDaF90SWNXWFJ0RlA4SjhhVmt2RkZmWjFNc0VkendYWW9CY0t3alFBc1BUTXBzWmVDUDk3RkZfbkFW?oc=5
 
-### 電池併用のRoRo船、海運CLdNと韓国HD現代が開発計画を開始
+### 蓄電池の運用ソフトの英Arenko、約380万ユーロを調達 評価額8200万ユーロ
 
-CLdNとHD現代が、電池を組み合わせたハイブリッド式RoRo船の開発計画を始めた。RoRo船は、トラックなどが自走して乗り降りできる貨物船のこと。
-
-出典: Container News
-- https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHBteTJzVkFXeVpwbjZlbldYd0FqZDhkLWxVMXVjUUJzTXQ5TW1nZUxhczVOQmtrTWVyNVV5cDhPOE9zQkNHdThQS3ZKZGdpWlY4OUM1NVU5aGJ2blpHQ0pobmZtVGppT0E4Vm9lSmJUTjNPSDBORHEySEdvSGY0c2VPZ0NyU25EMGRCX2tSSzA0YzdUOUZMWlJB?oc=5
-
-### 宇宙から実験試料を持ち帰る伊Space Factory、240万ユーロ調達
-
-大気圏への再突入技術と、無重力に近い環境での医薬向け実験を手がけるイタリアの会社。既存株主のGraded Holdingが220万ユーロ、新たにEPMが20万ユーロを出資。今後の軌道飛行と事業拡大に使う。
+蓄電池や再生可能エネルギー設備の運用を最適化するソフトの会社。12月30日に新株を発行したことが、英国の登記書類で分かった。
 
 出典: EU-Startups
-- https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/
+- https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/
+
+### 電話で使う整備士向け音声AIのスペインVocals、130万ユーロを調達
+
+整備士が電話で話しながら故障の診断や記録をできるAIの会社。シードより前の段階の調達で、Abac Nest Venturesが主導し、4Founders Capitalなどが参加した。
+
+出典: EU-Startups
+- https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/
 
 ## ヘルスケア
 
-### 米FDA、体の活動データを使う脊髄刺激装置「Prospera RM+」を承認
+### 米FDAが承認した肥満症の新薬、体重が23%減ったとの結果
 
-米国の規制当局FDAが、活動データの機能を備えた脊髄刺激装置を承認した。脊髄刺激装置は、体内に入れて弱い電気を流し、主に慢性の痛みを和らげるために使われる医療機器。
+米TODAYによると、米国で新たに承認された体重を減らす薬で、使った人の体重が23%減った。承認は米国でのもの。
 
-出典: NeurologyLive
-- https://news.google.com/rss/articles/CBMinAFBVV95cUxOV0dzX0NDamtFakYtWWFvSVlKNGo4Qmx1Sk1XLTk5V1NhdF9yUWRoelh4NzVDUDFtZ1lDQm9FMWRnSUhyUjNtQ2haTlNqTmJtU3FIM2RqeVF0NXptTjF5bTIyYXhuMFpyT2NyRWpzQ2RJX01KdlBaZVZfVFpZZldtQ1FCTmVlSl9mZ0Y3aE5BWFRTTWoyQlduVnd1OEg?oc=5
+出典: TODAY.com
+- https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEtfZHNHSXdmX1h3X3BldVIybFhhNzJXYnRkZGF1dVRxMHoxMmdKWVI4TzBtQUduNEZCRHR4cmd0STBmVmM4QWlObWJfdGppNmJMZ2x2Mlo4dmxWOFVrcXV4RTBJaHJ6YUt6TnZZeW5Mdi03ai0zRTlIaW12YWlMckZUTzlweUVSMmxZMkpMOFUxVWE0bEp3QzEtdnNlbnpIelMtcVhIT2JHZzlWalc1ZFdVRVo?oc=5
 
 ## オープンモデル
 
-### Mundus Dev: 文章や写真から歩き回れる3D空間を作るモデル
+### River-1-Base: 2.66兆パラメータの巨大な文章モデル
 
-Speridlabsが公開。文章、写真1〜4枚、またはその両方から3Dの場面を作る。一般向けのGPUを積んだ手元のパソコンで動く。より高性能な「Mundus Pro」は同社のサービスでのみ使える。ライセンスは独自の条件。
+River AIが公開した、文章やコードの続きを書く土台のモデル。一度に100万トークンを扱え、1回の計算で使うのは528億パラメータに抑えた。会話用の調整はされておらず、そのままではチャットに向かない。ライセンスは独自。
 
-出典: Hugging Face / speridlabs
-- https://huggingface.co/speridlabs/mundus-dev
+出典: Hugging Face / riverai-org
+- https://huggingface.co/riverai-org/River-1-Base
 
-### Xing4.1-Flash: 中国電信のAI、国産半導体だけで学習した大型モデル
+### Agnes 3.1: 画像や動画も読め、コードも書けるAI 大小2種類
 
-通信大手の中国電信（チャイナテレコム）系の会社が開発した、プログラミングや複数手順の作業向けの文章モデル。2,861億パラメータで、ファーウェイ系の半導体Ascend 910Cを8,192個使って学習した。ライセンスはApache 2.0。
+Agnes-AIのモデルで、約100万トークンの長い入力に対応する。小型のFlashは636億パラメータで、商用利用もできるApache 2.0。大型のProは1981億パラメータの独自ライセンスで、GPUメモリーが345GB必要と報じられた。
 
-出典: Hugging Face / XingChen-AGI
-- https://huggingface.co/XingChen-AGI/Xing4.1-Flash
+出典: Pasquale Pillitteri、Hugging Face / Agnes-AI
+- https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFE0WEprUEtwc1VJMkVla29TcDM5c21DVVpoVHBXb3lEYWJ6MHpRWEszbHpyVDJISUlZbFhLVWF3cjMzelplVVB2NUlteWhPdS0tUHd2RFZsSlZFaVJiRGJqWGV0dDRERk9TYmxLX1lEVTRNbzd6X1dMemNQZ01zYllSMTJTcnZWQ0E?oc=5
+- https://huggingface.co/Agnes-AI/Agnes-3.1-Flash
+- https://huggingface.co/Agnes-AI/Agnes-3.1-Pro
 
-### LLaDA3.0-Air-Preview: 中国Antの、画像も読める高速な大型モデル
+### DreamLite2: ByteDanceの、スマホで動く画像生成・編集モデル
 
-文章と画像を扱う1,249億パラメータのモデルで、同社のLing-3.2-Airが土台。答えの下書きを並列で作り、自分で確かめる方式を使う。作った側の測定では、一般的な作業で従来方式の3.27倍の速さ。ライセンスはMIT。
+文章から画像を作り、指示に沿って1枚または複数の画像を編集できる。3.9億パラメータと小さく、4段階の計算で描くスマホ向けの版もある。ライセンスはCC BY-NC 4.0で、商用利用はできない。
+
+出典: Hugging Face / ByteDance
+- https://huggingface.co/ByteDance/DreamLite2
+
+### GroovaMusic: 中国Antの、歌詞から1曲まるごと作る音楽モデル
+
+曲調の指示と歌詞から、歌の入った長い曲を48kHzのステレオ音声で作る。公開されたのは音を作る部分の重みと、動かすためのコード。ライセンスは独自。
 
 出典: Hugging Face / inclusionAI
-- https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview
+- https://huggingface.co/inclusionAI/GroovaMusic
 
-### Kandinsky3D-geo: 1枚の画像から細かい立体形状を作るモデル
+### miskal-en: 数十MBのメモリーで動く英語の文字起こしモデル
 
-ロシアの開発チームai-foreverが公開。まず大まかな形を作り、次に表面を細かく仕上げる2段階の方式で、薄い部品や細かな凹凸も再現するという。44億パラメータ。ライセンスはApache 2.0。
+音声AIのFreyaが作った超小型モデル。作った側の測定では、38秒の音声でも使うメモリーは最大37MB。Windows・Mac・LinuxのCPUで動き、Pythonから簡単に導入できる。商用利用もできるApache 2.0。
+
+出典: Hugging Face / freyavoice
+- https://huggingface.co/freyavoice/miskal-en
+
+### Ling-3.3-flash: 中国Antの大型モデル、科学の推論や書類の理解を強化
+
+2907億パラメータで、画像も読める。作った側の測定では、事実と違う答えを出す割合が前の版の34.7%から20.8%に下がった。商用利用もできるMITライセンス。今回載ったのはデータを圧縮して軽くした版。
+
+出典: Hugging Face / inclusionAI
+- https://huggingface.co/inclusionAI/Ling-3.3-flash-mxfp4
+
+### Kandinsky3D-tex: 立体データに色や質感を付けるモデル
+
+形だけの3Dデータと見本の画像を渡すと、色や金属感、ざらつきを付けて3Dファイルに書き出す。64億パラメータで、商用利用もできるApache 2.0。動かすには3D制作ソフトのBlenderも必要。
 
 出典: Hugging Face / ai-forever
-- https://huggingface.co/ai-forever/Kandinsky3D-geo
-
-### MoGe-4D: Microsoftの、動画から立体と動きを復元するモデル
-
-動画や複数の写真から、実寸の立体形状、カメラの位置、物の動きの軌跡を推定する。13億パラメータ。ライセンスはCC BY-NC 4.0で、商用利用はできない。
-
-出典: Hugging Face / microsoft
-- https://huggingface.co/microsoft/MoGe-4D
-
-### OMNIVIA: 見聞きしながら同時に話せるロシア語の音声対話モデル
-
-ロシアのai-foreverが公開した、ロシア語の対話アシスタント。相手の話を聞きながら話し、途中の割り込みにも対応する。考える役のAIは、音声側を学習し直さずに別のモデルへ差し替えられる。ライセンスは独自の条件。
-
-出典: Hugging Face / ai-forever
-- https://huggingface.co/ai-forever/russian-omni-duplex
-
-### mili-tts: 端末の中で動く中国語の音声合成、商用利用も可能
-
-個人開発者のkevinzhowが公開した、中国語の文章を読み上げるモデル。ブラウザーで動くデモもある。新しいv0.2.0では、一部の声の雑音や金属的な響きを大きく減らした。ライセンスはApache 2.0。
-
-出典: Hugging Face / kevinzhow
-- https://huggingface.co/kevinzhow/mili-tts
-
-### gnm-v4-lite: 顔の動きをCPUだけで読み取る38MBの軽量モデル
-
-顔の画像や動画から、表情、頭の形、首や目の向きを推定する。Googleの顔モデル「GNM Head v4」向けに個人が作った軽量版で、容量は1.87GBから38MBに縮小。CPUで毎秒約30コマを処理でき、日本語の説明もある。ライセンスはApache 2.0。
-
-出典: Hugging Face / sayakaaiart
-- https://huggingface.co/sayakaaiart/gnm-v4-lite
-
-### Preemptive Prompter: 入力途中で質問の完成を見抜く超小型モデル
-
-EcoGPTが公開。書きかけの文を採点し、送信前からAIに答えの準備を始めさせて待ち時間を減らす。110万パラメータ、2.95MBで、スマホやブラウザーの中で動く。非商用は無料、商用利用には許可が必要。
-
-出典: Hugging Face / ecogpt
-- https://huggingface.co/ecogpt/preemptive-prompter
+- https://huggingface.co/ai-forever/Kandinsky3D-tex
 
 ## 今日のTips
 
-### CodexのAGENTS.md：決まりを毎回読ませる
+### アーティファクト：会話の横で資料やアプリを作って直せる
 
-AGENTS.mdというファイルに決まりを書くと、Codexが作業前に読んでくれます。「日本語で説明して」などを毎回打ち直す手間が減ります。
+Claudeに頼むと、文書・スライド・小さなアプリなどが会話の横に開き、直しながら仕上げて人に見せられます。レポートの下書きや発表準備に便利です。
 
 知っておくべき重要度: 7/10
-Codexで作業を続ける人は説明の繰り返しが減るが、たまにしか使わない人には効果が小さい。
+資料作りや発表準備が目に見えて楽になり、無料プランでも使えるため。
 
 【何ができるか】
-AGENTS.mdは、Codexへの「いつものお願い」を書いておくメモのようなファイルです。Codexは作業を始める前にこれを読みます。置き場所は主に2つです。
-・全部の作業に共通の決まり：パソコンのホームにある「.codex」フォルダの中
-・その作品や課題だけの決まり：プロジェクトのフォルダの中
-両方ある場合はつなげて読まれ、内容がぶつかる時は作業中の場所に近いファイルが優先されます。
+アーティファクトは、Claudeが作る文書、スライド、デザイン、表、コード、ちょっとしたツールなどを、会話の横に開いて扱える機能です。長い返事の中から必要な部分を探さなくても、完成物を見ながら直せます。あとで開き直したり、共有や書き出しもできます。
 
 【使い方】
-Codex CLI（文字を打って操作する版）で、プロジェクト用を作る例です。
-1. 決まりを置きたいフォルダでCodexを起動する
-2. /init と入力して、AGENTS.mdのひな形を作る
-3. できたファイルを開き、自分の決まりに書き直す
-4. Codexを起動し直し、「今読んでいる指示を要約して」と頼んで、反映されたか確かめる
-共通の決まりは、「.codex」フォルダの中にAGENTS.mdを自分で作って書きます。
-
-書く内容の例
-・説明は日本語で、専門用語には一言の解説をつける
-・ファイルを消す前に必ず確認する
-・プログラムを直したら、動くか試してから報告する
+1. 設定の Capabilities で「Create and edit files」がオンか確かめる
+2. チャットで「ゼミ発表用のスライドを5枚作って」のように頼む。Artifacts タブのテンプレートから始めてもよい
+3. 横に開いた内容を見て「2枚目を短くして」のように修正を頼む。テンプレートで作った物は直接の編集もできる。文書では直したい文を選んで「Edit with Claude」も使える
+4. 人に見せる時は「Share」を押し、開ける人を選んでリンクを送る。ファイルにしたい時は「Share」から「Export」へ進む
 
 【こんな時に便利】
-・プログラミングの授業の課題：「答えを丸ごと書かず、考え方から教えて」と決めておく
-・サークルのサイト作り：使う言語、フォルダの分け方、文章の口調を書いておき、毎回の説明を省く
-・研究やレポートのデータ整理：「元のデータは書き換えず、結果は別のファイルに保存する」と決めておく
+・レポートの構成案を文書にして、気になる段落だけ直し、Wordやグーグルドキュメントに書き出す
+・発表内容を伝えてスライドを作り、PowerPointやPDFに書き出す
+・試験前に、覚えたい用語を入れた一問一答クイズを作って解く
 
 【知っておくこと】
-・CodexはFree、Go、Plus、Proの各プランに含まれます。ただし公式の料金ページでは、FreeとGoはデスクトップアプリでの利用（順次提供）、Plus以上はウェブ、CLI、IDE拡張機能、iOSでも使えると案内されています。
-・ファイルを書き換えたら、Codexを起動し直すと確実に読み込まれます。
-・中身が空のファイルは読まれません。
-・同じ場所にAGENTS.override.mdがあると、そちらが代わりに読まれます。
-・読み込める量は、標準では合計32KiBまでです。長々と書かず、大事な決まりに絞りましょう。
+・アーティファクトは無料プランでも使えます。ただしテンプレートや機能の一部は有料プラン向けで、表（Sheets）とホワイトボードは順次提供中です
+・作成と共有はウェブ版とパソコンアプリでできます。iPhoneとAndroidでは閲覧と編集ができますが、共有の変更はウェブかパソコンで行います
+・作った物は最初は自分だけが見られます
+・無料プランでリンク共有できるのは文書・スライド・表で、アカウント作成から30日以上たっている必要があります
+・リンクを知る人に公開すると、ログインなしで開ける場合があります。個人情報が入っていないか確かめてから共有しましょう
+・チャットを削除しても共有が止まらないことがあります。確実に止めるにはアーティファクト自体を削除します
 
-出典: Codex 公式
-- https://learn.chatgpt.com/docs/agent-configuration/agents-md
-- https://learn.chatgpt.com/docs/developer-commands.md?surface=cli
-- https://learn.chatgpt.com/docs/pricing
+出典: Claude 公式
+- https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
+- https://support.claude.com/en/articles/9547008-share-artifacts
