@@ -5,7 +5,39 @@
     <link>https://tomato-1101.github.io/xnews-feed/</link>
     <description>毎朝のニュース要約(AI・テクノロジー・株など)</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:00:04 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:00:04 +0900</lastBuildDate>
+    <item>
+      <title>2027-01-02 のニュース</title>
+      <link>https://tomato-1101.github.io/xnews-feed/days/2027-01-02.md</link>
+      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2027-01-02.md</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:04 +0900</pubDate>
+      <description>[マーケット] 英国、イランから大使館員を退避 トランプ氏が大規模攻撃を検討
+[マーケット] ビットコインが反落、一時4万8900ドル付近 米金利上昇と原油高で
+[マーケット] 香港ファンドのオアシス、ニチレイへのTOBを検討と報道
+[マーケット] 韓国SKとサムスンの株が26年末に下落 目標株価の引き下げで動揺
+[マーケット] 中国EV大手BYD、26年の販売は460万台で横ばい 伸び率は6年で最低
+[マーケット] 米ストラテジーのBTC保有量、26年に27%増 1株あたりは9.6%減
+[マーケット] 金、2026年は16%安で2013年以来の下落率 利上げ観測とドル高が重荷
+[実用AI] Anthropic、Claudeの会話タイトルを2年半外部企業に誤送信
+[実用AI] 旧xAIのGrok 5、ベータ版公開 独立評価で最上位勢に接近
+[実用AI] AIが暗号技術の弱点を発見、OpenAIとAnthropicが共同声明
+[テック・ロボ] 米2州でIT新法が施行、OSの年齢確認やAIの安全対策を義務化
+[テック・ロボ] 日立やソニーなど11社、半導体の設計人材を10年で6600人育成
+[テック・ロボ] 原発事故で溶けた核燃料、ロボットアームで採取へ
+[スタートアップ・造船] 宇宙開発の米Blue Origin、100億ドルを調達 10〜12月で世界最大
+[スタートアップ・造船] 給与・人事のベルギーSD Worx、社員分析AIの独peopleIXを買収
+[スタートアップ・造船] 中国地方の新造船受注、25年度は22%減の178.8万総トン
+[スタートアップ・造船] DNAの傷を調べるポーランドのintoDNA、100万ユーロを調達
+[ヘルスケア] 厚労省、再生医療の健康被害の報告対象を拡大へ 安全確認を強化
+[ヘルスケア] 米FDA、血液のがん「多発性骨髄腫」の新しいCAR-T療法を承認
+[ヘルスケア] 米FDA、消化管のまれな腫瘍GISTの新薬Ekitnaを承認
+[オープンモデル] Arcee Neo: 米Arceeの大型文章モデル、大小2種類の土台を公開
+[オープンモデル] Ajax-9B: pewdsiepie名義の、Web検索や作業の代行が得意なAI
+[オープンモデル] GPT-X3.1-150M: Axiomic Labsの超小型の文章モデル
+[オープンモデル] Refrain: 参考画像8枚まで使い、人物や画風を指定できる画像生成AI
+[オープンモデル] OrcaCompute: 公開モデル3497種を専用GPUで動かせるサービス開始
+[今日のTips] Claudeのスキル：いつもの手順を覚えさせて自動で使う</description>
+    </item>
     <item>
       <title>2027-01-01 のニュース</title>
       <link>https://tomato-1101.github.io/xnews-feed/days/2027-01-01.md</link>
@@ -373,32 +405,6 @@
 [テック・ロボ] ドンキの電子マネーmajicaに不正アクセス 約75万件漏えい、カード番号も
 [テック・ロボ] NVIDIA、台湾半導体MediaTekに35億ドル出資 フィジカルAIに布石
 [テック・ロボ] JR東日本のえきねっと、JRE ID 1万3336人分が漏えい</description>
-    </item>
-    <item>
-      <title>2026-12-19 のニュース</title>
-      <link>https://tomato-1101.github.io/xnews-feed/days/2026-12-19.md</link>
-      <guid isPermaLink="true">https://tomato-1101.github.io/xnews-feed/days/2026-12-19.md</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:04 +0900</pubDate>
-      <description>[マーケット] 日銀、政策金利1.5%に利上げ決定 31年ぶり水準、2人反対
-[マーケット] NYダウ600ドル高で3日続伸 Anthropic12%高、時価総額2兆ドル
-[マーケット] 三井物産、自社株買い枠を計7000億円に 4000億円を新設
-[マーケット] 米商務省、47社を禁輸リストに追加 NVIDIA半導体の中国流出対策
-[マーケット] ビットコイン現物ETF、4日で9.1億ドル流出 日銀利上げ後4.5万ドル前後
-[マーケット] 米財務省、外国人のステーキング報酬で源泉徴収を不要に 暫定措置
-[マーケット] NY原油は81ドル台に反落 中東のタンカー攻撃で下げは限定的
-[実用AI] ChatGPTの音声が映像対応 新モデルGPT-Live-1.2で画面共有も
-[実用AI] Google、新モデル『Gemini Helium』を全ユーザーに 高速・低コスト
-[実用AI] GPT-6.3 Astra、Microsoft CopilotのWord・Excelで利用可能に
-[実用AI] ChatGPTにApple Watchアプリ 連絡先・リマインダーとも連携（X情報）
-[実用AI] Meta、30BのオープンモデルMuse Glimmer 1.5 家庭用GPUで動作
-[実用AI] Meta『Muse』、ビデオ通話風の音声会話が日本で開始 声21種
-[実用AI] ソニー・ホンダ等出資のNoetra、国産LLM2種を国内無償提供 非商用
-[テック・ロボ] メルカリ・メルペイ等で7216人分の顧客情報流出か APIの設定ミス
-[テック・ロボ] SBI系の銀行アプリに不正アクセス 5行で口座番号など漏えいか
-[テック・ロボ] テスラ、テキサスの半導体工場に80億ドル投資 州が4000万ドル助成（X情報）
-[テック・ロボ] ディア、作物分析のOrchard Roboticsを2.51億ドルで買収
-[監視アカウント] Claude、自社クラウドで動くManaged Agentsを限定ベータ提供
-[監視アカウント] Claude Code Projects、容量5倍の50GBに 自動モードも改善</description>
     </item>
   </channel>
 </rss>
